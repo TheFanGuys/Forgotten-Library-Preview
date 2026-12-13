@@ -5,15 +5,16 @@
  const classic=document.querySelector('.category-browser');if(classic)source.after(classic);
  const cards=[...source.querySelectorAll('article[id]')], records=new Map(), count=$('results');
  const assets=$('screen-shelf').dataset.assetRoot||'./';
- const originals={'1228':'pg1228-historical.webp'};
+ const originals={"1228":"pg1228-historical.webp"};
  const palette=[12,30,43,95,155,178,210,225,257,286,322];
  for(const card of cards){
   const title=card.querySelector('h2')?.textContent.trim(); if(!title)continue;
   const link=[...card.querySelectorAll('.links a')].find(a=>a.getAttribute('href')?.includes('#read/'));
   const pid=link?.getAttribute('href').match(/#read\/(\d+)\//)?.[1];
-  records.set(card.id,{card,title,room:card.dataset.room,tag:card.dataset.sub,byline:card.querySelector('.byline')?.textContent.trim()||'',desc:card.querySelector('.byline + p')?.textContent.trim().replace(/^Summary:\s*/i,'')||'',mark:card.querySelector('.tag svg'),link,art:originals[pid]||''});
+  records.set(card.id,{id:card.id,card,title,room:card.dataset.room,tag:card.dataset.sub,byline:card.querySelector('.byline')?.textContent.trim()||'',desc:card.querySelector('.byline + p')?.textContent.trim().replace(/^Summary:\s*/i,'')||'',mark:card.querySelector('.tag svg'),link,art:originals[pid]||''});
  }
  if(!records.size)return;
+ const roomCounts=new Map();for(const r of records.values())roomCounts.set(r.room,(roomCounts.get(r.room)||0)+1);
  const motion=matchMedia('(prefers-reduced-motion: reduce)'); let opener=null, currentCard=null, list=false;
  const button=(label,action,aria=label)=>{const n=make('button',label,'screen-btn');n.type='button';n.setAttribute('aria-label',aria);n.addEventListener('click',action);return n;};
  const poster=r=>{const p=make('span','','screen-cover');p.setAttribute('aria-hidden','true');let val=Array.from(r.room).reduce((v,c)=>v+c.charCodeAt(0),0);p.style.setProperty('--j',palette[val%palette.length]);p.append(make('small',r.room),make('b',r.title));if(r.mark)p.append(r.mark.cloneNode(true));p.append(make('small','Catalog jacket'));if(r.art){const img=make('img');img.alt='';img.loading='lazy';img.decoding='async';img.src=assets+'assets/covers/'+r.art;img.onerror=()=>img.remove();p.append(img);}return p;};
@@ -23,23 +24,26 @@
  function open(r,trigger){if(dialog.open)return;r.card.before(marker);details(r,trigger);}
  dialog.addEventListener('click',e=>{if(e.target===dialog){const b=dialog.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)dialog.close();}});
  const selection=()=>[...records.values()].filter(r=>!r.card.hidden);
+ const categoryTool=window.ForgottenShelves;
+ function coverButton(r){const b=make('button','','screen-book');b.type='button';b.setAttribute('aria-label',r.title+' — '+r.byline);b.append(poster(r),make('strong',r.title),make('small',r.byline));b.onclick=()=>open(r,b);return b;}
  function renderRows(){
   if(list)return;const groups=new Map();
   for(const r of selection()){if(!groups.has(r.room))groups.set(r.room,[]);groups.get(r.room).push(r);}
   const fragment=document.createDocumentFragment();
-  for(const [room,entries] of groups){entries.sort((a,b)=>Number(!!b.art)-Number(!!a.art));const wrap=make('section','','screen-row'),head=make('div','','screen-rowhead'),name=make('div'),rail=make('div','','screen-rail'),arrows=make('div','','screen-nav');
-   name.append(make('h3',room),make('span',entries.length+' '+(entries.length===1?'entry':'entries'),'screen-small'));
-   rail.tabIndex=0;rail.setAttribute('aria-label',room+' book covers');
+  for(const [room,entries] of groups){const wrap=make('section','','screen-row'),head=make('div','','screen-rowhead'),name=make('div'),rail=make('div','','screen-rail'),arrows=make('div','','screen-nav');
+   const total=roomCounts.get(room)||entries.length;
+   const countLabel=entries.length+' '+(entries.length===1?'entry':'entries')+(entries.length>categoryTool.limit?' · 20 picks':'');
+   name.append(make('h3',room),make('span',countLabel,'screen-small'));rail.tabIndex=0;rail.setAttribute('aria-label',room+' book covers');
    const scroll=d=>rail.scrollBy({left:d*rail.clientWidth*.82,behavior:motion.matches?'auto':'smooth'});
    const prev=button('‹',()=>scroll(-1),'Previous covers in '+room), next=button('›',()=>scroll(1),'Next covers in '+room);
-   arrows.append(prev,next);head.append(name,arrows);wrap.append(head,rail);
-   const more=button('Show more books',()=>append());more.classList.add('screen-more');let n=0;
-   function append(){more.remove();const end=Math.min(n+20,entries.length);for(;n<end;n++){const r=entries[n],b=make('button','','screen-book');b.type='button';b.setAttribute('aria-label',r.title+' — '+r.byline);b.append(poster(r),make('strong',r.title),make('small',r.byline));b.onclick=()=>open(r,b);rail.append(b);}if(n<entries.length)rail.append(more);check();}
-   function check(){prev.disabled=rail.scrollLeft<3;next.disabled=rail.scrollWidth-rail.clientWidth-rail.scrollLeft<3&&n===entries.length;}
-   next.addEventListener('click',()=>{if(rail.scrollWidth-rail.clientWidth-rail.scrollLeft<5&&n<entries.length){append();scroll(1);}});rail.addEventListener('scroll',check,{passive:true});append();fragment.append(wrap);requestAnimationFrame(check);
+   function check(){prev.disabled=rail.scrollLeft<3;next.disabled=rail.scrollWidth-rail.clientWidth-rail.scrollLeft<3;}
+   const view=e=>categoryTool.open({label:room,items:entries,root:document.querySelector('main'),trigger:e.currentTarget,card:coverButton,qualifier:entries.length<total?' matching your filters':''});
+   function render(refresh=false){rail.replaceChildren(...categoryTool.picks(entries,room,refresh).map(coverButton));if(entries.length>categoryTool.limit){const end=button('View all '+entries.length,view,'View all '+entries.length+' titles in '+room);end.classList.add('category-more-end');rail.append(end);}rail.scrollLeft=0;requestAnimationFrame(check);}
+   if(entries.length>categoryTool.limit)arrows.append(button('View all',view,'View all titles in '+room));
+   if(entries.length>1){const refresh=button('↻',()=>render(true),'Refresh picks in '+room);refresh.classList.add('category-refresh');refresh.title='Refresh picks';arrows.append(refresh);}
+   arrows.append(prev,next);head.append(name,arrows);wrap.append(head,rail);rail.addEventListener('scroll',check,{passive:true});render();fragment.append(wrap);
   }
-  if(!groups.size)fragment.append(make('p','No covers match those filters.','screen-empty'));
-  railHost.replaceChildren(fragment);
+  if(!groups.size)fragment.append(make('p','No covers match those filters.','screen-empty'));railHost.replaceChildren(fragment);
  }
  function layout(isList){list=isList;source.hidden=!list;railHost.hidden=list;menu.textContent=list?'Switch to cover shelves':'Switch to list view';menu.setAttribute('aria-pressed',String(list));if(!list)renderRows();}
  menu.onclick=()=>layout(!list);
