@@ -1,0 +1,5219 @@
+// Edition-specific public-domain scans with source and rights.
+window.ForgottenCensoredOriginals={
+  "london-iron-heel": {
+    "row": 204,
+    "edition": "1908 North American first edition",
+    "kind": "original front binding",
+    "file": "london-iron-heel.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/6/68/The_Iron_Heel.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Iron_Heel.jpg",
+    "rights": "PD Mark; 1908 US publication"
+  },
+  "freud-future-of-illusion": {
+    "row": 231,
+    "edition": "1927 first German edition (Die Zukunft einer Illusion)",
+    "kind": "original front cover",
+    "file": "freud-future-of-illusion.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Freud_1927_Die_Zukunft_einer_Illusion.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Freud_1927_Die_Zukunft_einer_Illusion.jpg",
+    "rights": "Public-domain anonymous 1927 design"
+  },
+  "lawrence-rainbow": {
+    "row": 354,
+    "edition": "1915 Methuen first issue",
+    "kind": "original front dust jacket",
+    "file": "lawrence-rainbow.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Dust_jacket%2C_Lawrence%2C_The_Rainbow%2C_Methuen%2C_1915.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dust_jacket,_Lawrence,_The_Rainbow,_Methuen,_1915.jpg",
+    "rights": "Public domain; original jacket from 1915"
+  },
+  "well-of-loneliness": {
+    "row": 366,
+    "edition": "1928 Jonathan Cape first edition",
+    "kind": "original front dust jacket",
+    "file": "well-of-loneliness.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Well_of_Loneliness_-_Cape_1928.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Well_of_Loneliness_-_Cape_1928.jpg",
+    "rights": "Public domain; original jacket from 1928"
+  },
+  "sinclair-jungle": {
+    "row": 462,
+    "edition": "1906 Doubleday, Page & Co.",
+    "kind": "original front binding",
+    "file": "sinclair-jungle.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/4/4a/The_Jungle_%281906%29_cover.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Jungle_(1906)_cover.jpg",
+    "rights": "Public-domain scan of 1906 binding"
+  },
+  "twain-huckleberry-finn": {
+    "row": 481,
+    "edition": "1885 first U.S. edition; London edition was earlier",
+    "kind": "original front binding",
+    "file": "twain-huckleberry-finn.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Adventures_of_Huckleberry_Finn_1885-Cover.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Adventures_of_Huckleberry_Finn_1885-Cover.png",
+    "rights": "Public-domain scan of 1885 binding"
+  },
+  "twain-tom-sawyer": {
+    "row": 482,
+    "file": "twain-tom-sawyer-ucla.webp",
+    "backFile": "twain-tom-sawyer-ucla-back.webp",
+    "edition": "Hartford: American Publishing Co., 1876. UCLA copy (second issue per its copy note).",
+    "kind": "original front binding",
+    "source": "https://commons.wikimedia.org/wiki/File:Adventures_of_Tom_Sawyer-front_cover.png",
+    "backSource": "https://commons.wikimedia.org/wiki/File:Adventures_of_Tom_Sawyer-back_cover.png",
+    "rights": "Public domain. Both sides come from UCLA copy adventuresoftoms00twaiiala."
+  },
+  "stowe-uncle-toms-cabin": {
+    "row": 483,
+    "edition": "1852 first edition volume 1",
+    "kind": "original front binding",
+    "file": "stowe-uncle-toms-cabin.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Uncle_Tom%27s_Cabin%2C_-_Cover.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Uncle_Tom%27s_Cabin,_-_Cover.jpg",
+    "rights": "Public-domain scan of 1852 volume 1"
+  },
+  "bly-ten-days-mad-house": {
+    "row": 326,
+    "edition": "1887 Norman L. Munro original issue",
+    "kind": "original front wrapper",
+    "file": "bly-ten-days-mad-house.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/4/49/Madhousecvr.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Madhousecvr.jpg",
+    "rights": "Explicit US public domain"
+  },
+  "lenin-what-is-to-be-done": {
+    "row": 130,
+    "edition": "1902 Russian edition",
+    "kind": "original front wrapper",
+    "file": "lenin-what-is-to-be-done.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Lenin_book_1902.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lenin_book_1902.jpg",
+    "rights": "Explicit US public domain"
+  },
+  "ulysses": {
+    "row": 360,
+    "edition": "1922 Paris Shakespeare and Company first edition",
+    "kind": "original front wrapper",
+    "file": "ulysses.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/c/c0/UlyssesCover.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:UlyssesCover.jpg",
+    "rights": "Explicit US public domain"
+  },
+  "zamyatin-we": {
+    "row": 176,
+    "edition": "1924 E. P. Dutton first English edition",
+    "kind": "original front binding",
+    "file": "zamyatin-we.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/6/67/Weyevgenyzamyatin.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Weyevgenyzamyatin.png",
+    "rights": "Explicit US public domain; first-edition bibliographic check via Project Gutenberg 61963."
+  },
+  "nabokov-lolita": {
+    "row": 352,
+    "edition": "1955 Olympia Press, Paris, vol. 1",
+    "kind": "original front wrapper",
+    "file": "nabokov-lolita.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/5/57/Lolita_1955.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Lolita_1955.JPG",
+    "rights": "Commons PD-textlogo typography; edition separately corroborated by Cornell."
+  },
+  "miller-tropic-capricorn": {
+    "row": 357,
+    "edition": "Paris: Obelisk Press, 1939",
+    "kind": "original front wrapper candidate",
+    "file": "miller-tropic-capricorn.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Tropic_of_capricorn.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Tropic_of_capricorn.JPG",
+    "rights": "Commons PD-simple geometry statement; check country/edition label before use."
+  },
+  "arendt-eichmann-jerusalem": {
+    "row": 393,
+    "edition": "1963 Viking",
+    "kind": "original front dust jacket",
+    "file": "arendt-eichmann-jerusalem.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/b/be/Eichmann_in_Jerusalem_book_cover.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Eichmann_in_Jerusalem_book_cover.jpg",
+    "rights": "Commons PD-textlogo (simple typography); confirm exact edition against bibliographic record."
+  },
+  "ginsberg-howl": {
+    "row": 370,
+    "edition": "1956 City Lights first edition",
+    "kind": "original front wrapper",
+    "file": "ginsberg-howl.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Howl_and_Other_Poems_%28first_edition%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Howl_and_Other_Poems_(first_edition).jpg",
+    "rights": "PD-textlogo"
+  },
+  "levin-rosemarys-baby": {
+    "row": 380,
+    "edition": "1967 Random House first edition",
+    "kind": "original front dust jacket",
+    "file": "levin-rosemarys-baby.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Rosemary%27s_Baby_%281967%29_front_cover%2C_first_edition.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Rosemary%27s_Baby_(1967)_front_cover,_first_edition.jpg",
+    "rights": "Commons PD-US, separate jacket publication without notice"
+  },
+  "capote-in-cold-blood": {
+    "row": 386,
+    "edition": "1966 Random House first edition",
+    "kind": "original front dust jacket",
+    "file": "capote-in-cold-blood.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/2/2c/In_Cold_Blood_%281966%29_front_cover%2C_first_edition.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:In_Cold_Blood_(1966)_dust_jacket,_first_edition.jpg",
+    "rights": "Commons PD-US, separate jacket publication without notice",
+    "backFile": "capote-in-cold-blood-back.webp",
+    "backSource": "https://upload.wikimedia.org/wikipedia/commons/a/a3/In_Cold_Blood_%281966%29_dust_jacket%2C_first_edition.jpg"
+  },
+  "lawrence-women-in-love": {
+    "row": 355,
+    "edition": "1920 first edition",
+    "kind": "original front",
+    "file": "lawrence-women-in-love.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Women_in_Love_%28first_edition%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Women_in_Love_(first_edition).jpg",
+    "rights": "PD-US and Public Domain Mark"
+  },
+  "wilde-dorian-gray": {
+    "row": 364,
+    "edition": "1891 Ward, Lock first book edition",
+    "kind": "original front binding",
+    "file": "wilde-dorian-gray.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Houghton_HEW_12.10.15_-_The_Picture_of_Dorian_Gray%2C_1891_%28cover%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Houghton_HEW_12.10.15_-_The_Picture_of_Dorian_Gray,_1891_(cover).jpg",
+    "rights": "Public-domain 1891 binding; Houghton Library HEW 12.10.15"
+  },
+  "chambers-king-in-yellow": {
+    "row": 382,
+    "edition": "1895 first edition",
+    "kind": "original front binding",
+    "file": "chambers-king-in-yellow.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/6/64/The_King_in_Yellow.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_King_in_Yellow.jpg",
+    "rights": "US public domain",
+    "backFile": "chambers-king-in-yellow-back.webp",
+    "backSource": "https://upload.wikimedia.org/wikipedia/commons/6/64/The_King_in_Yellow.jpg"
+  },
+  "sinclair-brass-check": {
+    "row": 463,
+    "edition": "Cornell copy, dated 1919",
+    "kind": "original front binding",
+    "file": "sinclair-brass-check.webp",
+    "front": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/The_Brass_Check_%28Sinclair_1919%29.djvu/page1-500px-The_Brass_Check_%28Sinclair_1919%29.djvu.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Brass_Check_(Sinclair_1919).djvu",
+    "rights": "US public domain. Front and back from same Cornell volume.",
+    "backFile": "sinclair-brass-check-back.webp",
+    "backSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/The_Brass_Check_%28Sinclair_1919%29.djvu/page456-500px-The_Brass_Check_%28Sinclair_1919%29.djvu.jpg"
+  },
+  "pentagon-papers": {
+    "row": 71,
+    "edition": "1969 federal report",
+    "kind": "original report cover",
+    "file": "pentagon-papers.webp",
+    "front": "https://nara-media-001.s3.amazonaws.com/arcmedia/research/pentagon-papers/Pentagon-Papers-Index.pdf#page=4",
+    "source": "https://www.nixonlibrary.gov/news/51st-anniversary-release-pentagon-papers",
+    "rights": "U.S. federal government work; National Archives scan"
+  },
+  "remarque-all-quiet-western-front": {
+    "row": 398,
+    "edition": "1929 Putnam first English edition",
+    "kind": "original front design, digitally retouched",
+    "file": "remarque-all-quiet-western-front.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/3/3c/AllQuietEnglishCover.png",
+    "source": "https://commons.wikimedia.org/wiki/File:AllQuietEnglishCover.png",
+    "rights": "Public-domain jacket reproduction."
+  },
+  "pico-slaughterhouse-five": {
+    "row": 488,
+    "edition": "1969 Delacorte first edition",
+    "kind": "original Paul Bacon front dust jacket",
+    "file": "pico-slaughterhouse-five.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Slaughterhouse-Five_%28first_edition%29_-_Kurt_Vonnegut.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Slaughterhouse-Five_(first_edition)_-_Kurt_Vonnegut.jpg",
+    "rights": "Public-domain jacket reproduction."
+  },
+  "kafka-the-castle": {
+    "row": 208,
+    "edition": "1926 Kurt Wolff first German edition",
+    "kind": "original front dust jacket",
+    "file": "kafka-the-castle.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Franz_Kafka_-_Das_Schloss%2C_1926._Schutzumschlag.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Franz_Kafka_-_Das_Schloss,_1926._Schutzumschlag.jpg",
+    "rights": "Public domain; faithful image of a jacket published in 1926."
+  },
+  "whitman-leaves": {
+    "row": 369,
+    "edition": "1881–82 James R. Osgood, NYPL Berg copy formerly owned by William Douglas O’Connor",
+    "kind": "original front binding",
+    "file": "whitman-leaves.webp",
+    "front": "https://images.nypl.org/index.php?id=58896514&t=w",
+    "source": "https://old-digitalcollections.nypl.org/items/1b495770-16c1-013d-aa31-0242ac110003",
+    "rights": "NYPL US public domain",
+    "backFile": "whitman-leaves-back.webp",
+    "backSource": "https://old-digitalcollections.nypl.org/items/35009830-16c1-013d-be64-0242ac110002"
+  },
+  "mothman-prophecies": {
+    "row": 451,
+    "edition": "1975 first jacket",
+    "kind": "first-edition front dust jacket",
+    "file": "mothman-prophecies.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/d/dd/%22The_Mothman_Prophecies%22%2C_by_John_A._Keel.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%22The_Mothman_Prophecies%22,_by_John_A._Keel.jpg",
+    "rights": "Commons PD-US-dust-jacket; no copyright notice claimed for jacket, not text."
+  },
+  "operation-trojan-horse": {
+    "row": 452,
+    "edition": "1970 Putnam first jacket; cover title begins UFOs",
+    "kind": "first-edition front dust jacket",
+    "file": "operation-trojan-horse.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/b/b4/%22Operation_Trojan_Horse%22%2C_by_John_A._Keel.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Operation_Trojan_Horse%22,_by_John_A._Keel.jpg",
+    "rights": "Commons PD-US-dust-jacket; no copyright notice claimed for jacket, not text."
+  },
+  "keel-eighth-tower": {
+    "row": 453,
+    "edition": "1975 first jacket",
+    "kind": "first-edition front dust jacket",
+    "file": "keel-eighth-tower.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/9/9a/%22The_Eighth_Tower%22%2C_by_John_A._Keel.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%22The_Eighth_Tower%22,_by_John_A._Keel.jpg",
+    "rights": "Commons PD-US-dust-jacket; no copyright notice claimed for jacket, not text."
+  },
+  "vonnegut-cats-cradle": {
+    "row": 489,
+    "edition": "1963 Holt, Rinehart & Winston first U.S. jacket",
+    "kind": "original front dust jacket",
+    "file": "vonnegut-cats-cradle.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Cat%27s_Cradle_dust_jacket.jpg",
+    "rights": "Commons US public domain; separately published jacket lacked a copyright notice.",
+    "backFile": "vonnegut-cats-cradle-back.webp",
+    "backSource": "https://commons.wikimedia.org/wiki/File:Cat%27s_Cradle_dust_jacket.jpg"
+  },
+  "school-index-16746756": {
+    "row": 490,
+    "edition": "1961 Simon & Schuster first jacket",
+    "kind": "original front dust jacket",
+    "file": "school-index-16746756.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Catch-22_(1961)_dust_jacket,_first_edition.jpg",
+    "rights": "Commons US public domain; separately published jacket lacked a copyright notice.",
+    "backFile": "school-index-16746756-back.webp",
+    "backSource": "https://commons.wikimedia.org/wiki/File:Catch-22_(1961)_dust_jacket,_first_edition.jpg"
+  },
+  "steinbeck-grapes-of-wrath": {
+    "row": 484,
+    "edition": "1939 first U.S. edition",
+    "kind": "original front dust jacket",
+    "file": "steinbeck-grapes-of-wrath.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/a/ad/The_Grapes_of_Wrath_%281939_1st_ed_cover%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Grapes_of_Wrath_%281939_1st_ed_cover%29.jpg",
+    "rights": "Commons US public domain, separate dust jacket without copyright notice; retain independent evidence and confirm exact image."
+  },
+  "steinbeck-of-mice-and-men": {
+    "row": 485,
+    "edition": "1937 first U.S. edition",
+    "kind": "original front dust jacket",
+    "file": "steinbeck-of-mice-and-men.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Of_Mice_and_Men_%281937_1st_ed_dust_jacket%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Of_Mice_and_Men_%281937_1st_ed_dust_jacket%29.jpg",
+    "rights": "Commons US public domain, separate dust jacket without copyright notice; retain independent evidence and confirm exact image."
+  },
+  "lee-to-kill-a-mockingbird": {
+    "row": 487,
+    "edition": "1960 first U.S. edition",
+    "kind": "original front dust jacket",
+    "file": "lee-to-kill-a-mockingbird.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/4/4f/To_Kill_a_Mockingbird_%28first_edition_cover%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:To_Kill_a_Mockingbird_%28first_edition_cover%29.jpg",
+    "rights": "Commons US public domain, separate dust jacket without copyright notice; retain independent evidence and confirm exact image."
+  },
+  "malcolm-x-autobiography": {
+    "row": 498,
+    "edition": "1965 first U.S. edition",
+    "kind": "original front dust jacket",
+    "file": "malcolm-x-autobiography.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/9/9b/The_Autobiography_of_Malcolm_X_%281st_ed_dust_jacket_cover%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Autobiography_of_Malcolm_X_%281st_ed_dust_jacket_cover%29.jpg",
+    "rights": "Commons US public domain, separate dust jacket without copyright notice; retain independent evidence and confirm exact image."
+  },
+  "school-index-726667": {
+    "row": 495,
+    "edition": "1940 first U.S. edition",
+    "kind": "original front dust jacket",
+    "file": "school-index-726667.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Native_Son_%281940%29_front_cover%2C_first_edition.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Native_Son_(1940)_front_cover,_first_edition.jpg",
+    "rights": "Commons US public domain; no jacket notice"
+  },
+  "pico-black-boy": {
+    "row": 496,
+    "edition": "1945 first U.S. edition",
+    "kind": "original front dust jacket",
+    "file": "pico-black-boy.webp",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/0/01/Black_Boy_%281945%29_1st_edition_front_cover.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Black_Boy_(1945)_1st_edition_front_cover.jpg",
+    "rights": "Commons US public domain; no jacket notice"
+  },
+  "salinger-catcher-in-rye": {
+    "row": 486,
+    "file": "salinger-catcher-in-rye.webp",
+    "backFile": "salinger-catcher-in-rye-back.webp",
+    "edition": "1951 Little, Brown first dust jacket; archival spread digitally retouched at source",
+    "kind": "original front dust jacket",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Catcher_in_the_Rye_(1951,_first_edition_dust_jacket).jpg",
+    "backSource": "https://commons.wikimedia.org/wiki/File:The_Catcher_in_the_Rye_(1951,_first_edition_dust_jacket).jpg",
+    "rights": "U.S. public-domain jacket; both panels cut from the same spread."
+  },
+  "school-index-308791": {
+    "row": 500,
+    "file": "school-index-308791.webp",
+    "backFile": "school-index-308791-back.webp",
+    "edition": "1969 Random House first dust jacket",
+    "kind": "original front dust jacket",
+    "source": "https://commons.wikimedia.org/wiki/File:I_Know_Why_the_Caged_Bird_Sings_front_and_back_covers_and_spine,_1969_first_edition.webp",
+    "backSource": "https://commons.wikimedia.org/wiki/File:I_Know_Why_the_Caged_Bird_Sings_front_and_back_covers_and_spine,_1969_first_edition.webp",
+    "rights": "U.S. public-domain jacket; both panels cut from the same spread."
+  },
+  "kuhn": {
+    "row": 439,
+    "file": "kuhn.webp",
+    "edition": "1970 second edition, not 1962",
+    "kind": "historical front cover · later edition",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/a/a4/The_Structure_of_Scientific_Revolutions_2nd_edition_Thomas_Kuhn.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Structure_of_Scientific_Revolutions_2nd_edition_Thomas_Kuhn.jpg",
+    "rights": "Commons PD-simple geometry"
+  },
+  "feyerabend-against-method": {
+    "row": 440,
+    "file": "feyerabend-against-method.webp",
+    "edition": "1976 first German edition, not 1975 English",
+    "kind": "historical front cover · German edition",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/9/94/Paul_Feyerabend%2C_Wider_den_Methodenzwang_1976.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Paul_Feyerabend,_Wider_den_Methodenzwang_1976.jpg",
+    "rights": "Commons PD-ineligible; simple content"
+  },
+  "flexner-medical-education": {
+    "row": 344,
+    "file": "flexner-medical-education.webp",
+    "edition": "1910 copy, Wellcome M27616",
+    "kind": "archival front board from this copy; original publisher binding not confirmed",
+    "front": "https://iiif.wellcomecollection.org/image/b33394027_0001.jp2/full/800,/0/default.jpg",
+    "source": "https://wellcomecollection.org/works/qcjfq39g",
+    "rights": "Wellcome Collection Public Domain Mark; both sides from the same copy.",
+    "backFile": "flexner-medical-education-back.webp",
+    "backSource": "https://wellcomecollection.org/works/qcjfq39g/items?canvas=376"
+  },
+  "kybalion": {
+    "row": 273,
+    "file": "kybalion.webp",
+    "edition": "1908 Yogi Publication Society, Chicago",
+    "kind": "historical title page used as cover art; not a binding",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Kybalion_1908.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kybalion_1908.jpg",
+    "rights": "Commons explicit U.S. public domain."
+  },
+  "galileo": {
+    "row": 421,
+    "file": "galileo.webp",
+    "edition": "1632 etching by Stefano della Bella; fourth state",
+    "kind": "historical frontispiece used as cover art; not a binding",
+    "front": "https://www.metmuseum.org/art/collection/search/377632",
+    "source": "https://www.metmuseum.org/art/collection/search/377632",
+    "rights": "The Metropolitan Museum of Art Open Access CC0."
+  },
+  "copernicus": {
+    "row": 422,
+    "file": "copernicus.webp",
+    "edition": "1543 Nuremberg, Johann Petreius first edition",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://commons.wikimedia.org/wiki/File:De_revolutionibus_orbium_coelestium_(Nuremberg_Johann_Petreius_1543)_title_page.jpg",
+    "rights": "Explicit U.S. public domain."
+  },
+  "caro-power-broker": {
+    "row": 80,
+    "file": "caro-power-broker.webp",
+    "edition": "C. M. Stieglitz, 1939",
+    "kind": "archival photograph used as cover art; not the publisher’s jacket",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Robert_Moses_with_Battery_Bridge_model.jpg",
+    "source": "https://hdl.loc.gov/loc.pnp/cph.3c36079",
+    "rights": "Public-domain gift documentation: https://commons.wikimedia.org/wiki/File:Robert_Moses_with_Battery_Bridge_model.jpg"
+  },
+  "road-serfdom": {
+    "row": 148,
+    "file": "hayek-road-to-serfdom.webp",
+    "edition": "1944 George Routledge & Sons first British edition",
+    "kind": "Original front dust jacket",
+    "source": "https://commons.wikimedia.org/wiki/File:The-Road-to-Serfdom-First-Edition1.jpg",
+    "rights": "Wikimedia Commons marks the typography and simple rules as ineligible for copyright."
+  },
+  "grant-passing-great-race": {
+    "row": 157,
+    "file": "grant-passing-great-race.webp",
+    "edition": "1916 Charles Scribner’s Sons first U.S. edition",
+    "kind": "Original title-stamped front publisher’s board",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Passing_of_the_Great_Race_book_cover.jpg",
+    "rights": "Explicit U.S. public domain. Commons identifies first edition. Keep existing eugenics context; historical source not endorsement. Dealer-origin image cropped square to binding."
+  },
+  "school-index-2823020": {
+    "row": 197,
+    "file": "school-index-2823020-original.webp",
+    "edition": "1945 first U.K.",
+    "kind": "Original front dust jacket",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Animal_Farm_-_1st_edition.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Animal_Farm_-_1st_edition.jpg",
+    "rights": "The archive classifies this typographic and geometric cover design as copyright-ineligible; this claim does not cover the novel."
+  },
+  "huxley-brave-new-world-revisited": {
+    "row": 199,
+    "file": "huxley-brave-new-world-revisited-original.webp",
+    "edition": "1958 first American edition",
+    "kind": "Original front dust jacket",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Bnwr-1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bnwr-1.jpg",
+    "rights": "Commons marks public domain/common-property no original authorship; visual comparison required."
+  },
+  "lewis-it-cant-happen-here": {
+    "row": 203,
+    "file": "lewis-it-cant-happen-here-original.webp",
+    "edition": "1935 first U.S. jacket",
+    "kind": "Original front dust jacket",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/6/64/%22It_Can%27t_Happen_Here%22%2C_by_Sinclair_Lewis.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%22It_Can%27t_Happen_Here%22%2C_by_Sinclair_Lewis.jpg",
+    "rights": "Commons U.S. public-domain jacket; no notice on separate jacket"
+  },
+  "kafka-the-trial": {
+    "row": 207,
+    "file": "kafka-the-trial.webp",
+    "edition": "1925 first German edition, Verlag Die Schmiede, Berlin; Der Prozess",
+    "kind": "Original publisher’s front board",
+    "rights": "U.S. public-domain reproduction of the 1925 original publisher’s binding.",
+    "source": "https://www.gutenberg.org/cache/epub/69327/pg69327-images.html"
+  },
+  "dick-man-high-castle": {
+    "row": 209,
+    "file": "dick-man-high-castle-original.webp",
+    "edition": "1962 Putnam first jacket",
+    "kind": "Original front dust jacket",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/a/a6/The_Man_in_the_High_Castle_%281962%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Man_in_the_High_Castle_%281962%29.jpg",
+    "rights": "Commons PD-US nonrenewal for jacket"
+  },
+  "frazer-golden-bough": {
+    "row": 253,
+    "file": "frazer-golden-bough-original.webp",
+    "edition": "London: Macmillan, 1890, Wellcome copy",
+    "kind": "Original front binding",
+    "front": "https://iiif.wellcomecollection.org/image/b21904455_0001.jp2/full/800,/0/default.jpg",
+    "source": "https://wellcomecollection.org/works/qvpb86j6",
+    "rights": "Wellcome Public Domain Mark; first edition with matching publisher mistletoe device."
+  },
+  "descent": {
+    "row": 314,
+    "file": "descent-1871-front.webp",
+    "source": "https://www.biodiversitylibrary.org/item/192632",
+    "edition": "1871 John Murray London first edition, volume I",
+    "kind": "Original publisher binding · matching front and back",
+    "rights": "Smithsonian Libraries scan of the same copy, marked not in copyright by Biodiversity Heritage Library."
+  },
+  "joyce-dubliners": {
+    "row": 361,
+    "file": "joyce-dubliners.webp",
+    "edition": "1914 Grant Richards first edition, London",
+    "kind": "Historical publisher binding · front board",
+    "source": "https://commons.wikimedia.org/wiki/File:Dubliners_(IA_dubliners00joycrich).pdf",
+    "rights": "U.S. public-domain scan from California Digital Library; gilt title on burgundy publisher cloth."
+  },
+  "veblen-leisure-class": {
+    "row": 466,
+    "file": "veblen-leisure-class.webp",
+    "edition": "1899 Macmillan first edition",
+    "kind": "Historical publisher binding · front board",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Theory_of_the_Leisure_Class.pdf",
+    "rights": "U.S. public-domain scan; dark ruled publisher board matches independently documented copies."
+  },
+  "school-index-14459738": {
+    "row": 492,
+    "file": "school-index-14459738-original.webp",
+    "edition": "1987 Knopf first front",
+    "kind": "Original front dust jacket",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Beloved_%281987_1st_ed_dust_jacket_cover%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Beloved_%281987_1st_ed_dust_jacket_cover%29.jpg",
+    "rights": "Commons treats the typography-only front as copyright-ineligible; this does not cover the novel or the rear photograph."
+  },
+  "ellison-invisible-man": {
+    "row": 497,
+    "file": "ellison-invisible-man.webp",
+    "edition": "1952 Random House first U.S. edition",
+    "kind": "Original front dust jacket",
+    "source": "https://commons.wikimedia.org/wiki/File:Invisible_Man_(1952_1st_ed_jacket_cover).jpg",
+    "rights": "Wikimedia Commons documents U.S. public-domain status for the first-edition jacket as issued without a separate notice."
+  },
+  "stoddard-rising-tide": {
+    "row": 158,
+    "file": "stoddard-rising-tide-original.webp",
+    "edition": "1920 Charles Scribner’s Sons, first edition",
+    "kind": "Original front dust jacket",
+    "front": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Dust_jacket%2C_first_edition_of_The_Rising_Tide_of_Color_Against_White_World-Supremacy.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dust_jacket,_first_edition_of_The_Rising_Tide_of_Color_Against_White_World-Supremacy.jpg",
+    "rights": "US public domain: published in 1920. Shown as a historical artifact."
+  },
+  "galton-hereditary-genius": {
+    "row": 297,
+    "file": "galton-hereditary-genius-wellcome.webp",
+    "edition": "1869 London: Macmillan",
+    "kind": "Publisher-style maroon cloth front with gilt pedigree device",
+    "source": "https://wellcomecollection.org/works/sagkkbwg",
+    "rights": "Wellcome Collection Public Domain Mark"
+  },
+  "school-index-12087037": {
+    "file": "school-index-12087037.webp",
+    "edition": "1937 J. B. Lippincott first edition",
+    "kind": "Original front dust jacket",
+    "source": "https://commons.wikimedia.org/wiki/File:Their_Eyes_Were_Watching_God_(1937)_front_cover,_first_edition.jpg",
+    "rights": "Wikimedia Commons documents no separate U.S. copyright notice on the Smithsonian scan of the full jacket."
+  },
+  "cabell-jurgen": {
+    "file": "cabell-jurgen.webp",
+    "edition": "1919 Robert M. McBride first U.S. edition",
+    "kind": "Original front dust jacket by Russel Crofoot",
+    "source": "https://commons.wikimedia.org/wiki/File:Jurgen_Jacket_1919.jpg",
+    "rights": "Explicit U.S. public domain; 1919 cover sourced to Silver Stallion’s Cabell bibliography."
+  },
+  "dreiser-american-tragedy": {
+    "file": "dreiser-american-tragedy.webp",
+    "edition": "1925 Boni & Liveright first U.S. edition, volume II",
+    "kind": "Original front and matching rear dust-jacket panels",
+    "source": "https://commons.wikimedia.org/wiki/File:An_American_Tragedy_volume_2_dust_jacket.jpg",
+    "rights": "Explicit U.S. public domain; front and rear cropped from same Royal Books jacket spread. Source spine explicitly names volume II. Archive spread preserved separately."
+  },
+  "packard-hidden-persuaders": {
+    "row": 117,
+    "file": "packard-hidden-persuaders-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An advertising collage reflects Packard’s critique of hidden persuasion."
+  },
+  "packard-people-shapers": {
+    "row": 119,
+    "file": "packard-people-shapers-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Modular porcelain pieces reflect the book’s concern with shaping behavior."
+  },
+  "lasch-culture-of-narcissism": {
+    "row": 120,
+    "file": "lasch-culture-of-narcissism-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A tarnished mirror frames the book’s critique of self-image."
+  },
+  "mills-power-elite": {
+    "row": 124,
+    "file": "mills-power-elite-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Converging stained glass prisms represent the institutions Mills examines."
+  },
+  "zuboff-surveillance-capitalism": {
+    "row": 125,
+    "file": "zuboff-surveillance-capitalism-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Footprints on a receipt reflect the book’s argument about monetizing behavior."
+  },
+  "james-children-of-men": {
+    "row": 211,
+    "file": "james-children-of-men-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An unfinished paper mobile evokes a world without births."
+  },
+  "king-running-man": {
+    "row": 212,
+    "file": "king-running-man-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An anonymous figure dissolves into studio light, evoking entertainment as coercion."
+  },
+  "shea-wilson-illuminatus": {
+    "row": 284,
+    "file": "shea-wilson-illuminatus-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A punk-zine vortex evokes the novel’s fractured clues and stories."
+  },
+  "wilson-cosmic-trigger": {
+    "row": 285,
+    "file": "wilson-cosmic-trigger-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Nested porcelain spheres suggest the book’s shifting models of belief."
+  },
+  "quigley-tragedy-hope": {
+    "row": 286,
+    "file": "quigley-tragedy-hope-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A changing embroidered thread represents the book’s long sweep of history."
+  },
+  "skousen-naked-capitalist": {
+    "row": 288,
+    "file": "skousen-naked-capitalist-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An empty suit casting a boardroom shadow illustrates the author’s thesis."
+  },
+  "conrad-medicalization": {
+    "row": 319,
+    "file": "conrad-medicalization-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Measuring cups in a kitchen evoke the extension of diagnosis into daily life."
+  },
+  "goffman-asylums": {
+    "row": 325,
+    "file": "goffman-asylums-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A cyanotype floor plan evokes the ordered routines of a closed institution."
+  },
+  "metzl-protest-psychosis": {
+    "row": 327,
+    "file": "metzl-protest-psychosis-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Misregistered speech shapes reflect the book’s study of diagnostic categories and social conflict."
+  },
+  "herman-chomsky-manufacturing-consent": {
+    "row": 112,
+    "file": "herman-chomsky-manufacturing-consent-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Marbled printed columns evoke the book’s argument about media filters."
+  },
+  "amusing-ourselves": {
+    "row": 115,
+    "file": "amusing-ourselves-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A wax impression dissolves into confetti, evoking Postman’s argument about public discourse and entertainment."
+  },
+  "technopoly": {
+    "row": 116,
+    "file": "technopoly-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A warped glazed measuring grid represents the book’s questions about measurement and judgment."
+  },
+  "dick-scanner-darkly": {
+    "row": 210,
+    "file": "dick-scanner-darkly-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Offset print patterns refuse to resolve into one figure, suggesting the novel’s fractured identities."
+  },
+  "roth-plot-against-america": {
+    "row": 213,
+    "file": "roth-plot-against-america-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An imagined neighborhood fading into a radio shadow suggests a family’s changing sense of safety."
+  },
+  "knight-lomas-hiram-key": {
+    "row": 281,
+    "file": "knight-lomas-hiram-key-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A plumb line above limestone suggests the authors’ interpretation of Masonic symbolism."
+  },
+  "baigent-leigh-temple-lodge": {
+    "row": 282,
+    "file": "baigent-leigh-temple-lodge-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Separate enameled shapes suggest a connection the authors propose, rather than an established historical link."
+  },
+  "quigley-anglo-american": {
+    "row": 287,
+    "file": "quigley-anglo-american-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Two misaligned thresholds suggest the book’s inquiry into institutional ties."
+  },
+  "skousen-naked-communist": {
+    "row": 289,
+    "file": "skousen-naked-communist-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Accordion-fold paper suggests how Cold War arguments unfold in the author’s account."
+  },
+  "mullins-secrets-federal-reserve": {
+    "row": 291,
+    "file": "mullins-secrets-federal-reserve-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Unresolved letterpress marks evoke the book’s interpretation of banking, not evidence for its claims."
+  },
+  "mad-in-america": {
+    "row": 328,
+    "file": "mad-in-america-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Displaced brass numbers evoke the book’s historical criticism of institutions."
+  },
+  "skloot-henrietta-lacks": {
+    "row": 339,
+    "file": "skloot-henrietta-lacks-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Translucent circles and pinholes suggest cell lineage and the book’s questions about consent."
+  },
+  "debord-society-spectacle": {
+    "row": 114,
+    "file": "debord-society-spectacle-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Crumpled ticket booth against a halo of glare evokes Debord’s critique of mediated experience."
+  },
+  "packard-status-seekers": {
+    "row": 118,
+    "file": "packard-status-seekers-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A too-large footprint on a lacquered stair evokes Packard’s analysis of status seeking."
+  },
+  "burgess-wanting-seed": {
+    "row": 214,
+    "file": "burgess-wanting-seed-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An inverted greenhouse evokes the novel’s satire of population anxiety and social engineering."
+  },
+  "brunner-sheep-look-up": {
+    "row": 215,
+    "file": "brunner-sheep-look-up-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Small white traces under a heavy graphite horizon evoke the novel’s environmental collapse."
+  },
+  "knight-the-brotherhood": {
+    "row": 280,
+    "file": "knight-the-brotherhood-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A clear circle in frosted glass evokes the book’s inquiry into a closed institution."
+  },
+  "baigent-leigh-lincoln-holy-blood": {
+    "row": 283,
+    "file": "baigent-leigh-lincoln-holy-blood-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Disconnected marks across wax evoke the book’s disputed lineage hypothesis."
+  },
+  "creature-from-jekyll-island": {
+    "row": 290,
+    "file": "creature-from-jekyll-island-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A marsh shoreline becomes a circular groove, evoking the location at the center of the book’s banking-origin account."
+  },
+  "cooper-behold-pale-horse": {
+    "row": 292,
+    "file": "cooper-behold-pale-horse-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A white horse-shaped absence reflects the book’s title and speculative tone."
+  },
+  "allen-none-dare-conspiracy": {
+    "row": 293,
+    "file": "allen-none-dare-conspiracy-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Interrupted blocks of type evoke the authors’ argument, without depicting it as established history."
+  },
+  "coleman-committee-of-300": {
+    "row": 294,
+    "file": "coleman-committee-of-300-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An incomplete counting frame evokes the book’s numerical premise without asserting its claims."
+  },
+  "estulin-bilderberg-group": {
+    "row": 295,
+    "file": "estulin-bilderberg-group-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A lifted conference rug suggests the book’s attempt to look behind closed meetings."
+  },
+  "truth-drug-companies": {
+    "row": 330,
+    "file": "truth-drug-companies-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An abacus casting elongated shadows evokes the book’s critique of pharmaceutical-industry economics."
+  },
+  "bad-pharma": {
+    "row": 332,
+    "file": "bad-pharma-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Gaps in a folded carton’s grid evoke the book’s argument about incomplete evidence."
+  },
+  "jones": {
+    "row": 340,
+    "file": "jones-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An unopened envelope casts a courthouse shadow, evoking the history of ethical betrayal."
+  },
+  "fred-gray": {
+    "row": 341,
+    "file": "fred-gray-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An open folder and a sealed one evoke the book’s legal history."
+  },
+  "radium-girls": {
+    "row": 343,
+    "file": "radium-girls-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A missing clock numeral evokes the dial workers’ trade and the absence of accountability."
+  }
+};
+
+// Public-domain originals batch from Internet Archive scans (Dec 2026).
+Object.assign(window.ForgottenCensoredOriginals,{
+  "agrippa-occult-philosophy": {
+    "file": "agrippa-occult-philosophy-original.webp",
+    "edition": "Johannes Soter, Cologne, 1533 (first complete edition); McGill University Library",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/McGillLibrary-osl_henrici-cornelii-agrippae_folioA279o1533-19978",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "bacon-new-atlantis": {
+    "file": "bacon-new-atlantis-original.webp",
+    "edition": "William Lee, London, 1627 (first edition; New Atlantis was first published at the back of this volume) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/McGillLibrary-osl_sylua-syluarum_WZ250B1283s1627-43895",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "bakunin": {
+    "file": "bakunin-original.webp",
+    "edition": "Benj. R. Tucker, New York, 1895 printing of the first English translation (French original 1882) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/godstate00baku_1",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "barrett-the-magus": {
+    "file": "barrett-the-magus-original.webp",
+    "edition": "Lackington, Allen, London, 1801 (first edition)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/b22006795",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "barruel-jacobinism": {
+    "file": "barruel-jacobinism-original.webp",
+    "edition": "T. Burton, London, 1797 (first English translation, vol. 1) title page; Eighteenth Century Collections microfilm image",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/bim_eighteenth-century_memoirs-illustrating-th_barruel-abb-augustin_1797_1",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "baudelaire-fleurs": {
+    "file": "baudelaire-fleurs-original.webp",
+    "edition": "Poulet-Malassis et De Broise, Paris, 1857 (first edition, the one prosecuted)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/lesfleursdum00baud",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "bernays-crystallizing-public-opinion": {
+    "file": "bernays-crystallizing-public-opinion-original.webp",
+    "edition": "Liveright Publishing, New York, 1934 reprint of the 1923 Boni and Liveright first edition (no 1923 copy found); dark cloth with boxed title",
+    "kind": "original front binding",
+    "source": "https://archive.org/details/bernays-edward-l.-crystallizing-public-opinion-1923-1934_202107",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "bernays-propaganda": {
+    "file": "bernays-propaganda-original.webp",
+    "edition": "Horace Liveright, 1928 first edition title page (faint Boston Public Library stamp)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/propaganda00bern_0",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "blavatsky-isis-unveiled": {
+    "file": "blavatsky-isis-unveiled-original.webp",
+    "edition": "J. W. Bouton, New York, 1877 (first edition, vol. 1)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/cu31924092304579",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "boccaccio-decameron": {
+    "file": "boccaccio-decameron-original.webp",
+    "edition": "Giunti, Florence, 1573 (the edition expurgated under the Council of Trent)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/ildecamerondimes00bocc",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "book-abramelin": {
+    "file": "book-abramelin-original.webp",
+    "edition": "John M. Watkins, London, 1898 (first English edition, Mathers translation)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/dli.ministry.10516",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "book-of-enoch": {
+    "file": "book-of-enoch-original.webp",
+    "edition": "J. H. Parker, Oxford, 1832 (Richard Laurence translation, second edition; first English translation 1821) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/india.history.resource.37847",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "bruno-expulsion": {
+    "file": "bruno-expulsion-original.webp",
+    "edition": "London [printed by John Charlewood with a false Paris imprint], 1584 (first edition) title page; microfilm image from Early English Books, signed Hans Sloane",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/bim_early-english-books-1475-1640_spaccio-de-la-bestia-tri_1584",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "burke": {
+    "file": "burke-original.webp",
+    "edition": "J. Dodsley, London, 1790 second edition (same year as the first) title page; Eighteenth Century Collections microfilm image",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/bim_eighteenth-century_reflections-on-the-revol_burke-edmund_1790_0",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "calef": {
+    "file": "calef-original.webp",
+    "edition": "Nath. Hillar and Joseph Collyer, London, 1700 (first edition; burned in Harvard Yard by order of Increase Mather)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/morewondersofinv1700cale",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "calvin-institutes": {
+    "file": "calvin-institutes-original.webp",
+    "edition": "Thomas Platter and Balthasar Lasius, Basel, 1536 (first edition) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/christianaerelig00calv",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "carus-devil": {
+    "file": "carus-devil-original.webp",
+    "edition": "Open Court, Chicago, 1900 (first edition)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/historyofdevilid1900caru",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "chamberlain-foundations": {
+    "file": "chamberlain-foundations-original.webp",
+    "edition": "F. Bruckmann, Munich, 1899 (first edition) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/diegrundlagendes01chamuoft",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "cleland-fanny-hill": {
+    "file": "cleland-fanny-hill-original.webp",
+    "edition": "G. Fenton, London, 1749 (first edition, vol. 1)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/clelandfannyhill01",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "conquest": {
+    "file": "conquest-original.webp",
+    "edition": "Chapman and Hall, London, 1906 (first English edition; French original 1892) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/cu31924030360717",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "crowley-book-lies": {
+    "file": "crowley-book-lies-original.webp",
+    "edition": "Wieland and Co., London, 1913 per archive.org record (first edition; date not independently confirmed from the scan)",
+    "kind": "original front binding",
+    "source": "https://archive.org/details/bookoflies0000unse_o9x3",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "crowley-magick-theory": {
+    "file": "crowley-magick-theory-original.webp",
+    "edition": "Privately published (Lecram Press), Paris, 1929 (first edition)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/b29825064",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "darwin": {
+    "file": "darwin-original.webp",
+    "edition": "John Murray, 1859 first edition title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/onoriginofspec00darw",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "dearborn-international-jew": {
+    "file": "dearborn-international-jew-original.webp",
+    "edition": "Dearborn Publishing Company, Dearborn, Mich., vol. 3 Jewish Influences in American Life (first edition; third of four volumes, 1920-22) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/TheInternationalJewJewishInfluences",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "defoe-devil": {
+    "file": "defoe-devil-original.webp",
+    "edition": "T. Warner, London, 1726 (first edition)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/politicalhistory1726defo",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "dostoevsky-grand-inquisitor": {
+    "file": "dostoevsky-grand-inquisitor-original.webp",
+    "edition": "William Heinemann, London (first English translation by Constance Garnett; contains The Grand Inquisitor) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/in.ernet.dli.2015.154654",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "drake": {
+    "file": "drake-original.webp",
+    "edition": "W. Elliot Woodward, Roxbury, Mass., 1866 (first edition, vol. 1)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/witchcraftdelusi01drak",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "dugdale-the-jukes": {
+    "file": "dugdale-the-jukes-original.webp",
+    "edition": "G. P. Putnams Sons, 1891 printing in the Questions of the Day series (first edition 1877, same series); red cloth with title",
+    "kind": "original front binding",
+    "source": "https://archive.org/details/thejukes0000rldu",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "erasmus-praise-folly": {
+    "file": "erasmus-praise-folly-original.webp",
+    "edition": "Hieronymus Froben, Basel, 1540 edition title page (first edition 1511 not available)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/moriaeencomiumid00eras",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "feuerbach-essence-christianity": {
+    "file": "feuerbach-essence-christianity-original.webp",
+    "edition": "Otto Wigand, Leipzig, 1843 (second edition; first edition 1841) title page; Bavarian State Library",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/10773492bsb",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "flaubert-madame-bovary": {
+    "file": "flaubert-madame-bovary-original.webp",
+    "edition": "Michel Levy freres, Paris, 1857 (first book edition)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/madamebovarymurs21flau",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "fort": {
+    "file": "fort-original.webp",
+    "edition": "Boni and Liveright, 1919 first edition; clean title page from the same Cornell copy",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/cu31924012243048",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "foxe": {
+    "file": "foxe-original.webp",
+    "edition": "John Day, London, 1563 (first English edition) title page; Early English Books microfilm scan",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/bim_early-english-books-1475-1640_actes-and-monuments-_foxe-john_1563",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "frost-secret-societies-europe": {
+    "file": "frost-secret-societies-europe-original.webp",
+    "edition": "Tinsley Brothers, London, 1876 (first edition, vol. 1) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/secretsocietieso01fros",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "galton-inquiries-human-faculty": {
+    "file": "galton-inquiries-human-faculty-original.webp",
+    "edition": "Macmillan, London, 1883 (first edition) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/inquiriesintohu00galt",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "gibbon-decline-fall-roman-empire": {
+    "file": "gibbon-decline-fall-roman-empire-original.webp",
+    "edition": "W. Strahan and T. Cadell, London, 1781 (first edition, vol. 2) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/declineandfallof02gibb",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "gobineau-inequality-races": {
+    "file": "gobineau-inequality-races-original.webp",
+    "edition": "William Heinemann, London, 1915 (first English translation; French original 1853-55) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/inequalityofhuma00gobi",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "goddard-kallikak-family": {
+    "file": "goddard-kallikak-family-original.webp",
+    "edition": "Macmillan, 1912 first edition title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/kallikakfamilya00goddgoog",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "goldman-essays": {
+    "file": "goldman-essays-original.webp",
+    "edition": "Mother Earth Publishing Association, New York, 1910 (first edition) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/anarchismandoth00havegoog",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "goldman-russia": {
+    "file": "goldman-russia-original.webp",
+    "edition": "Doubleday, Page, Garden City, 1923 (first edition) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/mydisillusionmen00golduoft",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "heckethorn-secret-societies": {
+    "file": "heckethorn-secret-societies-original.webp",
+    "edition": "Richard Bentley, London, 1875 (first edition, vol. 1) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/cu31924092567050",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "helper-impending-crisis": {
+    "file": "helper-impending-crisis-original.webp",
+    "edition": "Burdick Brothers, New York, 1857 (first edition)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/impendingcris00help",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "hermetic-museum": {
+    "file": "hermetic-museum-original.webp",
+    "edition": "Hermann a Sande, Frankfurt, 1678 (enlarged edition; first edition 1625) engraved title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/musaeumhermeticu00meri",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "hobbes-leviathan": {
+    "file": "hobbes-leviathan-original.webp",
+    "edition": "Andrew Crooke, London, 1651 (first edition)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/leviathanormatte00hobb_3",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "holbach": {
+    "file": "holbach-original.webp",
+    "edition": "Londres [actually Amsterdam, Marc-Michel Rey], 1770 (first edition, published under a false name) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/b30528586_0001",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "index": {
+    "file": "index-original.webp",
+    "edition": "Tridentine Index of Prohibited Books, 1564 (the 1559 Pauline Index is not scanned); faint scan",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/bub_gb_idsWUxWHcQAC",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "james-daemonologie": {
+    "file": "james-daemonologie-original.webp",
+    "edition": "Robert Waldegrave, Edinburgh, 1597 (first edition); Early English Books microfilm image",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/bim_early-english-books-1475-1640_daemonologie-in-forme-o_james-i_1597",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "key-of-solomon": {
+    "file": "key-of-solomon-original.webp",
+    "edition": "George Redway, London, 1889 (first English edition, Mathers translation)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/the-key-of-solomon-the-king-clavicula-salomonis-1889-s.-l.-mac-gregor-mathers",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "le-bon-crowd": {
+    "file": "le-bon-crowd-original.webp",
+    "edition": "Macmillan, New York, 1896 (first American edition of the English translation; original French 1895); grey-blue cloth with boxed title",
+    "kind": "original front binding",
+    "source": "https://archive.org/details/le-bon-gustave.-the-crowd.-a-study-of-the-popular-mind-1896_202106",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "le-bon-psychology-revolution": {
+    "file": "le-bon-psychology-revolution-original.webp",
+    "edition": "T. Fisher Unwin, London, 1913 (first English edition, translated by Bernard Miall; original French 1912); purple cloth with title",
+    "kind": "original front binding",
+    "source": "https://archive.org/details/cu31924024309753",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "lea-inquisition": {
+    "file": "lea-inquisition-original.webp",
+    "edition": "Harper and Brothers, New York, first edition 1887-88, vol. 2",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/historyinquisiti02leah",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "lenin-state-revolution": {
+    "file": "lenin-state-revolution-original.webp",
+    "edition": "1926 English edition containing The State and Revolution (Russian original 1918) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/imperialismstate0000nlen",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "levi-history-of-magic": {
+    "file": "levi-history-of-magic-original.webp",
+    "edition": "William Rider, London, 1922 printing of the first English translation (A. E. Waite, 1913; French original 1860)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/historyofmagicin00lv",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "levi-transcendental-magic": {
+    "file": "levi-transcendental-magic-original.webp",
+    "edition": "Germer Bailliere, Paris, 1861 (second edition; first 1854-56)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/b24884340_0002",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "lewis-the-monk": {
+    "file": "lewis-the-monk-original.webp",
+    "edition": "J. Bell, London, 1796 (first edition, vol. 1); Eighteenth Century Collections microfilm image",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/bim_eighteenth-century_the-monk-a-romance-in-_lewis-m-g_1796_1",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "limborch": {
+    "file": "limborch-original.webp",
+    "edition": "London, 1731 (first English translation by Samuel Chandler; Latin original 1692)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/theinquisition00limb",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "lippmann-phantom-public": {
+    "file": "lippmann-phantom-public-original.webp",
+    "edition": "Harcourt, Brace, 1925 first edition title page (red Withdrawn library stamp)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/phantompublic0000walt",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "lippmann-public-opinion": {
+    "file": "lippmann-public-opinion-original.webp",
+    "edition": "Harcourt, Brace, 1922 first edition title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/publicopinion0000walt_g1l7",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "llorente": {
+    "file": "llorente-original.webp",
+    "edition": "G. B. Whittaker, London, 1826 (English abridged translation; French original 1817-18); low-resolution Google scan",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/historyinquisit01llorgoog",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "luther-babylonian-captivity": {
+    "file": "luther-babylonian-captivity-original.webp",
+    "edition": "Johann Pruss, Strasbourg, 1520 (early edition, first year of publication) title page; the scan shows the front of a plain later binding with the title lettered on it",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/case_c_6552_518",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "machiavelli-prince": {
+    "file": "machiavelli-prince-original.webp",
+    "edition": "Domenico Giglio, Venice, 1554 edition (first edition 1532 not available) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/ilprencipedinico00mach",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "mackay-popular-delusions": {
+    "file": "mackay-popular-delusions-original.webp",
+    "edition": "Richard Bentley, London, 1841 (first edition, vol. 3; original red blind-stamped cloth)",
+    "kind": "original front binding",
+    "source": "https://archive.org/details/b33487960_0003",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "maimonides-guide-perplexed": {
+    "file": "maimonides-guide-perplexed-original.webp",
+    "edition": "George Routledge, London, 1904 (Friedlander translation, second edition) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/guideforperplexe00maimiala",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "malthus-principle-population": {
+    "file": "malthus-principle-population-original.webp",
+    "edition": "J. Johnson, London, 1798 (first edition, published anonymously) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/essayonprinciple00malt_1",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "man-machine": {
+    "file": "man-machine-original.webp",
+    "edition": "W. Owen, London, 1749 (first English translation; French original Leiden 1747/48) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/b30535591",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "marx-capital-vol-1": {
+    "file": "marx-capital-vol-1-original.webp",
+    "edition": "Otto Meissner, Hamburg, 1867 (first edition, vol. 1) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/daskapitalkritik67marx",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "marx-engels-communist-manifesto": {
+    "file": "marx-engels-communist-manifesto-original.webp",
+    "edition": "London, February 1848 (first edition) printed wrapper",
+    "kind": "original front binding",
+    "source": "https://archive.org/details/manifest-der-kommunistischen-partei_202204",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "mather": {
+    "file": "mather-original.webp",
+    "edition": "Benjamin Harris, Boston, 1693 (first edition); section title page The Tryals of Several Witches; Early English Books microfilm image",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/bim_early-english-books-1641-1700_the-wonders-of-the-invis_mather-cotton_1693",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "maturin-melmoth-wanderer": {
+    "file": "maturin-melmoth-wanderer-original.webp",
+    "edition": "Archibald Constable, Edinburgh, 1820 (first edition, vol. 1)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/melmothwanderert01matu",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "michelet": {
+    "file": "michelet-original.webp",
+    "edition": "E. Dentu (Collection Hetzel), Paris, 1862 (first edition)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/1862lasorcire00mich",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "mutual-aid": {
+    "file": "mutual-aid-original.webp",
+    "edition": "William Heinemann, London, 1904 printing (first edition 1902); blue cloth with gilt title",
+    "kind": "original front binding",
+    "source": "https://archive.org/details/mutualaidfactoro0000pete",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "new-lands": {
+    "file": "new-lands-original.webp",
+    "edition": "Boni and Liveright, New York, 1923 (first edition; cloth with stamped title)",
+    "kind": "original front binding",
+    "source": "https://archive.org/details/newlands00fort",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "nietzsche-antichrist": {
+    "file": "nietzsche-antichrist-original.webp",
+    "edition": "Alfred A. Knopf, New York, 1918 (first separate English edition, H. L. Mencken translation; German original 1895)",
+    "kind": "original front binding",
+    "source": "https://archive.org/details/antichrist0000niet_z1z4",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "nietzsche-beyond-good-evil": {
+    "file": "nietzsche-beyond-good-evil-original.webp",
+    "edition": "C. G. Naumann, Leipzig, 1886 (first edition) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/bub_gb_YIURAAAAYAAJ",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "nietzsche-zarathustra": {
+    "file": "nietzsche-zarathustra-original.webp",
+    "edition": "C. G. Naumann, Leipzig, 1895 edition title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/alsosprachzarat00nietgoog",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "paine": {
+    "file": "paine-original.webp",
+    "edition": "R. Bell, Philadelphia, 1776 (first edition, published anonymously) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/commonsenseaddre00pain_2",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "paine-age-of-reason": {
+    "file": "paine-age-of-reason-original.webp",
+    "edition": "Printed for the Booksellers, London, 1796 (Part 2; Part 1 first published Paris 1794)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/ageofreasonbeing1796pain",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "pico-laughing-boy": {
+    "file": "pico-laughing-boy-original.webp",
+    "edition": "Literary Guild of America, 1929 (book club issue of the 1929 first edition)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/laughingboy0000oliv_a6n7",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "pike-morals-and-dogma": {
+    "file": "pike-morals-and-dogma-original.webp",
+    "edition": "Robert Macoy, New York, 1878 printing (first edition Charleston 1871)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/cu31924030324994",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "porete-mirror-simple-souls": {
+    "file": "porete-mirror-simple-souls-original.webp",
+    "edition": "Burns, Oates and Washbourne / Benziger Brothers, 1927 (first modern English edition, Clare Kirchberger; author then unidentified)",
+    "kind": "original front binding",
+    "source": "https://archive.org/details/mirrorofsimpleso00unse",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "protocols-elders-zion": {
+    "file": "protocols-elders-zion-original.webp",
+    "edition": "The Britons, London, 1920, third edition (first English edition appeared earlier the same year) title page of the forgery",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/jewishperilproto00nilu",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "proudhon": {
+    "file": "proudhon-original.webp",
+    "edition": "Benj. R. Tucker, Princeton, Mass., 1876 (first English translation; French original 1840) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/what-is-property",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "renan-life-jesus": {
+    "file": "renan-life-jesus-original.webp",
+    "edition": "Michel Levy freres, Paris, 1863 (first year of publication) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/viedejsus00renauoft",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "rights": {
+    "file": "rights-original.webp",
+    "edition": "J. S. Jordan, London, 1792 printing of Part 1 (first published 1791) title page; Eighteenth Century Collections microfilm image",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/bim_eighteenth-century_rights-of-man-being-an-_paine-thomas_1792_0",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "robison-proofs-conspiracy": {
+    "file": "robison-proofs-conspiracy-original.webp",
+    "edition": "Creech, Edinburgh, and Cadell and Davies, London, 1797 (first edition) title page; Eighteenth Century Collections microfilm image",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/bim_eighteenth-century_proofs-of-a-conspiracy-a_robison-john_1797",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "rosenberg-myth-twentieth-century": {
+    "file": "rosenberg-myth-twentieth-century-original.webp",
+    "edition": "Hoheneichen-Verlag, Munich, 1930 (first edition) title page; the facing author photograph is deliberately not included",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/dermythusdes20ja0000rose",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "rousseau-emile": {
+    "file": "rousseau-emile-original.webp",
+    "edition": "Jean Neaulme, Amsterdam, 1762 (first edition year, vol. 1)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/mileoudelduc01rous",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "sacher-masoch-venus-in-furs": {
+    "file": "sacher-masoch-venus-in-furs-original.webp",
+    "edition": "J. G. Cotta, Stuttgart, 1878 edition of Das Vermaechtniss Kains part 1, the cycle containing Venus im Pelz (first 1870); Bavarian State Library",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/11722313bsb",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "sade-justine": {
+    "file": "sade-justine-original.webp",
+    "edition": "Hollande [Paris], 1797 expanded version, vol. 4 (original Justine 1791 not scanned)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/lanouvellejusti00sadegoog",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "sade-philosophy-bedroom": {
+    "file": "sade-philosophy-bedroom-original.webp",
+    "edition": "London [actually Paris], 1795 (first edition, vol. 1); Eighteenth Century Collections microfilm image",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/bim_eighteenth-century_la-philosophie-dans-le-b_sade-doatien-alphonse-f_1795_1",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "sanger-pivot-of-civilization": {
+    "file": "sanger-pivot-of-civilization-original.webp",
+    "edition": "Brentanos, 1922 first edition title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/pivotofcivilizat00sanguoft",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "sanger-what-every-girl": {
+    "file": "sanger-what-every-girl-original.webp",
+    "edition": "Sentinel Printing, Reading, Penn., 1913 (early pamphlet edition)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/b28091188",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "sanger-woman-new-race": {
+    "file": "sanger-woman-new-race-original.webp",
+    "edition": "Truth Publishing, New York, 1921 printing (first edition Brentanos 1920 uses the same cover design); teal cloth with title",
+    "kind": "original front binding",
+    "source": "https://archive.org/details/bwb_W9-DJN-340",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "scot-discoverie-witchcraft": {
+    "file": "scot-discoverie-witchcraft-original.webp",
+    "edition": "Elliot Stock, London, 1886 reprint of the 1584 first edition (no 1584 scan available)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/discoverieofwitc00scot",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "sinclair-moneychangers": {
+    "file": "sinclair-moneychangers-original.webp",
+    "edition": "B. W. Dodge, New York, 1908 (first edition; green cloth with illustration)",
+    "kind": "original front binding",
+    "source": "https://archive.org/details/cu31924021690957",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "sinclair-oil": {
+    "file": "sinclair-oil-original.webp",
+    "edition": "Albert and Charles Boni, New York, 1927 (first edition, third printing)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/oil0000upto",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "sinclair-profits-of-religion": {
+    "file": "sinclair-profits-of-religion-original.webp",
+    "edition": "Published by the author, Pasadena, 1918 (first edition; red cloth with stamped title)",
+    "kind": "original front binding",
+    "source": "https://archive.org/details/profitsofreligion00sincrich",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "social-contract": {
+    "file": "social-contract-original.webp",
+    "edition": "Marc-Michel Rey, Amsterdam, 1762 (first edition year) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/ducontratso00rous",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "sorel-reflections-on-violence": {
+    "file": "sorel-reflections-on-violence-original.webp",
+    "edition": "Marcel Riviere, Paris, 1910 (second edition; first book edition 1908) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/rflexionssurla00soreuoft",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "stirner-ego-own": {
+    "file": "stirner-ego-own-original.webp",
+    "edition": "Otto Wigand, Leipzig, 1845 on title page (first edition, issued late 1844) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/dereinzigeundsei00stir",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "stopes-married-love": {
+    "file": "stopes-married-love-original.webp",
+    "edition": "G. P. Putnams Sons, London, 1919 seventh edition (first edition Fifield 1918)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/b32810386",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "strauss-life-jesus": {
+    "file": "strauss-life-jesus-original.webp",
+    "edition": "C. F. Osiander, Tubingen, first edition, vol. 2 title page (vol. 1 appeared 1835, vol. 2 1836)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/bub_gb_vn4sAAAAYAAJ",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "tarbell-standard-oil": {
+    "file": "tarbell-standard-oil-original.webp",
+    "edition": "McClure, Phillips, vol. 1 title page dated 1905 (MCMV), copyright 1904; orange publisher device",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/historyofstandar00tarbuoft",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "thoreau-civil-disobedience": {
+    "file": "thoreau-civil-disobedience-original.webp",
+    "edition": "Elizabeth Peabody, Boston, 1849 (first publication of Resistance to Civil Government) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/aestheticpapers00peabrich",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "tyndale-new-testament": {
+    "file": "tyndale-new-testament-original.webp",
+    "edition": "Samuel Bagster, London, 1836 reprint of the 1526 Tyndale text (no 1526 scan available)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/newtestamentofo00tynd",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "veblen-business-enterprise": {
+    "file": "veblen-business-enterprise-original.webp",
+    "edition": "Scribner's, 1904 first edition title page, stamped United States Steel Library",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/theoryofbusiness0000thor_a6q2",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "vestiges": {
+    "file": "vestiges-original.webp",
+    "edition": "John Churchill, London, 1844 (first edition, published anonymously) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/vestigesnatural00chagoog",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "walker-appeal": {
+    "file": "walker-appeal-original.webp",
+    "edition": "Boston, 1830 (third and last edition; first edition 1829)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/walkersappealinf00walk",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "walpole-castle-otranto": {
+    "file": "walpole-castle-otranto-original.webp",
+    "edition": "William Bathoe and Thomas Lownds, London, 1765 (second edition; first edition dated 1765, issued December 1764)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/castleofotrantog00walp_0",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "weyer-de-praestigiis-daemonum": {
+    "file": "weyer-de-praestigiis-daemonum-original.webp",
+    "edition": "Johannes Oporinus, Basel, 1563 (first edition)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/depraestigiisdae00weye",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "weyer-pseudomonarchia-daemonum": {
+    "file": "weyer-pseudomonarchia-daemonum-original.webp",
+    "edition": "Oporinus, Basel, 1577 edition (first to include the Pseudomonarchia daemonum appendix)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/JohannisWieriDePraestigiisDaemonumE",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "witch-cult": {
+    "file": "witch-cult-original.webp",
+    "edition": "Clarendon Press, Oxford, 1921 (first edition)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/witchcultinweste21murr",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "zola-the-soil": {
+    "file": "zola-the-soil-original.webp",
+    "edition": "Vizetelly, London, 1888 (the English edition that led to Vizetellys prosecution)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/thesoil00zolauoft",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  }
+});
+
+// Individually illustrated fronts, batch 4.
+Object.assign(window.ForgottenCensoredOriginals,{
+  "valentine-strength-of-the-pack": {
+    "row": 17,
+    "file": "valentine-strength-of-the-pack-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Converging ochre panes suggest the networks Valentine describes."
+  },
+  "seymour-last-circle": {
+    "row": 60,
+    "file": "seymour-last-circle-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A broken paper ring evokes the book’s uncertain connections."
+  },
+  "nagorski-nazi-hunters": {
+    "row": 65,
+    "file": "nagorski-nazi-hunters-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Angled courthouse light falls on an empty witness stand, evoking postwar efforts to bring fugitives to trial."
+  },
+  "lichtblau-nazis-next-door": {
+    "row": 66,
+    "file": "lichtblau-nazis-next-door-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A suburban porch becomes a stack of index cards, evoking the investigation of postwar resettlement."
+  },
+  "hersh-price-of-power": {
+    "row": 74,
+    "file": "hersh-price-of-power-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A folded press release over a carbon copy contrasts public statements with the private record."
+  },
+  "mayer-dark-side": {
+    "row": 77,
+    "file": "mayer-dark-side-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A bare desk casts a shadow broken into black redaction bars, evoking the secrecy Mayer investigates."
+  },
+  "chomsky-necessary-illusions": {
+    "row": 113,
+    "file": "chomsky-necessary-illusions-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Light cut through layers of paper evokes Chomsky’s critique of media."
+  },
+  "golding-lord-of-flies": {
+    "row": 206,
+    "file": "golding-lord-of-flies-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A weathered shoreline evoke the novel’s fragile social order."
+  },
+  "lifton-the-nazi-doctors": {
+    "row": 316,
+    "file": "lifton-the-nazi-doctors-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Scratched metal and limestone suggest the bureaucratic machinery Lifton examines."
+  },
+  "medical-nemesis": {
+    "row": 318,
+    "file": "medical-nemesis-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A folded ruler rendered as a linocut evokes Illich’s critique of institutional medicine."
+  },
+  "anatomy-epidemic": {
+    "row": 329,
+    "file": "anatomy-epidemic-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Torn indigo paper and visible stitches evoke the questions Whitaker raises."
+  },
+  "jaynes-origin-consciousness": {
+    "row": 438,
+    "file": "jaynes-origin-consciousness-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Engraved waves turn into a handwritten mark, evoking Jaynes’s hypothesis about voices and thought."
+  },
+  "hynek-ufo-experience": {
+    "row": 444,
+    "file": "hynek-ufo-experience-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Sight lines from a ruled notebook emphasize Hynek’s study of reports rather than an explanation."
+  }
+});
+
+// Individually illustrated fronts.
+Object.assign(window.ForgottenCensoredOriginals, {
+  "stockwell-search-enemies": {
+    "row": 18,
+    "file": "stockwell-search-enemies-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A reflected map nearly disappears behind amber condensation, evoking Stockwell’s reassessment of how the agency saw its enemies."
+  },
+  "baer-company-we-keep": {
+    "row": 20,
+    "file": "baer-company-we-keep-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Two places at a café table evoke a memoir of colleagues becoming partners."
+  },
+  "baer-see-no-evil": {
+    "row": 21,
+    "file": "baer-see-no-evil-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Torn notebook leaves form an eye-shaped gap, evoking the memoir’s tension between witnessing and silence."
+  },
+  "harding-snowden-files": {
+    "row": 28,
+    "file": "harding-snowden-files-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Pinpoints of light pierce folded magenta note sheets, evoking reporting through layers of secrecy."
+  },
+  "weiner-legacy-of-ashes": {
+    "row": 29,
+    "file": "weiner-legacy-of-ashes-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Layers of eroded newsprint expose vermilion, evoking an institutional history pieced together through the public record."
+  },
+  "talbot-devils-chessboard": {
+    "row": 30,
+    "file": "talbot-devils-chessboard-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A filing drawer throws fractured shadows across linen, evoking the biography’s account of institutional influence."
+  },
+  "bain-control-of-candy-jones": {
+    "row": 39,
+    "file": "bain-control-of-candy-jones-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A blank silhouette interrupts illegible transcript marks, evoking a disputed account."
+  },
+  "jacobsen-pentagons-brain": {
+    "row": 69,
+    "file": "jacobsen-pentagons-brain-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Translucent sheets form a pentagonal mass, evoking research conducted behind layers of secrecy."
+  },
+  "jfk-unspeakable": {
+    "row": 87,
+    "file": "jfk-unspeakable-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Unused microphones at a conference table evoke diplomacy and what the author sees as left unsaid."
+  },
+  "best-evidence": {
+    "row": 91,
+    "file": "best-evidence-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Parallel ink traces on a catalog folder evoke Lifton’s contested interpretation of the record."
+  },
+  "case-closed-posner": {
+    "row": 92,
+    "file": "case-closed-posner-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A shut archive box and diagonal blue label evoke scrutiny of the case record."
+  },
+  "bugliosi-reclaiming-history": {
+    "row": 93,
+    "file": "bugliosi-reclaiming-history-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Differently bound transcripts and a purple page flag foreground Bugliosi’s review of the evidentiary record."
+  },
+  "bradbury-fahrenheit-451": {
+    "row": 200,
+    "file": "bradbury-fahrenheit-451-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A red notch crosses fading letterpress type, evoking the novel’s suppression of reading."
+  },
+  "atwood-handmaids-tale": {
+    "row": 202,
+    "file": "atwood-handmaids-tale-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A closed door disappears into narrow ink marks, evoking the novel’s restrictions and isolation."
+  },
+  "cremo-thompson-forbidden-archeology": {
+    "row": 435,
+    "file": "cremo-thompson-forbidden-archeology-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A classification ribbon winds through cut-paper strata, suggesting competing interpretations of archaeological finds."
+  },
+  "vallee-dimensions": {
+    "row": 448,
+    "file": "vallee-dimensions-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A prism separates archival fragments, echoing Vallée’s comparison of witness accounts and folklore."
+  },
+  "school-index-23484801": {
+    "row": 201,
+    "file": "school-index-23484801-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A folded page lifts above regimented violet shadows, evoking the novel’s conflict over free will and its omitted final chapter."
+  },
+  "chariots-gods": {
+    "row": 433,
+    "file": "chariots-gods-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A brass museum placard reflected in ceramic suggests interpretation rather than corroboration."
+  },
+  "sitchin-twelfth-planet": {
+    "row": 434,
+    "file": "sitchin-twelfth-planet-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A translucent lilac square interrupts clay-like rubbings, evoking a modern speculative interpretation laid over ancient material."
+  },
+  "hancock-magicians-gods": {
+    "row": 437,
+    "file": "hancock-magicians-gods-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An unfinished spiral on a torn map evokes Hancock’s speculative reading of gaps in the historical record."
+  },
+  "messengers-deception": {
+    "row": 447,
+    "file": "messengers-deception-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A broken stripe passes through a letter tray into a blind slot, evoking Vallée’s critique of message manipulation."
+  },
+  "vallee-confrontations": {
+    "row": 449,
+    "file": "vallee-confrontations-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Amber-lit transcript fragments face each other, evoking comparison of witness accounts."
+  },
+  "vallee-revelations": {
+    "row": 450,
+    "file": "vallee-revelations-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Violet halftone peels back from blurred newsprint, evoking an inquiry into claims and disinformation."
+  },
+  "good-above-top-secret": {
+    "row": 455,
+    "file": "good-above-top-secret-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A rising column of paper folds evokes layers of access and the book’s claims about secrecy."
+  },
+  "good-alien-liaison": {
+    "row": 456,
+    "file": "good-alien-liaison-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Misaligned acetate sheets evoke accounts that do not quite line up."
+  },
+  "leslie-kean-ufos": {
+    "row": 457,
+    "file": "leslie-kean-ufos-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Staggered index tabs in earth and sky tones evoke a reporter sorting witness accounts."
+  },
+  "day-after-roswell": {
+    "row": 458,
+    "file": "day-after-roswell-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An empty archive envelope evokes the memoir’s claims of concealed records without presenting them as established."
+  },
+  "coulthart-in-plain-sight": {
+    "row": 460,
+    "file": "coulthart-in-plain-sight-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A blank frame interrupts a photographic contact sheet, evoking reporting on unresolved sightings."
+  },
+  "laing-politics-experience": {
+    "row": 322,
+    "file": "laing-politics-experience-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A tear opens onto a face-shaped absence, evoking the gap between institutional descriptions and lived experience."
+  },
+  "gotzsche-deadly-medicines": {
+    "row": 333,
+    "file": "gotzsche-deadly-medicines-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Citron cut vinyl crosses stacked ledgers, evoking the author’s scrutiny of pharmaceutical industry finances."
+  },
+  "school-index-2941996": {
+    "row": 372,
+    "file": "school-index-2941996-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Empty foil price tags on immaculate paper evoke compulsive status consumption and the emptiness beneath it."
+  },
+  "mccarthy-road": {
+    "row": 374,
+    "file": "mccarthy-road-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Two sizes of footprints cross ash-gray ground, evoking the father and son’s fragile care for one another."
+  },
+  "the-exorcist": {
+    "row": 379,
+    "file": "the-exorcist-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A familiar townhouse plan narrows toward one dark doorway, evoking the novel’s unsettling domestic setting."
+  },
+  "seltzer-omen": {
+    "row": 381,
+    "file": "seltzer-omen-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Weathered film negatives wind around a small bell whose shadow resembles a doorway, evoking the novel’s mounting foreboding."
+  },
+  "fromm-human-destructiveness": {
+    "row": 389,
+    "file": "fromm-human-destructiveness-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A slender line ends at a fracture in terracotta, evoking Fromm’s distinction between defensive aggression and destructive behavior."
+  },
+  "milgram-obedience-authority": {
+    "row": 391,
+    "file": "milgram-obedience-authority-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A lone chair sits on a grid that changes direction, evoking the tension between conformity and independent judgment."
+  },
+  "power-problem-from-hell": {
+    "row": 406,
+    "file": "power-problem-from-hell-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A missing seat interrupts an empty council dais, evoking the book’s critique of international inaction."
+  },
+  "bass-blood-telegram": {
+    "row": 411,
+    "file": "bass-blood-telegram-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Folded navy paper framed by a dashed orange line evokes the diplomatic record and its human stakes."
+  },
+  "school-index-1580873": {
+    "row": 493,
+    "file": "school-index-1580873-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A vivid blue fragment in a winter garden evokes longing for a beauty ideal imposed from outside."
+  },
+  "school-index-13627091": {
+    "row": 494,
+    "file": "school-index-13627091-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Amber fragments branch into a family tree, evoking the novel’s exploration of ancestry and flight."
+  },
+  "zimbardo-lucifer-effect": {
+    "row": 390,
+    "file": "zimbardo-lucifer-effect-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Cobalt shadows stop short of a white cutout, evoking questions about situational influence."
+  },
+  "cleckley-mask-sanity": {
+    "row": 394,
+    "file": "cleckley-mask-sanity-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Translucent slices of a porcelain mask evoke a contrast between outward appearance and what it conceals."
+  },
+  "chang-rape-of-nanking": {
+    "row": 399,
+    "file": "chang-rape-of-nanking-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Muted rooftops framed by torn white paper evoke the city and the act of remembrance."
+  },
+  "hochschild-king-leopolds-ghost": {
+    "row": 404,
+    "file": "hochschild-king-leopolds-ghost-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "River channels cross a pale ledger, and a blank seal evokes what the commercial record leaves out."
+  },
+  "lindqvist-exterminate-all-brutes": {
+    "row": 405,
+    "file": "lindqvist-exterminate-all-brutes-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An empty journal opens onto a worn horizon, evoking Lindqvist’s journey through colonial history."
+  },
+  "gourevitch-we-wish-to-inform": {
+    "row": 407,
+    "file": "gourevitch-we-wish-to-inform-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Warm light grazes an empty threshold, evoking the absence and remembered testimony central to Gourevitch’s account."
+  },
+  "ung-first-they-killed-my-father": {
+    "row": 408,
+    "file": "ung-first-they-killed-my-father-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A small folded cloth against faded field colors evokes childhood and memory."
+  },
+  "bevins-jakarta-method": {
+    "row": 414,
+    "file": "bevins-jakarta-method-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A folded map with dotted lines fading into its margins evokes the historical connections Bevins traces across countries."
+  },
+  "schlesinger-kinzer-bitter-fruit": {
+    "row": 415,
+    "file": "schlesinger-kinzer-bitter-fruit-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An orange printed off-register on a shipping label evokes the intersection of commodity interests and political history."
+  },
+  "kinzer-overthrow": {
+    "row": 416,
+    "file": "kinzer-overthrow-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Recurring breaks in a gilded frame evoke the book’s account of repeated foreign interventions."
+  },
+  "brown-bury-heart-wounded-knee": {
+    "row": 419,
+    "file": "brown-bury-heart-wounded-knee-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A prairie horizon fades into a blank ledger margin, evoking dispossession and gaps in the historical record."
+  },
+  "stannard-american-holocaust": {
+    "row": 420,
+    "file": "stannard-american-holocaust-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A copper line severs a print of coastal contours, evoking rupture in the historical record of colonization."
+  },
+  "bernays-engineering-consent": {
+    "row": 103,
+    "file": "bernays-engineering-consent-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Stacked type and an unprinted space evoke the book’s treatment of how public messages are constructed."
+  },
+  "hoffer-true-believer": {
+    "row": 109,
+    "file": "hoffer-true-believer-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A swarm of ink marks gathers around a white opening, evoking Hoffer’s study of belonging in mass movements."
+  },
+  "ellul-propaganda": {
+    "row": 110,
+    "file": "ellul-propaganda-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A unified screenprint resolves into misregistered fragments, evoking Ellul’s account of how social forces align attitudes."
+  },
+  "ellul-technological-society": {
+    "row": 111,
+    "file": "ellul-technological-society-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A handmade hole interrupts a perforated grid, evoking Ellul’s idea of technique as more than machinery."
+  },
+  "burnham-managerial-revolution": {
+    "row": 122,
+    "file": "burnham-managerial-revolution-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Stacked desk surfaces form an imposing wedge, evoking Burnham’s account of managerial power."
+  },
+  "burnham-machiavellians": {
+    "row": 123,
+    "file": "burnham-machiavellians-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Cut-paper masks evoke Burnham’s analysis of power and appearances."
+  },
+  "milosz-captive-mind": {
+    "row": 185,
+    "file": "milosz-captive-mind-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A keyhole interrupted by disjoint passages evokes pressures toward intellectual conformity."
+  },
+  "conquest-harvest-sorrow": {
+    "row": 187,
+    "file": "conquest-harvest-sorrow-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Missing stalks interrupt a grain texture, evoking the famine the book documents."
+  },
+  "courtois-black-book-communism": {
+    "row": 188,
+    "file": "courtois-black-book-communism-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Obscured rows of archive volumes evoke historical accounting and what remains contested."
+  },
+  "chang-wild-swans": {
+    "row": 189,
+    "file": "chang-wild-swans-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Three silk slips cast different shadows, evoking the memoir’s three generations."
+  },
+  "li-private-life-mao": {
+    "row": 191,
+    "file": "li-private-life-mao-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Folded paper screens leave a private passage partly hidden, evoking the memoir’s limited vantage point."
+  },
+  "kang-aquariums": {
+    "row": 195,
+    "file": "kang-aquariums-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A seam of pale light breaks through layered aqua glass, evoking confinement and memory."
+  },
+  "solzhenitsyn-cancer-ward": {
+    "row": 173,
+    "file": "solzhenitsyn-cancer-ward-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Light through a woven curtain evokes hospital life and human vulnerability."
+  },
+  "solzhenitsyn-first-circle": {
+    "row": 174,
+    "file": "solzhenitsyn-first-circle-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A spiral of closed writing drawers evokes intellectual confinement."
+  },
+  "bulgakov-master-margarita": {
+    "row": 177,
+    "file": "bulgakov-master-margarita-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An illuminated handwritten line spills onto empty cobbles, evoking satire and authorship."
+  },
+  "bulgakov-heart-of-dog": {
+    "row": 178,
+    "file": "bulgakov-heart-of-dog-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A red collar laid across an empty government form evokes the satire’s collision of identity and bureaucracy."
+  },
+  "grossman-life-fate": {
+    "row": 179,
+    "file": "grossman-life-fate-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Two empty places at a family table face a lavender horizon, evoking distance and endurance."
+  },
+  "koestler-darkness-noon": {
+    "row": 183,
+    "file": "koestler-darkness-noon-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A narrow sunbeam stops short against a sealed wall, evoking the novel’s themes of isolation and authority."
+  },
+  "mccarthy-blood-meridian": {
+    "row": 373,
+    "file": "mccarthy-blood-meridian-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "White fissures break an ultramarine horizon, evoking the novel’s stark landscape and moral desolation."
+  },
+  "kosinski-painted-bird": {
+    "row": 375,
+    "file": "kosinski-painted-bird-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A lone painted feather above an empty branch evokes isolation."
+  },
+  "fowles-collector": {
+    "row": 376,
+    "file": "fowles-collector-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Light through a cloudy specimen case evokes the novel’s themes of obsession and confinement."
+  },
+  "banks-wasp-factory": {
+    "row": 377,
+    "file": "banks-wasp-factory-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A fractured olive window frames an abstract shape, evoking the ritual and secrecy of the novel."
+  },
+  "school-index-13120910": {
+    "row": 491,
+    "file": "school-index-13120910-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Hand-dyed thread crosses letter folds, evoking the voices and correspondence at the novel’s center."
+  },
+  "cormier-chocolate-war": {
+    "row": 499,
+    "file": "cormier-chocolate-war-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "One red mark breaks rows of tally squares, evoking resistance to conformity."
+  },
+  "black-war-against-weak": {
+    "row": 307,
+    "file": "black-war-against-weak-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Bureaucratic card with a human-shaped absence."
+  },
+  "kevles-name-of-eugenics": {
+    "row": 310,
+    "file": "kevles-name-of-eugenics-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Cracked specimen tag evokes the history of eugenic classification."
+  },
+  "mukherjee-the-gene": {
+    "row": 311,
+    "file": "mukherjee-the-gene-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Embroidered family tree evokes heredity across generations."
+  },
+  "foucault-madness-civilization": {
+    "row": 323,
+    "file": "foucault-madness-civilization-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Interrupted stone crossing evokes exclusion."
+  },
+  "foucault-birth-clinic": {
+    "row": 324,
+    "file": "foucault-birth-clinic-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Architectural cutaway evokes the institutional medical gaze."
+  },
+  "washington-medical-apartheid": {
+    "row": 338,
+    "file": "washington-medical-apartheid-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Hospital partition evokes structural barriers in medicine."
+  },
+  "starr-social-transformation": {
+    "row": 345,
+    "file": "starr-social-transformation-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An office becomes a hospital to evoke the growth of medical institutions."
+  },
+  "sutton-secret-establishment": {
+    "row": 472,
+    "file": "sutton-secret-establishment-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Collegiate geometry evokes the university networks discussed by Sutton."
+  },
+  "morgan": {
+    "row": 474,
+    "file": "morgan-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An imposing bank facade evokes the rise of a financial dynasty."
+  },
+  "ferguson-house-of-rothschild": {
+    "row": 475,
+    "file": "ferguson-house-of-rothschild-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Correspondence evokes the historical banking network."
+  },
+  "great-crash-1929": {
+    "row": 479,
+    "file": "great-crash-1929-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Broken ticker tape evokes the collapse of the stock market."
+  },
+  "bakan-corporation": {
+    "row": 480,
+    "file": "bakan-corporation-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A molded empty suit evokes the corporation as an institution."
+  },
+  "agee-inside-company": {
+    "row": 2,
+    "file": "agee-inside-company-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Layered diary pages evoke an insider's account."
+  },
+  "marks-manchurian-candidate": {
+    "row": 4,
+    "file": "marks-manchurian-candidate-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A fractured spotlight evokes a historical inquiry into coercive research."
+  },
+  "mccoy-politics-of-heroin": {
+    "row": 5,
+    "file": "mccoy-politics-of-heroin-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A folded river landscape evokes the book's regional and political focus."
+  },
+  "wise-ross-invisible-government": {
+    "row": 7,
+    "file": "wise-ross-invisible-government-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Negative space beneath a pediment evokes the book's account of hidden institutions."
+  },
+  "wright-spycatcher": {
+    "row": 9,
+    "file": "wright-spycatcher-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Courtroom architecture behind rippled glass evokes the publication dispute."
+  },
+  "bamford-body-secrets": {
+    "row": 11,
+    "file": "bamford-body-secrets-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A distant telescope silhouette evokes the history of surveillance institutions."
+  },
+  "shaffer-operation-dark-heart": {
+    "row": 24,
+    "file": "shaffer-operation-dark-heart-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Torn sheets frame an ink-dark void, evoking redaction."
+  },
+  "permanent-record": {
+    "row": 26,
+    "file": "permanent-record-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A crystalline form dissolving into pixels evokes the permanence of digital records."
+  },
+  "no-place-hide": {
+    "row": 27,
+    "file": "no-place-hide-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "City windows glimpsed through condensation evoke the tension between privacy and surveillance."
+  },
+  "webb-dark-alliance": {
+    "row": 51,
+    "file": "webb-dark-alliance-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A newspaper press evokes Webb's investigative reporting."
+  },
+  "ellsberg-secrets": {
+    "row": 72,
+    "file": "ellsberg-secrets-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Layers of torn paper evoke the disclosure at the center of Ellsberg's memoir."
+  },
+  "sharlet-the-family": {
+    "row": 79,
+    "file": "sharlet-the-family-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Light falling across an empty table evokes Sharlet's investigation of religion and political influence."
+  },
+  "fanon-wretched-earth": {
+    "row": 140,
+    "file": "fanon-wretched-earth-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Plow throwing seeds beyond a rigid field boundary"
+  },
+  "fanon-black-skin-white-masks": {
+    "row": 141,
+    "file": "fanon-black-skin-white-masks-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Suspended paper mask in a stage setting"
+  },
+  "popper-open-society": {
+    "row": 149,
+    "file": "popper-open-society-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Open architectural cutaway"
+  },
+  "paxton-anatomy-fascism": {
+    "row": 150,
+    "file": "paxton-anatomy-fascism-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Hinged civic forms closing together"
+  },
+  "gould-mismeasure": {
+    "row": 163,
+    "file": "gould-mismeasure-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Irregularly graduated measuring ruler"
+  },
+  "arendt-origins-totalitarianism": {
+    "row": 164,
+    "file": "arendt-origins-totalitarianism-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Empty chair in a monumental institutional portico"
+  },
+  "rushdie-satanic-verses": {
+    "row": 234,
+    "file": "rushdie-satanic-verses-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Theater coat unraveling above an imagined city"
+  },
+  "jung-red-book": {
+    "row": 275,
+    "file": "jung-red-book-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Luminous stair descending into a geode"
+  },
+  "ehrlich-population-bomb": {
+    "row": 303,
+    "file": "ehrlich-population-bomb-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Houses multiplying across a finite map"
+  },
+  "limits-growth": {
+    "row": 305,
+    "file": "limits-growth-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Roots curling inside a transparent vessel"
+  },
+  "lewis-abolition-of-man": {
+    "row": 313,
+    "file": "lewis-abolition-of-man-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Compass rose dissolving from within"
+  },
+  "trumbo-johnny-got-his-gun": {
+    "row": 397,
+    "file": "trumbo-johnny-got-his-gun-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Flowerpot and window in black scratchboard"
+  }
+});
+
+// Individually illustrated fronts.
+Object.assign(window.ForgottenCensoredOriginals, {
+  "acres-of-skin": {
+    "row": 48,
+    "file": "acres-of-skin-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Prison laundry tag pinned to an empty lab coat"
+  },
+  "perkins-confessions-original": {
+    "row": 61,
+    "file": "perkins-confessions-original-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Engraved dam and engineering linework"
+  },
+  "new-confessions-economic-hit-man": {
+    "row": 62,
+    "file": "new-confessions-economic-hit-man-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Skyline woven from colored strips"
+  },
+  "conquest-great-terror": {
+    "row": 186,
+    "file": "conquest-great-terror-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Rows of silhouettes with colored absences"
+  },
+  "yang-tombstone": {
+    "row": 192,
+    "file": "yang-tombstone-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Slate rubbing with traces of rural life"
+  },
+  "dikotter-mao-great-famine": {
+    "row": 193,
+    "file": "dikotter-mao-great-famine-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A chipped empty rice bowl"
+  },
+  "zhang-tiananmen-papers": {
+    "row": 194,
+    "file": "zhang-tiananmen-papers-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Cut-paper civic square with a ledger at its center"
+  },
+  "orwell-nineteen-eighty-four": {
+    "row": 196,
+    "file": "orwell-nineteen-eighty-four-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A lone room under an oversize loudspeaker"
+  },
+  "freud-moses-monotheism": {
+    "row": 232,
+    "file": "freud-moses-monotheism-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Carved limestone figure and raking light"
+  },
+  "lavey-satanic-bible": {
+    "row": 260,
+    "file": "lavey-satanic-bible-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Gold embroidery on dark woven cloth around an empty altar"
+  },
+  "the-satanic-rituals": {
+    "row": 261,
+    "file": "the-satanic-rituals-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Dimensional plum folded-paper forms"
+  },
+  "ehrlich-population-explosion": {
+    "row": 304,
+    "file": "ehrlich-population-explosion-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Screenprinted increasing grid of tomatoes"
+  },
+  "szasz-myth-mental-illness": {
+    "row": 320,
+    "file": "szasz-myth-mental-illness-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Cobalt paper cutout question mark"
+  },
+  "szasz-manufacture-madness": {
+    "row": 321,
+    "file": "szasz-manufacture-madness-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Old label press and blank page"
+  },
+  "olsen-confessions-drug-pusher": {
+    "row": 334,
+    "file": "olsen-confessions-drug-pusher-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Zine-style sales badge dissolving in overprint"
+  },
+  "miller-tropic-cancer": {
+    "row": 356,
+    "file": "miller-tropic-cancer-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Paris café rendered in loose brush strokes"
+  },
+  "burroughs-junky": {
+    "row": 359,
+    "file": "burroughs-junky-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Transit ticket over a blurred monochrome street"
+  },
+  "ketchum-girl-next-door": {
+    "row": 378,
+    "file": "ketchum-girl-next-door-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Abandoned skipping rope on a driveway"
+  },
+  "fingerprints-of-the-gods": {
+    "row": 436,
+    "file": "fingerprints-of-the-gods-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Invented ceramic relief with intertwined patterns"
+  },
+  "ruppelt": {
+    "row": 443,
+    "file": "ruppelt-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Sparse mint linework and abstract points"
+  },
+  "passport-magonia": {
+    "row": 445,
+    "file": "passport-magonia-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Cloud-borne ship in an illuminated manuscript idiom"
+  },
+  "sutton-wall-street-fdr": {
+    "row": 471,
+    "file": "sutton-wall-street-fdr-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "FDR in a blue linocut Wall Street scene"
+  },
+  "train-money-masters": {
+    "row": 473,
+    "file": "train-money-masters-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Abacus made of varied gemstones"
+  },
+  "crossman-god-that-failed": {
+    "row": 184,
+    "file": "crossman-god-that-failed-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Fractured prism of bright colored panes"
+  },
+  "chang-halliday-mao": {
+    "row": 190,
+    "file": "chang-halliday-mao-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Warm double exposure of Mao and a mountainous void"
+  },
+  "god-of-the-witches": {
+    "row": 252,
+    "file": "god-of-the-witches-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Violet antler inkblot over opened folio"
+  },
+  "lever-sade-biography": {
+    "row": 371,
+    "file": "lever-sade-biography-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Broken bronze writer’s nameplate"
+  },
+  "helter-skelter": {
+    "row": 387,
+    "file": "helter-skelter-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Typographic courtroom folder tabs"
+  },
+  "the-stranger-beside-me": {
+    "row": 388,
+    "file": "the-stranger-beside-me-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Two unoccupied crisis hotline desks"
+  },
+  "keyhoe": {
+    "row": 441,
+    "file": "keyhoe-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Loose letterpress type before a silver horizon"
+  },
+  "invisible-college": {
+    "row": 446,
+    "file": "invisible-college-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Translucent lavender optical panels"
+  },
+  "sutton-wall-street-bolshevik": {
+    "row": 469,
+    "file": "sutton-wall-street-bolshevik-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Torn certificates and early financial grid"
+  },
+  "hornblum-against-their-will": {
+    "row": 49,
+    "file": "hornblum-against-their-will-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Folded attendance slip with three punched holes"
+  },
+  "undue-risk": {
+    "row": 50,
+    "file": "undue-risk-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Emerald privacy louvers and fine white type"
+  },
+  "kwitny-crimes-of-patriots": {
+    "row": 53,
+    "file": "kwitny-crimes-of-patriots-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Unmarked ledger passed across a warm-lit table"
+  }
+});
+
+// Individually illustrated fronts.
+Object.assign(window.ForgottenCensoredOriginals, {
+  "herrnstein-murray-bell-curve": {
+    "row": 162,
+    "file": "herrnstein-murray-bell-curve-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Laser-cut bell curve interrupted by colored sample marks"
+  },
+  "adorno-authoritarian-personality": {
+    "row": 166,
+    "file": "adorno-authoritarian-personality-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Labeled cabinets and overlapping angular silhouettes"
+  },
+  "solzhenitsyn-gulag-archipelago": {
+    "row": 171,
+    "file": "solzhenitsyn-gulag-archipelago-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Monochrome linocut islands formed from archive files"
+  },
+  "solzhenitsyn-ivan-denisovich": {
+    "row": 172,
+    "file": "solzhenitsyn-ivan-denisovich-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Battered spoon in amber watercolor dawn"
+  },
+  "platonov-foundation-pit": {
+    "row": 181,
+    "file": "platonov-foundation-pit-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A quarry incision in architectural negative space"
+  },
+  "fukuyama-our-posthuman-future": {
+    "row": 312,
+    "file": "fukuyama-our-posthuman-future-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Porcelain futurist profile on vermilion"
+  },
+  "hare-without-conscience": {
+    "row": 395,
+    "file": "hare-without-conscience-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Ripped-paper suit on plum"
+  },
+  "velikovsky-worlds-in-collision": {
+    "row": 426,
+    "file": "velikovsky-worlds-in-collision-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Blue-black mirror in cyan celestial light"
+  },
+  "velikovsky-ages-in-chaos": {
+    "row": 428,
+    "file": "velikovsky-ages-in-chaos-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Saffron and oxblood archaeological block print"
+  },
+  "communion-strieber": {
+    "row": 454,
+    "file": "communion-strieber-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An isolated light in an abstract nocturnal composition"
+  },
+  "cockburn-whiteout": {
+    "row": 52,
+    "file": "cockburn-whiteout-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Painted-over archival collage on white"
+  },
+  "kwitny-endless-enemies": {
+    "row": 54,
+    "file": "kwitny-endless-enemies-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Diplomatic chairs in orange-and-black linocut"
+  }
+});
+
+// Individually illustrated fronts.
+Object.assign(window.ForgottenCensoredOriginals, {
+  "grossman-everything-flows": {
+    "row": 180,
+    "file": "grossman-everything-flows-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A flowing river and time-worn paper"
+  },
+  "platonov-chevengur": {
+    "row": 182,
+    "file": "platonov-chevengur-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A deliberately empty fictional settlement"
+  },
+  "fisk-great-war-for-civilisation": {
+    "row": 23,
+    "file": "fisk-great-war-for-civilisation-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Documentary visual of war reporting and its aftermath"
+  },
+  "hitchens-trial-kissinger": {
+    "row": 100,
+    "file": "hitchens-trial-kissinger-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An editorial composition about the record of accountability"
+  },
+  "velikovsky-earth-in-upheaval": {
+    "row": 427,
+    "file": "velikovsky-earth-in-upheaval-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Paper relief of abrupt topography"
+  },
+  "cook-hunt-for-zero-point": {
+    "row": 459,
+    "file": "cook-hunt-for-zero-point-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Investigative spotlight photography"
+  },
+  "marshall-iran-contra-connection": {
+    "row": 55,
+    "file": "marshall-iran-contra-connection-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Purple microfiche and archival markings"
+  },
+  "mills-underground-empire": {
+    "row": 56,
+    "file": "mills-underground-empire-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Sepia city cutaway illustration"
+  },
+  "ross-cia-doctors": {
+    "row": 31,
+    "file": "ross-cia-doctors-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Amber window and a silhouetted figure"
+  },
+  "lifton-thought-reform": {
+    "row": 42,
+    "file": "lifton-thought-reform-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Engraved letterpress blocks on cream"
+  },
+  "kuhl-nazi-connection": {
+    "row": 308,
+    "file": "kuhl-nazi-connection-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Archival paperwork without insignia"
+  },
+  "ellsberg-doomsday-machine": {
+    "row": 73,
+    "file": "ellsberg-doomsday-machine-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Nonrepresentational painted marks"
+  },
+  "shirer-third-reich": {
+    "row": 167,
+    "file": "shirer-third-reich-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Monochrome architectural ruin"
+  },
+  "allen-nazi-seizure": {
+    "row": 168,
+    "file": "allen-nazi-seizure-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Cyanotype local storefronts"
+  },
+  "bamford-shadow-factory": {
+    "row": 12,
+    "file": "bamford-shadow-factory-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Violet-lit charcoal punch card"
+  },
+  "jones-human-factor": {
+    "row": 22,
+    "file": "jones-human-factor-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Blue and orange porcelain fingerprint installation"
+  },
+  "keyhoe-flying-saucers-space": {
+    "row": 442,
+    "file": "keyhoe-flying-saucers-space-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Bright acetate period collage"
+  },
+  "jacobsen-area-51": {
+    "row": 68,
+    "file": "jacobsen-area-51-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Abstract salt-crystal print"
+  },
+  "scheflin-opton-mind-manipulators": {
+    "row": 35,
+    "file": "scheflin-opton-mind-manipulators-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Orange brush lettering on chalk-rubbed file card"
+  },
+  "winn-manipulated-mind": {
+    "row": 43,
+    "file": "winn-manipulated-mind-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Soft woven fabric panels with a loose cobalt thread"
+  },
+  "dawidowicz-war-against-jews": {
+    "row": 169,
+    "file": "dawidowicz-war-against-jews-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Embroidered burgundy textile"
+  },
+  "hilberg-destruction-european-jews": {
+    "row": 170,
+    "file": "hilberg-destruction-european-jews-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Quiet ceramic doorway"
+  },
+  "browning-ordinary-men": {
+    "row": 392,
+    "file": "browning-ordinary-men-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Historical research composition"
+  },
+  "turse-kill-anything-moves": {
+    "row": 412,
+    "file": "turse-kill-anything-moves-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Documentary abstraction about civilian experience"
+  },
+  "rush-to-judgment": {
+    "row": 81,
+    "file": "rush-to-judgment-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A split wax seal"
+  },
+  "meagher-accessories-after-the-fact": {
+    "row": 83,
+    "file": "meagher-accessories-after-the-fact-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Gold thread across translucent purple index pages"
+  },
+  "chavkin-mind-stealers": {
+    "row": 36,
+    "file": "chavkin-mind-stealers-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Copper type over velvet recesses"
+  },
+  "thomas-journey-into-madness": {
+    "row": 37,
+    "file": "thomas-journey-into-madness-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An icy monotype landscape"
+  },
+  "crossfire-marrs": {
+    "row": 85,
+    "file": "crossfire-marrs-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Editorial inquiry front illustration"
+  },
+  "trail-assassins": {
+    "row": 86,
+    "file": "trail-assassins-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Investigative records front illustration"
+  },
+  "valentine-cia-as-organized-crime": {
+    "row": 15,
+    "file": "valentine-cia-as-organized-crime-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Ivory domino columns on magenta"
+  },
+  "valentine-strength-of-the-wolf": {
+    "row": 16,
+    "file": "valentine-strength-of-the-wolf-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Cyanotype snow and copper calligraphy"
+  },
+  "franklin-cover-up": {
+    "row": 57,
+    "file": "franklin-cover-up-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A neutral design about the public record"
+  },
+  "franklin-scandal": {
+    "row": 58,
+    "file": "franklin-scandal-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A neutral design about media scrutiny"
+  },
+  "thomas-keith-octopus": {
+    "row": 59,
+    "file": "thomas-keith-octopus-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Converging lines of a disputed investigation"
+  },
+  "loftus-aarons-secret-war": {
+    "row": 63,
+    "file": "loftus-aarons-secret-war-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Historical inquiry depicted through abstract archival evidence"
+  },
+  "man-who-knew-too-much": {
+    "row": 90,
+    "file": "man-who-knew-too-much-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Frosted green metal corridor"
+  },
+  "summers-conspiracy": {
+    "row": 94,
+    "file": "summers-conspiracy-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Orange and ultramarine screenprinted tiles"
+  },
+  "meerloo-rape-of-the-mind": {
+    "row": 40,
+    "file": "meerloo-rape-of-the-mind-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Purple blown glass on aqua"
+  },
+  "hunter-brainwashing": {
+    "row": 41,
+    "file": "hunter-brainwashing-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Cardboard signs at dusk"
+  },
+  "loftus-belarus-secret": {
+    "row": 64,
+    "file": "loftus-belarus-secret-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Original historical research composition"
+  },
+  "jacobsen-paperclip": {
+    "row": 67,
+    "file": "jacobsen-paperclip-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Original artwork about archival accountability"
+  },
+  "moldea-killing-robert-kennedy": {
+    "row": 95,
+    "file": "moldea-killing-robert-kennedy-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Neutral investigative composition"
+  },
+  "act-of-state-pepper": {
+    "row": 96,
+    "file": "act-of-state-pepper-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Editorial art about a legal inquiry"
+  },
+  "prouty-secret-team": {
+    "row": 6,
+    "file": "prouty-secret-team-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Original metaphor about institutional secrecy"
+  },
+  "conboy-morrison-cia-tibet": {
+    "row": 13,
+    "file": "conboy-morrison-cia-tibet-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Abstract landscape and historical memory"
+  },
+  "dieugenio-destiny-betrayed": {
+    "row": 88,
+    "file": "dieugenio-destiny-betrayed-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Original artwork about a disputed historical account"
+  },
+  "orders-to-kill-pepper": {
+    "row": 97,
+    "file": "orders-to-kill-pepper-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Neutral documentary composition"
+  },
+  "lanctot-the-medical-mafia": {
+    "row": 317,
+    "file": "lanctot-the-medical-mafia-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Dust rose interlocking woodcut"
+  },
+  "kennedy-the-real-anthony-fauci": {
+    "row": 335,
+    "file": "kennedy-the-real-anthony-fauci-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Backdrop and unbranded microphones"
+  },
+  "thompson-six-seconds-in-dallas": {
+    "row": 82,
+    "file": "thompson-six-seconds-in-dallas-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Cold archival magnifier and sleeves"
+  },
+  "weisberg-whitewash": {
+    "row": 84,
+    "file": "weisberg-whitewash-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Uneven ivory whitewash over olive wall"
+  },
+  "hersh-chain-of-command": {
+    "row": 76,
+    "file": "hersh-chain-of-command-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Frosted turquoise chain"
+  },
+  "valentine-phoenix-program": {
+    "row": 14,
+    "file": "valentine-phoenix-program-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Ochre torn-print rooftops"
+  },
+  "russell-knights-of-bushido": {
+    "row": 402,
+    "file": "russell-knights-of-bushido-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Archival cyanotype"
+  },
+  "russell-scourge-of-swastika": {
+    "row": 403,
+    "file": "russell-scourge-of-swastika-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Abstract fluted relief"
+  },
+  "albarelli-terrible-mistake": {
+    "row": 32,
+    "file": "albarelli-terrible-mistake-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Inked microfiche and paper texture"
+  },
+  "kinzer-poisoner-in-chief": {
+    "row": 33,
+    "file": "kinzer-poisoner-in-chief-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Walnut and oak marquetry"
+  },
+  "hudson-killing-fields": {
+    "row": 409,
+    "file": "hudson-killing-fields-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Historical remembrance"
+  },
+  "hersh-my-lai-4": {
+    "row": 413,
+    "file": "hersh-my-lai-4-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Documentary reporting and remembrance"
+  },
+  "jacobsen-surprise-kill-vanish": {
+    "row": 70,
+    "file": "jacobsen-surprise-kill-vanish-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Dark blue stamp impressions"
+  },
+  "hersh-samson-option": {
+    "row": 75,
+    "file": "hersh-samson-option-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Gouache diplomacy scale"
+  },
+  "williams-wallace-unit-731": {
+    "row": 400,
+    "file": "williams-wallace-unit-731-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Archival remembrance"
+  },
+  "harris-factories-of-death": {
+    "row": 401,
+    "file": "harris-factories-of-death-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Historical remembrance"
+  },
+  "kendrick-great-cholesterol-con": {
+    "row": 331,
+    "file": "kendrick-great-cholesterol-con-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Cyan stencil and newsprint question mark"
+  },
+  "ciba-poisoned-patient": {
+    "row": 337,
+    "file": "ciba-poisoned-patient-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Translucent geometry and staggered serif"
+  },
+  "bowart-operation-mind-control": {
+    "row": 38,
+    "file": "bowart-operation-mind-control-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Fraying cotton cord and cork on terracotta"
+  },
+  "poisoners-handbook": {
+    "row": 342,
+    "file": "poisoners-handbook-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Jazz Age civic architectural papercut"
+  },
+  "mcbean-poisoned-needle": {
+    "row": 336,
+    "file": "mcbean-poisoned-needle-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Ceramic catalogue label and tape"
+  },
+  "breitman-assassination-malcolm-x": {
+    "row": 99,
+    "file": "breitman-assassination-malcolm-x-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Forest and violet printed broadsheets"
+  },
+  "reich-mass-psychology": {
+    "row": 165,
+    "file": "reich-mass-psychology-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Violet and green optical moiré"
+  },
+  "owen-no-easy-day": {
+    "row": 25,
+    "file": "owen-no-easy-day-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Warm-white sculptured print folds"
+  },
+  "mussolini-gentile-doctrine": {
+    "row": 154,
+    "file": "mussolini-gentile-doctrine-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Clear optical wedge separating layers of paper"
+  },
+  "raspail-camp-of-saints": {
+    "row": 161,
+    "file": "raspail-camp-of-saints-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A brittle chalk boundary crumbling on plum"
+  }
+});
+
+// Public-domain originals, remaining batch (Dec 2026).
+Object.assign(window.ForgottenCensoredOriginals,{
+  "blavatsky-secret-doctrine": {
+    "file": "blavatsky-secret-doctrine-original.webp",
+    "edition": "Theosophical Publishing Company, London, 1888 (first edition) title page (Wellcome Collection copy)",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/b24886142",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "crowley-confessions": {
+    "file": "crowley-confessions-original.webp",
+    "edition": "Mandrake Press, London, 1929 (first edition, vol. 1) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/in.ernet.dli.2015.172571",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "gospel-of-thomas": {
+    "file": "gospel-of-thomas-original.webp",
+    "edition": "Logia Iesou: Sayings of Our Lord, Egypt Exploration Fund, London, 1897 (first publication of the Oxyrhynchus Thomas sayings) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/logiaiesousaying00gren",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "luther-ninety-five-theses": {
+    "file": "luther-ninety-five-theses-original.webp",
+    "edition": "First Principles of the Reformation, John Murray, London, 1883 (Wace and Buchheim translation of the 95 Theses) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/firstprinciples00buchgoog",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "rousseau-inequality": {
+    "file": "rousseau-inequality-original.webp",
+    "edition": "R. and J. Dodsley, London, 1761 (first English translation) title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/discourseuponor00rous",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "sade-juliette": {
+    "file": "sade-juliette-original.webp",
+    "edition": "La Nouvelle Justine, suivie de l'Histoire de Juliette, Holland [Paris], 1797 (first edition, vol. 5) half-title",
+    "kind": "historical half-title page used as cover art; not a binding",
+    "source": "https://archive.org/details/LaNouvelleJustineOuLesMalheursDeLaVertuSuivieDeLhistoireDeJulietteSaSoeur5",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "spinoza-ethics": {
+    "file": "spinoza-ethics-original.webp",
+    "edition": "The Chief Works of Benedict de Spinoza, vol. II (Ethics), trans. R. H. M. Elwes, George Bell, London, 1887 title page",
+    "kind": "historical title page used as cover art; not a binding",
+    "source": "https://archive.org/details/chiefworks02spinuoft",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  },
+  "wilde-salome": {
+    "file": "wilde-salome-original.webp",
+    "edition": "John Lane, The Bodley Head, London, 1907 English edition (Lord Alfred Douglas translation); black cloth with gilt Beardsley design",
+    "kind": "original front binding",
+    "source": "https://archive.org/details/salomatragedyin00beargoog",
+    "rights": "Public domain in the U.S.; Internet Archive scan"
+  }
+});
+
+// Individually illustrated fronts.
+Object.assign(window.ForgottenCensoredOriginals, {
+  "cheese-and-worms": {
+    "file": "cheese-and-worms-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Sculpted cheese, worms, and an imagined cosmos evoke the miller Menocchio’s account, not a historical depiction."
+  },
+  "night-battles": {
+    "file": "night-battles-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Dark scratchboard field and moonlit fennel refer to the Friulian benandanti beliefs discussed by Carlo Ginzburg."
+  },
+  "carson": {
+    "file": "carson-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Luminous grass-green photogram of an empty nest and feather shadows, evoking the book’s account of threats to bird life."
+  },
+  "poison-squad": {
+    "file": "poison-squad-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Oxblood and ivory tile mosaic of a banquet place setting; evokes the history of food safety testing without depicting methods or substances."
+  },
+  "big-short": {
+    "file": "big-short-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A shared missing punch in layered data cards evokes a hidden structural weakness in mortgage-backed assets."
+  },
+  "going-clear": {
+    "file": "going-clear-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A single tall bay of milky glass partly clears, an abstract image of investigative visibility into a closed institution."
+  },
+  "lords-finance": {
+    "file": "lords-finance-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Four bowed gold-alloy forms tug a shared cord, evoking four central bankers defending a brittle monetary system."
+  },
+  "attention-merchants": {
+    "file": "attention-merchants-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A linocut-style market display of paper eyes literalizes attention as a commodity."
+  },
+  "filter-bubble": {
+    "file": "filter-bubble-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A refractive orange dome narrows a model village view, an editorial metaphor for personalized information filtering."
+  },
+  "crucible": {
+    "file": "crucible-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Spreading ink on vellum alludes to rumor turning into judgment in Miller’s Salem witch-trial drama."
+  },
+  "nickel": {
+    "file": "nickel-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Two chalk marks crossing the floor of an empty institution suggest the diverging paths of the two boys in Whitehead’s novel."
+  },
+  "dark-money": {
+    "file": "dark-money-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A dark thread connecting two ballots, a metaphor for hidden ties between money and politics."
+  },
+  "enron": {
+    "file": "enron-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An empty glass tower opening on vivid scarlet, a metaphor for hollow corporate performance."
+  },
+  "spanish-inquisition-kamen": {
+    "file": "spanish-inquisition-kamen-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Abstract vermilion Mediterranean contours allude to geography, not documented boundaries."
+  },
+  "witch-hunt-levack": {
+    "file": "witch-hunt-levack-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Interlocked textile fragments in pale green suggest networks of testimony."
+  },
+  "butchering-art": {
+    "file": "butchering-art-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Empty Victorian lecture theater in sepia etched ink; there are no methods or graphic elements."
+  },
+  "lobotomist": {
+    "file": "lobotomist-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Violet and vermilion abstract silkscreen, with translucent rectangles interrupting red beams. No medical methods shown."
+  },
+  "unfollow": {
+    "file": "unfollow-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Cobalt stroke leaves a regimented field of graphite marks, reflecting the memoir’s theme of leaving a closed community."
+  },
+  "witness-wore-red": {
+    "file": "witness-wore-red-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Red silk in strong contrast against black and plaster suggests the witness’s resolve to speak."
+  },
+  "master-switch": {
+    "file": "master-switch-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A single cast object throws several signal-tower shadows, representing centralization across information industries."
+  },
+  "weapons-math": {
+    "file": "weapons-math-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Gouache and paper squares collect unevenly on stepped blocks, a metaphor for disparities created by automated decisions."
+  },
+  "emperor-maladies": {
+    "file": "emperor-maladies-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Layered amber resin evokes looking through successive eras of cancer history without depicting medical detail."
+  },
+  "great-influenza": {
+    "file": "great-influenza-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A fictional, empty period train platform evokes the pandemic’s disruption of public life."
+  },
+  "ascent-money": {
+    "file": "ascent-money-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Clay, a bound vellum volume and silicon suggest the changing media that carry records of value."
+  },
+  "price-of-inequality": {
+    "file": "price-of-inequality-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "One large sheet and many disproportionately small fragments represent uneven distribution."
+  },
+  "devil-in-massachusetts": {
+    "file": "devil-in-massachusetts-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An embossed stamp and a cluster of abstract impressions evoke the Salem trial records and the spread of accusations."
+  },
+  "devils-of-loudun": {
+    "file": "devils-of-loudun-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A distorted, empty convent nave evokes Huxley’s historical account without purporting to show the actual building."
+  },
+  "american-way-death": {
+    "file": "american-way-death-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Blue linocut of a satin ribbon turning into a cash-register receipt, reflecting the book's critique of the funeral industry."
+  },
+  "double-helix": {
+    "file": "double-helix-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Paired lights recede into overexposure. Symbolic only, not a real scientific image or diagram."
+  },
+  "future-shock": {
+    "file": "future-shock-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A motion-smeared escalator suggests disorientation amid accelerating change."
+  },
+  "third-wave": {
+    "file": "third-wave-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Three distinct material specimens evoke the agricultural, industrial and information eras."
+  },
+  "life-30": {
+    "file": "life-30-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Porcelain loops grow from a seed pod, blurring organic and engineered forms."
+  },
+  "net-delusion": {
+    "file": "net-delusion-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Raising one theatre curtain only reveals another, a metaphor for the limits of online openness."
+  },
+  "understanding-media": {
+    "file": "understanding-media-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Overlapping dot-screen and line-screen printed textures shape a human profile, a metaphor for media form shaping perception."
+  },
+  "wiener": {
+    "file": "wiener-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An ultramarine palm impression interrupts machinelike square texture, suggesting the importance of human agency in automation."
+  },
+  "spider-network": {
+    "file": "spider-network-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An abstract spider composed of separated shapes, evoking the ties behind the manipulation of a financial benchmark."
+  },
+  "treasure-islands": {
+    "file": "treasure-islands-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An island whose coastline resembles a keyhole, evoking offshore financial secrecy."
+  },
+  "robbins-witchcraft-demonology": {
+    "file": "robbins-witchcraft-demonology-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Ochre-lit stone index slabs on a rust field; a visual metaphor for the historical reference work."
+  },
+  "panama-papers": {
+    "file": "panama-papers-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Imagined embossed nautical chart with fictitious islands and an ink blot, evoking the book's offshore finance investigation."
+  },
+  "the-shallows": {
+    "file": "the-shallows-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "High-gloss pink pool with broken cobalt reflections, symbolizing fragmented online attention."
+  },
+  "rougemont-devils-share": {
+    "file": "rougemont-devils-share-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A missing and lightly outlined portion of a vermilion disk interprets the title and the book’s focus on moral responsibility."
+  },
+  "the-devils-delusion": {
+    "file": "the-devils-delusion-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An intricate miniature stair structure evokes philosophical argument and conceptual loops."
+  },
+  "superintelligence": {
+    "file": "superintelligence-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An outsized origami structure rises from a small square, suggesting rapid gains in capability."
+  },
+  "the-age-of-ai": {
+    "file": "the-age-of-ai-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A series of successive thresholds on woven indigo fabric evokes transformations across social and political life."
+  },
+  "seductive-poison": {
+    "file": "seductive-poison-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A ribbon lifting from blank paper symbolizes a memoirist breaking silence."
+  },
+  "thousand-lives": {
+    "file": "thousand-lives-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Individual paper chairs gathered in an open circle suggest community bonds and individual lives. The arrangement is symbolic, not a historical scene."
+  },
+  "covid-19-the-great-reset": {
+    "file": "covid-19-the-great-reset-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An empty public forum evokes the costs of interruption and debate over economic recovery."
+  },
+  "the-fourth-industrial-revolution": {
+    "file": "the-fourth-industrial-revolution-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A handmade wood-and-metal automaton sculpture evokes rapid changes in industry."
+  },
+  "slave-next-door": {
+    "file": "slave-next-door-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Anonymous black paper-cut townhouses and one blue porch light, evoking the book's examination of exploitation hidden in everyday places."
+  },
+  "american-cosmic": {
+    "file": "american-cosmic-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A suburban street at dawn meets the uncertain, suggestive arch of a misty sky."
+  },
+  "the-global-village": {
+    "file": "the-global-village-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A stitched model of connected communities conveys the reach of electronic media."
+  },
+  "goodman-the-money-game": {
+    "file": "goodman-the-money-game-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An isolated pawn on a cork maze evokes the book’s insider account of investing as a game."
+  },
+  "imminent-elizondo": {
+    "file": "imminent-elizondo-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An indeterminate mark over a graphite desert landscape evokes the uncertainty of the author’s account without depicting a specific craft."
+  }
+});
+
+// Individually illustrated fronts.
+Object.assign(window.ForgottenCensoredOriginals, {
+  "disposable-people": {
+    "file": "disposable-people-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Shipping pallet lifted from a cyan ceramic impression, suggesting the hidden imprint of forced labor in global supply chains."
+  },
+  "amorth-exorcist-tells-his-story": {
+    "file": "amorth-exorcist-tells-his-story-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Daytime Italian stucco and shutters evoke the personal memoir’s Roman context. Title lettering is for the original Italian work, not the English translation."
+  },
+  "hostage-to-the-devil": {
+    "file": "hostage-to-the-devil-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Violet slits of light evoke the atmosphere of confinement in Martin’s testimonial narrative without depicting an event or supernatural entity."
+  },
+  "betrayal-spotlight": {
+    "file": "betrayal-spotlight-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Invented microfilm-style streetscapes and grease-pencil research marks, focusing on investigative reporting."
+  },
+  "case-of-pope": {
+    "file": "case-of-pope-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Two blank seals on an oxblood folio, evoking a legal case about institutional accountability without depicting a verdict."
+  },
+  "secret-life-of-a-satanist": {
+    "file": "secret-life-of-a-satanist-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Blank photographic film strips interrupted by black velvet suggest the selective access of an authorized biography."
+  },
+  "boys-of-the-dark": {
+    "file": "boys-of-the-dark-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An invented Florida cypress landscape with two lights against dark water, using place and memory rather than depicting abuse."
+  },
+  "whistleblower-bolkovac": {
+    "file": "whistleblower-bolkovac-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Green poster art with interrupted cream waves and a black dash escaping the pattern, symbolizing speaking out."
+  },
+  "devil-and-all-his-works": {
+    "file": "devil-and-all-his-works-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A museum-like arrangement of invented, unmarked fragments evokes the author’s survey of occult history."
+  },
+  "the-devil-rides-out": {
+    "file": "the-devil-rides-out-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A painted road through the English countryside sets the mood for an interwar occult thriller without depicting a ritual or event."
+  },
+  "perversion-of-justice": {
+    "file": "perversion-of-justice-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A bronze courthouse form with a column out of place, symbolic of scrutiny of institutional accountability. Plum and fuchsia editorial design."
+  },
+  "spider-levine": {
+    "file": "spider-levine-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Overlapping slate and fawn file-folder silhouettes on marigold, an abstract investigative motif without a spider or web."
+  },
+  "natashas": {
+    "file": "natashas-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Blank papers in a fictional service window visually frame the reporter’s inquiry into trafficking and displaced identities without illustrating a specific case."
+  },
+  "filthy-rich": {
+    "file": "filthy-rich-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A lustrous nacre layer peels back to reveal grit underneath, suggesting scrutiny of wealth and appearances."
+  },
+  "the-assassinations-anthology": {
+    "file": "the-assassinations-anthology-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Blank terracotta printing blocks and their shadows suggest a collected series of investigative writings."
+  },
+  "killing-of-a-president": {
+    "file": "killing-of-a-president-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An empty civic memorial recess and a beam of light represent absence and public memory."
+  },
+  "lie-too-big-to-fail": {
+    "file": "lie-too-big-to-fail-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Folded paper tabs beneath a heavy terrazzo slab evoke the weight of examining the documentary record."
+  },
+  "last-investigation": {
+    "file": "last-investigation-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A desk lamp illuminating the curved edge of an open folder, representing a congressional investigator’s review of incomplete records."
+  },
+  "road-to-dallas-kaiser": {
+    "file": "road-to-dallas-kaiser-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A distant Dallas skyline with abstract layers of archival paper, representing the author's archival historical research."
+  },
+  "assassination-rfk-turner": {
+    "file": "assassination-rfk-turner-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Offset glass panes fracture the view of an otherwise blank shape, suggesting conflicting readings of a disputed record."
+  },
+  "baigent-leigh-inquisition": {
+    "file": "baigent-leigh-inquisition-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A red-ochre rubbing of closed folios evokes layers of historical record keeping."
+  },
+  "black-arts": {
+    "file": "black-arts-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Fragments of antique bindings in a specimen drawer frame the book as a historical survey of occult thought."
+  },
+  "road-lost-innocence": {
+    "file": "road-lost-innocence-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Blue shadow shapes cast on sunlit plaster suggest uncertain recollection without illustrating or corroborating the memoir’s claims. Revised art, no cords or vessels."
+  },
+  "the-compleat-witch": {
+    "file": "the-compleat-witch-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Geometric paper theater masks symbolize self-presentation and persuasion. Revised artwork replacing the previous optical compact concept."
+  },
+  "welsome-plutonium-files": {
+    "file": "welsome-plutonium-files-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An alabaster keyhole-shaped relief on ultramarine linen, evoking an investigation that opened secret records to public scrutiny."
+  },
+  "natalie-the-program": {
+    "file": "natalie-the-program-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An opaque chartreuse layer lifts to reveal a new color beneath it; a simple metaphor for uncovering what an institution concealed."
+  },
+  "school-index-13079206": {
+    "file": "school-index-13079206-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A translucent kite and bent string suggest the novel’s connection between a shared pastime and a fraught friendship."
+  },
+  "school-index-16400104": {
+    "file": "school-index-16400104-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A narrow home assembled from cut paper at the center of fragmented street maps evokes Esperanza’s close observation of her neighborhood."
+  },
+  "bamford-puzzle-palace": {
+    "file": "bamford-puzzle-palace-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A fictitious basalt façade lit through narrow brass seams evokes the opacity of an intelligence institution."
+  },
+  "pico-naked-ape": {
+    "file": "pico-naked-ape-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A footprint composed of grass and a cream thumbprint evoke the relationship between human behavior and the natural world."
+  },
+  "admati-bankers-new-clothes": {
+    "file": "admati-bankers-new-clothes-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An empty tailored suit with a highlighted structural seam, a metaphor for the book’s argument about strengthening bank capital."
+  },
+  "palast-best-democracy": {
+    "file": "palast-best-democracy-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A barcode projected over a municipal lectern, a metaphor for the author’s investigations into how wealth shapes public power."
+  },
+  "krakauer-under-the-banner": {
+    "file": "krakauer-under-the-banner-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A black specimen tray holding contrasting mineral strata, evoking scrutiny of clashing historical layers."
+  },
+  "wall-stolen-innocence": {
+    "file": "wall-stolen-innocence-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A sculptural metal flower unfolding against lavender, evoking survival and finding a public voice."
+  },
+  "school-index-15048624": {
+    "file": "school-index-15048624-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Copper-lit paper opens to a single bright stroke, evoking the preservation of humanity through words."
+  },
+  "school-index-15719684": {
+    "file": "school-index-15719684-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A bubble escapes a thin slice of ice, suggesting the difficult recovery of speech."
+  },
+  "school-index-21945401": {
+    "file": "school-index-21945401-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Broad painted surfaces twist and interlock in an imagined sculptural object, suggesting diverse modes of visual expression."
+  },
+  "school-index-4962600": {
+    "file": "school-index-4962600-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Angular lettering, torn papers and sweeping brush marks evoke avant-garde experimentation."
+  },
+  "klein-shock-doctrine": {
+    "file": "klein-shock-doctrine-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A frame pushes through a disrupted plaster wall, evoking Klein’s argument that economic and political changes are sometimes driven through during crises."
+  },
+  "stockwell-praetorian-guard": {
+    "file": "stockwell-praetorian-guard-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Layers of empty proscenium arches behind a public stage suggest an account of power beyond what is visible to the public."
+  },
+  "cia-cult-of-intelligence": {
+    "file": "cia-cult-of-intelligence-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Cream relief blocks and empty spaces with hunter-green lettering, a symbolic take on contested publication, not a reproduction of redactions."
+  },
+  "snepp-decent-interval": {
+    "file": "snepp-decent-interval-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Indigo gouache cityscape with rain-dark roofs and one warm window, evoking the period without depicting or asserting a specific event."
+  },
+  "school-index-7389262": {
+    "file": "school-index-7389262-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A lone ceramic chair stands apart from orderly suspended rows in a raspberry atrium, evoking tension between individuality and enforced conformity."
+  },
+  "sutton-wall-street-hitler": {
+    "file": "sutton-wall-street-hitler-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An archival ledger in a shaft of daylight, representing the author’s use of financial records to argue for business links."
+  },
+  "trotsky-revolution-betrayed": {
+    "file": "trotsky-revolution-betrayed-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A fracture in a terrazzo slab displaces the original pattern, evoking Trotsky’s critique of the Soviet political order."
+  },
+  "kazantzakis-last-temptation": {
+    "file": "kazantzakis-last-temptation-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A solitary loaf divides the sunrise shadows, an abstract choice between an ordinary life and sacrifice."
+  },
+  "burroughs-naked-lunch": {
+    "file": "burroughs-naked-lunch-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A single distorted chrome spoon on a cool teal diner counter evokes an ordinary setting displaced by surreal language."
+  }
+});
+
+// Individually illustrated fronts.
+Object.assign(window.ForgottenCensoredOriginals, {
+  "condon-manchurian-candidate": {
+    "file": "condon-manchurian-candidate-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A lavender sculptural prism and misaligned shadow evoke the fictional disconnect between appearance and agency."
+  },
+  "fort-wild": {
+    "file": "fort-wild-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A porcelain dinner plate floats above gingham in an explicitly fanciful rendering, reflecting the book’s catalog of uncanny anecdotes."
+  },
+  "ortega-revolt-masses": {
+    "file": "ortega-revolt-masses-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A spreading cobalt ink blot overtakes quiet newspaper-column marks, an editorial metaphor for mass opinion shaping the public sphere."
+  },
+  "yardley-american-black-chamber": {
+    "file": "yardley-american-black-chamber-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Two dark lacquer panels meet across a narrow green glint, an abstract metaphor for institutional secrecy."
+  },
+  "robber-barons": {
+    "file": "robber-barons-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Rows of smokestacks cast a shared shadow across a small neighborhood, evoking the concentration of industrial power."
+  },
+  "butler-war-is-racket": {
+    "file": "butler-war-is-racket-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A rising row of blank factory timecards in a copper tray, evoking the economics of war without military imagery."
+  },
+  "the-guru-papers": {
+    "file": "the-guru-papers-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A large black lacquer disk balanced on a slender pedestal, an unstable visual metaphor for concentrated authority."
+  },
+  "davis-children-of-god": {
+    "file": "davis-children-of-god-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A white chalk aperture emits a narrow lavender light; an abstract metaphor for leaving a closed organization and recounting that experience."
+  },
+  "fort-lo": {
+    "file": "fort-lo-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A torn grid offers a glimpse of an unexpected lavender landscape, an invitation to consider overlooked observations rather than assert an explanation.",
+    "archiveNote": "Sacred Texts is the linked Claude Kendall text, not verified front art. A first-edition dealer listing was found but no suitable documented, reusable exact front was verified. Prefer a verified, lawfully reusable archival front if one is found."
+  },
+  "taylor-biological-time-bomb": {
+    "file": "taylor-biological-time-bomb-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A fraying line of yellow wool crosses one felt band toward the next, an abstract metaphor for rapid change exceeding expectations."
+  },
+  "kinzer-all-shahs-men": {
+    "file": "kinzer-all-shahs-men-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A missing tile in an Iranian courtyard mosaic represents a political order disrupted."
+  },
+  "kinzer-dulles-brothers": {
+    "file": "kinzer-dulles-brothers-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A pair of spectacle lenses with differing shadows evokes a joint biography of two brothers who influenced Cold War foreign policy."
+  },
+  "ronson-men-who-stare-at-goats": {
+    "file": "ronson-men-who-stare-at-goats-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An imagined linocut goat looms over an institutional doorway, reflecting the absurdist tone of Ronson’s investigation."
+  },
+  "forster-machine-stops": {
+    "file": "forster-machine-stops-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "New illustration; no publisher jacket reproduced.",
+    "interpretation": "An isolated porcelain sitting room suspended in a red void evokes the story’s machine-dependent solitude.",
+    "archiveNote": "First published in the November 1909 Oxford and Cambridge Review; no exact issue front verified for reuse."
+  },
+  "goldman-living-my-life": {
+    "file": "goldman-living-my-life-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "New illustration; no publisher jacket reproduced.",
+    "interpretation": "An unfolded rose-colored letter on blue suggests the public voice and private memories of Goldman’s autobiography.",
+    "archiveNote": "The 1931 Knopf volume was identified; no exact, reusable original front was verified."
+  },
+  "walter-martin-kingdom-of-cults": {
+    "file": "walter-martin-kingdom-of-cults-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "New illustration; no publisher jacket reproduced.",
+    "interpretation": "Lime lithograph field, dark navy blackletter, and separate illustrative glyphs suggest a theological survey."
+  },
+  "singer-lalich-cults-in-our-midst": {
+    "file": "singer-lalich-cults-in-our-midst-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "New illustration; no publisher jacket reproduced.",
+    "interpretation": "A vermilion wedge emerges behind a graphite corner against blue, symbolically suggesting concealed coercion rather than depicting it."
+  },
+  "begg-black-virgin": {
+    "file": "begg-black-virgin-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An original work in the tradition of Madonna-and-child devotional images, reflecting Begg’s study of religious veneration."
+  },
+  "miller-bare-faced-messiah": {
+    "file": "miller-bare-faced-messiah-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A cutout in an upright sheet suggests the space between a public profile and the surviving record, without depicting Hubbard."
+  },
+  "wells-huxley-science-of-life": {
+    "file": "wells-huxley-science-of-life-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An imagined wood engraving of a bird among alder leaves evokes the book’s survey of organisms and their surroundings."
+  },
+  "hassan-combatting-cult-mind-control": {
+    "file": "hassan-combatting-cult-mind-control-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Light at a seam in plaster, gently held open by a small wedge, symbolizes reclaiming self-direction. The original 1988 title has two Ts; later editions use Combating."
+  }
+});
+
+// Individually illustrated fronts.
+Object.assign(window.ForgottenCensoredOriginals, {
+  "guinn-road-to-jonestown": {
+    "file": "guinn-road-to-jonestown-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A textured aerial view of a forest canopy evokes the book’s account of Peoples Temple in Guyana."
+  },
+  "reiterman-raven": {
+    "file": "reiterman-raven-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A finely engraved raven atop a pedestal on a field of plum evokes the title of the historical account."
+  },
+  "rubenhold-the-five": {
+    "file": "rubenhold-the-five-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A mother-of-pearl button on an imagined worn cuff recalls everyday lives and labor. Cover lettering uses the main title only."
+  },
+  "the-devil-in-the-white-city": {
+    "file": "the-devil-in-the-white-city-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Chicago World’s Fair architecture and its contrasting reflection stand for the book’s parallel stories of the same city."
+  },
+  "the-executioners-song": {
+    "file": "the-executioners-song-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A folded letter on dusty paper suggests a case told through records and voices."
+  },
+  "people-who-eat-darkness": {
+    "file": "people-who-eat-darkness-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A tipped ultramarine cup spills a silhouette resembling a coast, a visual metaphor for a life interrupted."
+  },
+  "doctor-zhivago": {
+    "file": "doctor-zhivago-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A landscape seen through a frosted railway carriage window evokes the novel’s journeys across Russia."
+  },
+  "bakunin-statism-anarchy": {
+    "file": "bakunin-statism-anarchy-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A rigid structure dissolves into independent dots to represent the book’s contrasting views of political organization."
+  },
+  "bruno-infinite": {
+    "file": "bruno-infinite-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Open space filled with uncentered worlds evokes Bruno’s argument for an infinite universe."
+  },
+  "hall-secret-teachings": {
+    "file": "hall-secret-teachings-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Fictional inlaid book ornaments in mother-of-pearl and violet maple suggest the breadth of historical esoteric traditions without depicting any tradition’s actual symbols."
+  },
+  "wambaugh-the-blooding": {
+    "file": "wambaugh-the-blooding-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An ivory clay piece lifted from a cobalt recess, symbolizing re-evaluation of evidence and clearing a wrongly accused suspect."
+  },
+  "ill-be-gone-in-the-dark": {
+    "file": "ill-be-gone-in-the-dark-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A vintage black typewriter ribbon cuts across pale lavender notebook lines, a nod to McNamara’s archival reporting."
+  },
+  "crowley-book-law": {
+    "file": "crowley-book-law-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An abstract magenta ink wash on gray-olive paper treats the work as a piece of religious poetry without illustrating rites or symbols."
+  }
+});
+
+// Individually illustrated fronts.
+Object.assign(window.ForgottenCensoredOriginals, {
+  "lady-chatterley": {
+    "file": "lady-chatterley-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A secluded woodland at the edge of a colliery landscape evokes the book’s rural setting and industrial backdrop."
+  },
+  "school-index-5906120": {
+    "file": "school-index-5906120-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A pilgrimage road scattered with speech bubbles evokes the travelers exchanging stories on the way to Canterbury."
+  },
+  "the-anatomy-of-motive": {
+    "file": "the-anatomy-of-motive-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Golden gouache with a single off-center burgundy impression, symbolically evoking the study of motive."
+  },
+  "the-cases-that-haunt-us": {
+    "file": "the-cases-that-haunt-us-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An open parenthesis and bracket dissolve into cobalt, suggesting unanswered questions rather than illustrating crimes."
+  },
+  "black-pullet": {
+    "file": "black-pullet-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An imagined charcoal shadow-puppet hen on painted lime plaster references the title's folkloric imagery without portraying a practice or ritual."
+  },
+  "trotsky-permanent-revolution": {
+    "file": "trotsky-permanent-revolution-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An unclosed ring of overlapping ink colors evokes the title's emphasis on political continuity, without endorsing the argument."
+  },
+  "gospel-of-judas": {
+    "file": "gospel-of-judas-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket or source manuscript reproduced.",
+    "interpretation": "Two separate areas of light evoke the conversation between Jesus and Judas as depicted by this noncanonical text."
+  },
+  "gospel-of-mary": {
+    "file": "gospel-of-mary-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket or source manuscript reproduced.",
+    "interpretation": "An evanescent cloud above an ink horizon evokes Mary’s account of a vision in the surviving fragments."
+  },
+  "gospel-of-philip": {
+    "file": "gospel-of-philip-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket or source manuscript reproduced.",
+    "interpretation": "Ivory ceramic ribbons on an emerald ground suggest interconnected teachings. The artwork depicts no historical object or source manuscript."
+  },
+  "apocryphon-of-john": {
+    "file": "apocryphon-of-john-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket or source manuscript reproduced.",
+    "interpretation": "A folded-paper ridge in pomegranate and vermilion suggests rising layers in an ancient cosmological text without depicting a theological claim or historical artifact."
+  },
+  "pico-a-hero": {
+    "file": "pico-a-hero-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A paper lunch bag set against a city street mural brings the title’s central image to the foreground."
+  },
+  "the-road-out-of-hell": {
+    "file": "the-road-out-of-hell-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A small green shoot emerges from a weathered fence post, suggesting a survivor rebuilding a life."
+  },
+  "the-man-from-the-train": {
+    "file": "the-man-from-the-train-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Etched rings and abstract editorial marks evoke archival pattern research without depicting crimes."
+  },
+  "mindhunter": {
+    "file": "mindhunter-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A narrow lapis fissure in matte sand, an abstract metaphor for close observation in historical behavioral research."
+  },
+  "whoever-fights-monsters": {
+    "file": "whoever-fights-monsters-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Raspberry and white graphic fields meet on an S curve, symbolizing psychological distance through design rather than depicting crimes."
+  }
+});
+
+// Original illustrations commissioned for the Forgotten Library.
+Object.assign(window.ForgottenCensoredOriginals, {
+  "bierce": {
+    "file": "bierce-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Two tiny letterpress sorts prop up a large basalt slab, a visual joke about words and convention."
+  },
+  "the-monster-of-florence": {
+    "file": "the-monster-of-florence-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Chalk panorama of Florence with olive foliage, emphasizing place rather than crime."
+  },
+  "hassan-the-cult-of-trump": {
+    "file": "hassan-the-cult-of-trump-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Layered teal and amber smoked glass reflects anonymous silhouettes to evoke group affiliation and reflected identities without endorsing the book’s thesis."
+  },
+  "pico-soul-on-ice": {
+    "file": "pico-soul-on-ice-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A typewritten manuscript glimpsed through a pane of dark teal ice evokes prison essays reaching readers outside confinement."
+  },
+  "school-index-2246805": {
+    "file": "school-index-2246805-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A lavender creek and two yellow pebbles in paper relief evoke the friendship and imagined place at the center of the book."
+  },
+  "school-index-14890547": {
+    "file": "school-index-14890547-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A yellow road stripe curls into a basketball net, tracing a young cartoonist’s route between two school communities."
+  },
+  "school-index-11775370": {
+    "file": "school-index-11775370-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A violet cassette unspools into the amber light of an empty gym floor, evoking the music in Charlie’s world and his effort to participate instead of watch from the margins."
+  },
+  "school-index-19219776": {
+    "file": "school-index-19219776-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A forest-green microphone and orange sound waves in geometric relief evoke Starr’s decision to speak up."
+  },
+  "pico-down-these-mean-streets": {
+    "file": "pico-down-these-mean-streets-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A black-and-yellow relief-print streetscape beneath an elevated train evokes the urban setting of Thomas’s Spanish Harlem memoir; the street is illustrative, not a specific location."
+  },
+  "pico-hughes-anthology": {
+    "file": "pico-hughes-anthology-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Torn-paper profiles and layered speech shapes evoke the many writers and voices gathered in the anthology."
+  },
+  "pico-go-ask-alice": {
+    "file": "pico-go-ask-alice-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A ceramic exclamation mark and its fading impression in plum velvet evoke an uncertain diarist’s voice."
+  },
+  "school-index-16773714": {
+    "file": "school-index-16773714-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A small unfinished architectural model stands on a rose-colored desert ledge, conveying the contrast between the father's imagined house and the memoir’s childhood realities."
+  },
+  "school-index-18887872": {
+    "file": "school-index-18887872-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Two cross-sections from an imagined coastal limestone formation appear in opposing orientations and levels, representing half-sisters Effia and Esi at Cape Coast Castle and the two family histories that unfold on opposite shores."
+  },
+  "school-index-23147373": {
+    "file": "school-index-23147373-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Interrupted golden strips evoke lines of verse; two scarlet strips cross the black field as a voice breaks through."
+  },
+  "school-index-22192095": {
+    "file": "school-index-22192095-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Two touching shadows at a scalloped brass threshold on rain-dark pavement in silver gelatin tones."
+  },
+  "school-index-20344173": {
+    "file": "school-index-20344173-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A red composition notebook and orange mug on jade kitchen linoleum suggest family secrets in a familiar Chicago home."
+  }
+});
+
+// Individually illustrated fronts.
+Object.assign(window.ForgottenCensoredOriginals, {
+  "grand-grimoire": {
+    "file": "grand-grimoire-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An imagined closed felt slipcase in a beam of light suggests an uncertain textual history without depicting any authentic object or practice."
+  },
+  "lesser-key-of-solomon": {
+    "file": "lesser-key-of-solomon-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An abstract staircase of layered paper edges evokes stories and sources collected across a manuscript tradition; neither a real manuscript nor a depiction of a practice."
+  },
+  "school-index-20112883": {
+    "file": "school-index-20112883-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Overlapping purple relief shapes suggest the intersections of social histories."
+  },
+  "school-index-17852384": {
+    "file": "school-index-17852384-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Watercolor orange peel unfurls above a simple plate, recalling the sensory memories at the heart of the memoir."
+  },
+  "school-index-16900280": {
+    "file": "school-index-16900280-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A cobalt balsa model of an imagined ribbed vault shows medieval form from underneath."
+  },
+  "school-index-14867837": {
+    "file": "school-index-14867837-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Flat lavender and lime printed strips form an abstract impression of depth, suggesting how material traces give a historical object context. No actual artifact depicted."
+  },
+  "school-index-16849840": {
+    "file": "school-index-16849840-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An invented red-figure vessel silhouette joins an architectural profile to represent two Greek arts."
+  },
+  "school-index-17440727": {
+    "file": "school-index-17440727-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "An invented spatial collage juxtaposes carved volcanic stone, a modernist screen, and a painted courtyard."
+  },
+  "servetus": {
+    "file": "servetus-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A broad bend of saffron light crosses an interruption in white leaded glass, a visual metaphor for religious reform and conscience."
+  }
+});
+
+// Reviewed illustrated and archival fronts.
+Object.assign(window.ForgottenCensoredOriginals, {
+  "spinoza-treatise": {
+    "file": "spinoza-treatise-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://www.spinozaweb.org/works/4",
+    "rights": "Newly generated artwork; no publisher jacket or source image reproduced.",
+    "interpretation": "Offset copper and blue-black printing impressions separated by daylight evoke anonymous printing and open inquiry."
+  },
+  "hammer-witches": {
+    "file": "hammer-witches-liege-xvb17-front.webp",
+    "edition": "Cologne, Johann Koelhoff, 1494 · University of Liège copy XV.B17",
+    "kind": "Historical front binding · not a first edition",
+    "front": "https://donum.uliege.be/retrieve/39472/XVB017.pdf.1.jpg",
+    "source": "https://donum.uliege.be/handle/2268.1/1023",
+    "rights": "Public domain per the University of Liège DONum record. Credit: Université de Liège, Réseau des Bibliothèques, DONum, XV.B17.",
+    "interpretation": "The holding library identifies parchment manuscript binding with a clasp. The binding date is not verified. The photograph does not depict the modern English edition linked on the book card."
+  }
+});
+
+// Four reviewed original illustrations.
+Object.assign(window.ForgottenCensoredOriginals, {
+  "sade-120-days": {
+    "file": "sade-120-days-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb33874255d",
+    "rights": "Original typographic composition and geometric illustration; no publisher jacket or archival image reproduced.",
+    "interpretation": "An empty gray ledger and a single gold folio tab evoke a manuscript kept in an archival collection, without depicting any scene."
+  },
+  "school-index-14077448": {
+    "file": "school-index-14077448-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "A brass conductor ticket with an elephant-shaped punch and rail tracks evokes the traveling circus and Rosie in Gruen’s novel."
+  },
+  "school-index-2085579": {
+    "file": "school-index-2085579-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://gregorymaguire.com/publication/519/",
+    "rights": "Newly generated artwork; no publisher jacket or adaptation imagery reproduced.",
+    "interpretation": "A folded green municipal map turns rigid planning into tangled streets, suggesting an unfamiliar political view of Oz."
+  },
+  "school-index-22414371": {
+    "file": "school-index-22414371-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "rights": "Newly generated artwork; no publisher jacket reproduced.",
+    "interpretation": "Light refracts through pool lane markings on dark water, evoking the swimmer at the center of the novel."
+  }
+});
+
+// Eighteen reviewed original shelf illustrations.
+Object.assign(window.ForgottenCensoredOriginals, {
+  "school-index-21326766": {
+    "file": "school-index-21326766-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-21326766",
+    "rights": "Original digital artwork; no publisher jacket or third-party artwork reproduced.",
+    "interpretation": "Original hand-drawn programmatic artwork; no external art assets. A field-guide anatomical cutaway with hand plotted heart chambers and vascular lines."
+  },
+  "school-index-19222290": {
+    "file": "school-index-19222290-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-19222290",
+    "rights": "Original digital artwork; no publisher jacket or third-party artwork reproduced.",
+    "interpretation": "Original hand-drawn programmatic artwork; no external art assets. Johannesburg-inspired skyline with paired child and adult silhouettes; not a documentary scene."
+  },
+  "school-index-17922192": {
+    "file": "school-index-17922192-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-17922192",
+    "rights": "Original digital artwork; no publisher jacket or third-party artwork reproduced.",
+    "interpretation": "Original hand-drawn programmatic artwork; no external art assets. Original interlocking abstract forms, planar perspective and optical hatching, without reproducing a published painting."
+  },
+  "school-index-20851537": {
+    "file": "school-index-20851537-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-20851537",
+    "rights": "Original digital artwork; no publisher jacket or third-party artwork reproduced.",
+    "interpretation": "Two bright points separated by a dark field, tied by a delicate orbit."
+  },
+  "school-index-21901117": {
+    "file": "school-index-21901117-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-21901117",
+    "rights": "Original digital artwork; no publisher jacket or third-party artwork reproduced.",
+    "interpretation": "Cut-paper red hood against a moonlit violet clearing, a non-graphic fairy-tale reference."
+  },
+  "school-index-12258385": {
+    "file": "school-index-12258385-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-12258385",
+    "rights": "Original digital artwork; no publisher jacket or third-party artwork reproduced.",
+    "interpretation": "Block-printed green institutional corridor, cast in stark receding perspective."
+  },
+  "school-index-21017276": {
+    "file": "school-index-21017276-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-21017276",
+    "rights": "Original digital artwork; no publisher jacket or third-party artwork reproduced.",
+    "interpretation": "A lone chalk-bright path through a misty Alabama clearing suggests the questions and persistent uncertainty at the heart of the novel."
+  },
+  "school-index-21456110": {
+    "file": "school-index-21456110-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-21456110",
+    "rights": "Original digital artwork; no publisher jacket or third-party artwork reproduced.",
+    "interpretation": "The bright lantern and paper-cut moths use a summer-camp object to suggest feeling exposed, finding sanctuary, and moving toward light."
+  },
+  "school-index-18763148": {
+    "file": "school-index-18763148-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-18763148",
+    "rights": "Original digital artwork; no publisher jacket or third-party artwork reproduced.",
+    "interpretation": "A backyard tree, basketball and coffee cup offer a personal rather than symbolic portrait of the two teenagers’ shared summer."
+  },
+  "school-index-16844439": {
+    "file": "school-index-16844439-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://id.loc.gov/resources/works/16844439",
+    "rights": "Original digital artwork; no publisher jacket or third-party artwork reproduced.",
+    "interpretation": "Original hand-ruled Roman vault and colonnade section on clay paper"
+  },
+  "school-index-23437575": {
+    "file": "school-index-23437575-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://id.loc.gov/resources/works/23437575",
+    "rights": "Original digital artwork; no publisher jacket or third-party artwork reproduced.",
+    "interpretation": "Individually drawn modernist paper assemblage in cobalt, ochre, coral, and blush"
+  },
+  "school-index-16652901": {
+    "file": "school-index-16652901-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://id.loc.gov/resources/works/16652901",
+    "rights": "Original digital artwork; no publisher jacket or third-party artwork reproduced.",
+    "interpretation": "Original cosmic topology drawing: a fan of elliptical trajectories around a central void"
+  },
+  "school-index-23561146": {
+    "file": "school-index-23561146-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-23561146",
+    "rights": "Original digital artwork; no publisher jacket or third-party artwork reproduced.",
+    "interpretation": "Snow crystal filigree and warm winter city windows"
+  },
+  "school-index-21122914": {
+    "file": "school-index-21122914-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-21122914",
+    "rights": "Original digital artwork; no publisher jacket or third-party artwork reproduced.",
+    "interpretation": "Competing crowns tilt across a split heraldic field"
+  },
+  "school-index-18881242": {
+    "file": "school-index-18881242-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://thefanguys.github.io/Forgotten-Library/censored.html#school-index-18881242",
+    "rights": "Original digital artwork; no publisher jacket or third-party artwork reproduced.",
+    "interpretation": "Independent tour-zine illustration of a road map and broken music staff"
+  },
+  "school-index-19783907": {
+    "file": "school-index-19783907-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://id.loc.gov/resources/works/19783907",
+    "rights": "Original digital artwork; no publisher jacket or third-party artwork reproduced.",
+    "interpretation": "Botanical sun print; flowers bend and rise."
+  },
+  "school-index-20351141": {
+    "file": "school-index-20351141-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://id.loc.gov/resources/works/20351141",
+    "rights": "Original digital artwork; no publisher jacket or third-party artwork reproduced.",
+    "interpretation": "A neon diamond portal suspended above a virtual city."
+  },
+  "school-index-4487531": {
+    "file": "school-index-4487531-individual.webp",
+    "edition": "New artwork for the library",
+    "kind": "Illustrated cover · not an original jacket",
+    "source": "https://id.loc.gov/resources/works/4487531",
+    "rights": "Original digital artwork; no publisher jacket or third-party artwork reproduced.",
+    "interpretation": "An angular bird, a well, and a wind-up key."
+  }
+});
