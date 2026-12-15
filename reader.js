@@ -1,9 +1,11 @@
 import {editionFigures} from './edition-figures.js?v=moths-1';
-import {editionGallery} from './edition-gallery.js?v=moths-1';
-import {bookCover, readerJacket} from './book-covers.js?v=covers-arts-crafts-1';
+import {bookEditions} from './book-editions.js?v=law-1';
+import {editionGallery} from './edition-gallery.js?v=plain-words-1';
+import {bookCover, readerJacket} from './book-covers.js?v=law-1';
 import {plates} from './research-plates.js?v=moths-1';
 
 import {cards,coverage} from './research-cards.js?v=moths-1';
+import {bookUrls} from './book-shelves.js?v=shelves-4';
 import {lookup,findInBook,findInSection,marked,forms,words} from './search.js?v=legal-reference-1';
 const $=x=>document.getElementById(x), input=await fetch('./catalog.json',{cache:'no-cache'}).then(x=>{if(!x.ok)throw Error('Catalog unavailable');return x.json();}).catch(e=>{document.getElementById('summary').textContent='The catalog could not load. Reload to try again.';throw e;});
 const catalog=ForgottenCatalog.data(input), {rows,subjects,eras,authors}=catalog;
@@ -16,8 +18,9 @@ function load(r){
   const files=r.parts||['pg'+r.id+'.txt.gz'];
   const partsData=[];
   for(const file of files){
-   const f=await fetch('./books/'+file);
-   if(!f.ok)throw Error('Book not available');
+   let f;
+   for(const url of bookUrls(r.id,file)){try{f=await fetch(url);if(f.ok)break;}catch(e){f=undefined;}}
+   if(!f||!f.ok)throw Error('Book not available');
    partsData.push(await f.blob());
   }
   const raw=await new Response(new Blob(partsData).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
@@ -87,7 +90,7 @@ const eraArt=['ancient','medieval','early-modern','enlightenment','industrial','
 for(const item of eras.filter(e=>e.id!=='undated'||e.count)){
  const b=by('button','');b.type='button';b.dataset.era=item.id;
  const art=eraArt.indexOf(item.id);if(art>=0){const image=by('img',''); image.src='./assets/era-'+art+'.webp';image.alt='';image.loading='lazy';image.width=384;image.height=240;b.append(image);}
- b.append(by('span',item.label),by('small',item.min===-Infinity?'Before 500':item.min===null?'Undated':item.min+'–'+item.max));
+ b.append(by('span',item.label),by('small',item.min===-Infinity?'Before 500':item.min===null?'Undated':item.max===Infinity?'Newer reports and studies':item.min+'–'+item.max));
  b.onclick=()=>{era=item.id;subject='';author='';$('query').value='';searchInside=false;render();shelf();};$('eras').append(b);
 }
 $('count').textContent=rows.length.toLocaleString();$('fieldCount').textContent=subjects.filter(s=>s.count).length.toLocaleString();
@@ -157,7 +160,7 @@ for(const [id, progress] of Object.entries(coverage).sort((a,b)=>b[1].chapters_r
  const book=rows.find(r=>r.id===id);if(!book)continue;
  const notes=cards.filter(c=>c.book===id); const illustrations=notes.filter(c=>plates[c.book+'/'+c.id]||(id==='20772'&&plates[c.id])).length;
  const group=by('details','');group.className='research-book';group.dataset.book=id;
- const heading=by('summary','');heading.append(by('strong',book.title),by('small',notes.length+' cards · '+(progress.scope||progress.chapters_read+' of '+progress.chapters_total+(id==='34192'?' sections read':' chapters read'))+(illustrations?' · '+illustrations+' illustrations':'')));
+ const heading=by('summary','');heading.append(by('strong',book.title),by('small',notes.length+' cards'+(illustrations?' · '+illustrations+' illustrations':'')));
  const list=by('div','');list.className='research-chapters';
  const entry={group,chapters:[]};researchEntries.push(entry);
  for(const chapter of noteGroups(notes)){
@@ -476,8 +479,8 @@ function applyListParams(params){
 function setReaderReturn(id){
  const back=readReturn(), link=$('readerBack');
  const fromList=back&&back.book===id&&back.list?.startsWith('#shelf');
- link.href=fromList?back.list:'#shelf';
- link.textContent=fromList?(back.query?'← Back to results for '+quote(back.query):'← Back to results'):'← Back to shelves';
+ link.href=fromList?back.list:'./home.html';
+ link.textContent=fromList?(back.query?'← Back to results for '+quote(back.query):'← Back to results'):'← Back to the library';
  return fromList?back:null;
 }
 function documentFacsimile(item){
@@ -524,7 +527,7 @@ async function route(){
  if(epoch!==readEpoch)return;
  part=Math.max(1,Math.min(active.sections,Math.floor(Number(num))||1));const r=active;
  $('title').textContent=r.title;$('eyebrow').textContent=r.subject+' · '+(r.id==='10998'?'by '+r.year:r.year);
- $('edition').textContent=r.author+(r.edition_year?' · Edition: '+r.edition_year:'')+(r.note?' · '+r.note:'')+(r.edition_check?' '+r.edition_check:'')+' Reader page numbers differ from printed page numbers.';
+ $('edition').textContent=[r.author,bookEditions[r.id]].filter(Boolean).join(' · ');
  const section=bookData.chunks[part-1]||'Text not available.';
  const notes=cards.filter(c=>c.book===r.id), guide=$('readerResearch');
  guide.hidden=!notes.length;guide.open=false;
