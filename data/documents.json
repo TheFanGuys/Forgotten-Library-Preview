@@ -116,6 +116,7 @@
   },
   {
    "id": "doc-2",
+   "cover": "assets/document-covers/doc-2.webp",
    "nums": [
     2
    ],
@@ -217,6 +218,7 @@
   },
   {
    "id": "doc-6",
+   "cover": "assets/document-covers/doc-6.webp",
    "nums": [
     6
    ],
@@ -233,6 +235,7 @@
   },
   {
    "id": "doc-7",
+   "cover": "assets/document-covers/doc-7.webp",
    "nums": [
     7
    ],
@@ -258,6 +261,7 @@
   },
   {
    "id": "doc-8",
+   "cover": "assets/document-covers/doc-8.webp",
    "nums": [
     8
    ],
@@ -275,6 +279,7 @@
   },
   {
    "id": "doc-9",
+   "cover": "assets/document-covers/doc-9.webp",
    "nums": [
     9,
     89
@@ -296,6 +301,7 @@
   },
   {
    "id": "doc-10",
+   "cover": "assets/document-covers/doc-10.webp",
    "nums": [
     10
    ],
@@ -323,6 +329,7 @@
   },
   {
    "id": "doc-11",
+   "cover": "assets/document-covers/doc-11.webp",
    "nums": [
     11,
     19
@@ -343,6 +350,7 @@
   },
   {
    "id": "doc-12",
+   "cover": "assets/document-covers/doc-12.webp",
    "nums": [
     12
    ],
@@ -363,6 +371,7 @@
   },
   {
    "id": "doc-13",
+   "cover": "assets/document-covers/doc-13.webp",
    "nums": [
     13
    ],
@@ -380,6 +389,7 @@
   },
   {
    "id": "doc-14",
+   "cover": "assets/document-covers/doc-14.webp",
    "nums": [
     14
    ],
@@ -392,6 +402,7 @@
   },
   {
    "id": "doc-15",
+   "cover": "assets/document-covers/doc-15.webp",
    "nums": [
     15
    ],
@@ -413,6 +424,7 @@
   },
   {
    "id": "doc-16",
+   "cover": "assets/document-covers/doc-16.webp",
    "nums": [
     16
    ],
@@ -430,6 +442,7 @@
   },
   {
    "id": "doc-17",
+   "cover": "assets/document-covers/doc-17.webp",
    "nums": [
     17,
     100
@@ -456,6 +469,7 @@
   },
   {
    "id": "doc-18",
+   "cover": "assets/document-covers/doc-18.webp",
    "nums": [
     18
    ],
@@ -476,6 +490,7 @@
   },
   {
    "id": "doc-20",
+   "cover": "assets/document-covers/doc-20.webp",
    "nums": [
     20
    ],
@@ -542,6 +557,7 @@
   },
   {
    "id": "doc-22",
+   "cover": "assets/document-covers/doc-22.webp",
    "nums": [
     22
    ],
@@ -559,6 +575,7 @@
   },
   {
    "id": "doc-23",
+   "cover": "assets/document-covers/doc-23.webp",
    "nums": [
     23
    ],
@@ -571,6 +588,7 @@
   },
   {
    "id": "doc-24",
+   "cover": "assets/document-covers/doc-24.webp",
    "nums": [
     24
    ],
@@ -588,6 +606,7 @@
   },
   {
    "id": "doc-25",
+   "cover": "assets/document-covers/doc-25.webp",
    "nums": [
     25
    ],
@@ -605,6 +624,7 @@
   },
   {
    "id": "doc-26",
+   "cover": "assets/document-covers/doc-26.webp",
    "nums": [
     26
    ],
@@ -622,6 +642,7 @@
   },
   {
    "id": "doc-27",
+   "cover": "assets/document-covers/doc-27.webp",
    "nums": [
     27
    ],
@@ -643,6 +664,7 @@
   },
   {
    "id": "doc-28",
+   "cover": "assets/document-covers/doc-28.webp",
    "nums": [
     28
    ],
@@ -660,6 +682,7 @@
   },
   {
    "id": "doc-29",
+   "cover": "assets/document-covers/doc-29.webp",
    "nums": [
     29
    ],
@@ -677,6 +700,7 @@
   },
   {
    "id": "doc-30",
+   "cover": "assets/document-covers/doc-30.webp",
    "nums": [
     30
    ],
@@ -694,6 +718,7 @@
   },
   {
    "id": "doc-31",
+   "cover": "assets/document-covers/doc-31.webp",
    "nums": [
     31
    ],
@@ -710,6 +735,7 @@
   },
   {
    "id": "doc-32",
+   "cover": "assets/document-covers/doc-32.webp",
    "nums": [
     32
    ],
@@ -727,6 +753,7 @@
   },
   {
    "id": "doc-33",
+   "cover": "assets/document-covers/doc-33.webp",
    "nums": [
     33
    ],
@@ -750,6 +777,7 @@
   },
   {
    "id": "doc-34",
+   "cover": "assets/document-covers/doc-34.webp",
    "nums": [
     34
    ],
@@ -766,6 +794,7 @@
   },
   {
    "id": "doc-35",
+   "cover": "assets/document-covers/doc-35.webp",
    "nums": [
     35
    ],
@@ -782,6 +811,7 @@
   },
   {
    "id": "doc-36",
+   "cover": "assets/document-covers/doc-36.webp",
    "nums": [
     36
    ],
@@ -798,6 +828,7 @@
   },
   {
    "id": "doc-37",
+   "cover": "assets/studies/human-radiation.webp",
    "nums": [
     37
    ],
@@ -815,6 +846,7 @@
   },
   {
    "id": "doc-39",
+   "cover": "assets/document-covers/doc-39.webp",
    "nums": [
     39,
     139
@@ -861,6 +893,7 @@
   },
   {
    "id": "doc-40",
+   "cover": "assets/document-covers/doc-40.webp",
    "nums": [
     40
    ],
@@ -877,6 +910,7 @@
   },
   {
    "id": "doc-41",
+   "cover": "assets/document-covers/doc-41.webp",
    "nums": [
     41
    ],
@@ -894,6 +928,7 @@
   },
   {
    "id": "doc-42",
+   "cover": "assets/document-covers/doc-42.webp",
    "nums": [
     42
    ],
@@ -915,6 +950,7 @@
   },
   {
    "id": "doc-43",
+   "cover": "assets/document-covers/doc-43.webp",
    "nums": [
     43
    ],
@@ -936,6 +972,7 @@
   },
   {
    "id": "doc-44",
+   "cover": "assets/document-covers/doc-44.webp",
    "nums": [
     44
    ],
@@ -957,6 +994,7 @@
   },
   {
    "id": "doc-45",
+   "cover": "assets/document-covers/doc-45.webp",
    "nums": [
     45
    ],
@@ -969,6 +1007,7 @@
   },
   {
    "id": "doc-46",
+   "cover": "assets/document-covers/doc-46.webp",
    "nums": [
     46
    ],
@@ -981,6 +1020,7 @@
   },
   {
    "id": "doc-47",
+   "cover": "assets/document-covers/doc-47.webp",
    "nums": [
     47
    ],
@@ -1001,6 +1041,7 @@
   },
   {
    "id": "doc-48",
+   "cover": "assets/document-covers/doc-48.webp",
    "nums": [
     48
    ],
@@ -1018,6 +1059,7 @@
   },
   {
    "id": "doc-49",
+   "cover": "assets/document-covers/doc-49.webp",
    "nums": [
     49
    ],
@@ -1035,6 +1077,7 @@
   },
   {
    "id": "doc-51",
+   "cover": "assets/document-covers/doc-51.webp",
    "nums": [
     51
    ],
@@ -1051,6 +1094,7 @@
   },
   {
    "id": "doc-52",
+   "cover": "assets/document-covers/doc-52.webp",
    "nums": [
     52
    ],
@@ -1067,6 +1111,7 @@
   },
   {
    "id": "doc-53",
+   "cover": "assets/document-covers/doc-53.webp",
    "nums": [
     53
    ],
@@ -1115,6 +1160,7 @@
   },
   {
    "id": "doc-55",
+   "cover": "assets/document-covers/doc-55.webp",
    "nums": [
     55
    ],
@@ -1131,6 +1177,7 @@
   },
   {
    "id": "doc-56",
+   "cover": "assets/document-covers/doc-56.webp",
    "nums": [
     56
    ],
@@ -1148,6 +1195,7 @@
   },
   {
    "id": "doc-57",
+   "cover": "assets/document-covers/doc-57.webp",
    "nums": [
     57
    ],
@@ -1165,6 +1213,7 @@
   },
   {
    "id": "doc-58",
+   "cover": "assets/document-covers/doc-58.webp",
    "nums": [
     58
    ],
@@ -1182,6 +1231,7 @@
   },
   {
    "id": "doc-59",
+   "cover": "assets/document-covers/doc-59.webp",
    "nums": [
     59
    ],
@@ -1227,6 +1277,7 @@
   },
   {
    "id": "doc-61",
+   "cover": "assets/document-covers/doc-61.webp",
    "nums": [
     61
    ],
@@ -1243,6 +1294,7 @@
   },
   {
    "id": "doc-62",
+   "cover": "assets/document-covers/doc-62.webp",
    "nums": [
     62
    ],
@@ -1259,6 +1311,7 @@
   },
   {
    "id": "doc-63",
+   "cover": "assets/document-covers/doc-63.webp",
    "nums": [
     63
    ],
@@ -1283,6 +1336,7 @@
   },
   {
    "id": "doc-64",
+   "cover": "assets/document-covers/doc-64.webp",
    "nums": [
     64
    ],
@@ -1366,6 +1420,7 @@
   },
   {
    "id": "doc-68",
+   "cover": "assets/document-covers/doc-68.webp",
    "nums": [
     68
    ],
@@ -1386,6 +1441,7 @@
   },
   {
    "id": "doc-69",
+   "cover": "assets/document-covers/doc-69.webp",
    "nums": [
     69
    ],
@@ -1403,6 +1459,7 @@
   },
   {
    "id": "doc-70",
+   "cover": "assets/document-covers/doc-70.webp",
    "nums": [
     70
    ],
@@ -1423,6 +1480,7 @@
   },
   {
    "id": "doc-71",
+   "cover": "assets/document-covers/doc-71.webp",
    "nums": [
     71
    ],
@@ -1440,6 +1498,7 @@
   },
   {
    "id": "doc-72",
+   "cover": "assets/document-covers/doc-72.webp",
    "nums": [
     72
    ],
@@ -1457,6 +1516,7 @@
   },
   {
    "id": "doc-74",
+   "cover": "assets/document-covers/doc-74.webp",
    "nums": [
     74
    ],
@@ -1474,6 +1534,7 @@
   },
   {
    "id": "doc-75",
+   "cover": "assets/document-covers/doc-75.webp",
    "nums": [
     75
    ],
@@ -1492,6 +1553,7 @@
   },
   {
    "id": "doc-76",
+   "cover": "assets/document-covers/doc-76.webp",
    "nums": [
     76
    ],
@@ -1509,6 +1571,7 @@
   },
   {
    "id": "doc-77",
+   "cover": "assets/document-covers/doc-77.webp",
    "nums": [
     77
    ],
@@ -1526,6 +1589,7 @@
   },
   {
    "id": "doc-78",
+   "cover": "assets/document-covers/doc-78.webp",
    "nums": [
     78
    ],
@@ -1546,6 +1610,7 @@
   },
   {
    "id": "doc-79",
+   "cover": "assets/document-covers/doc-79.webp",
    "nums": [
     79
    ],
@@ -1566,6 +1631,7 @@
   },
   {
    "id": "doc-80",
+   "cover": "assets/document-covers/doc-80.webp",
    "nums": [
     80
    ],
@@ -1583,6 +1649,7 @@
   },
   {
    "id": "doc-81",
+   "cover": "assets/document-covers/doc-81.webp",
    "nums": [
     81
    ],
@@ -1599,6 +1666,7 @@
   },
   {
    "id": "doc-82",
+   "cover": "assets/document-covers/doc-82.webp",
    "nums": [
     82
    ],
@@ -1619,6 +1687,7 @@
   },
   {
    "id": "doc-83",
+   "cover": "assets/document-covers/doc-83.webp",
    "nums": [
     83
    ],
@@ -1639,6 +1708,7 @@
   },
   {
    "id": "doc-84",
+   "cover": "assets/document-covers/doc-84.webp",
    "nums": [
     84
    ],
@@ -1656,6 +1726,7 @@
   },
   {
    "id": "doc-85",
+   "cover": "assets/document-covers/doc-85.webp",
    "nums": [
     85
    ],
@@ -1673,6 +1744,7 @@
   },
   {
    "id": "doc-86",
+   "cover": "assets/document-covers/doc-86.webp",
    "nums": [
     86
    ],
@@ -1690,6 +1762,7 @@
   },
   {
    "id": "doc-87",
+   "cover": "assets/document-covers/doc-87.webp",
    "nums": [
     87
    ],
@@ -1706,6 +1779,7 @@
   },
   {
    "id": "doc-88",
+   "cover": "assets/document-covers/doc-88.webp",
    "nums": [
     88
    ],
@@ -1723,6 +1797,7 @@
   },
   {
    "id": "doc-90",
+   "cover": "assets/document-covers/doc-90.webp",
    "nums": [
     90
    ],
@@ -1754,6 +1829,7 @@
   },
   {
    "id": "doc-92",
+   "cover": "assets/document-covers/doc-92.webp",
    "nums": [
     92
    ],
@@ -1770,6 +1846,7 @@
   },
   {
    "id": "doc-93",
+   "cover": "assets/document-covers/doc-93.webp",
    "nums": [
     93
    ],
@@ -1787,6 +1864,7 @@
   },
   {
    "id": "doc-94",
+   "cover": "assets/document-covers/doc-94.webp",
    "nums": [
     94
    ],
@@ -1822,6 +1900,7 @@
   },
   {
    "id": "doc-96",
+   "cover": "assets/document-covers/doc-96.webp",
    "nums": [
     96
    ],
@@ -1839,6 +1918,7 @@
   },
   {
    "id": "doc-97",
+   "cover": "assets/document-covers/doc-97.webp",
    "nums": [
     97
    ],
@@ -1856,6 +1936,7 @@
   },
   {
    "id": "doc-98",
+   "cover": "assets/document-covers/doc-98.webp",
    "nums": [
     98
    ],
@@ -1904,6 +1985,7 @@
   },
   {
    "id": "doc-101",
+   "cover": "assets/document-covers/doc-101.webp",
    "nums": [
     101
    ],
@@ -1959,6 +2041,7 @@
   },
   {
    "id": "doc-103",
+   "cover": "assets/document-covers/doc-103.webp",
    "nums": [
     103
    ],
@@ -1976,6 +2059,7 @@
   },
   {
    "id": "doc-104",
+   "cover": "assets/document-covers/doc-104.webp",
    "nums": [
     104
    ],
@@ -1992,6 +2076,7 @@
   },
   {
    "id": "doc-105",
+   "cover": "assets/document-covers/doc-105.webp",
    "nums": [
     105
    ],
@@ -2012,6 +2097,7 @@
   },
   {
    "id": "doc-106",
+   "cover": "assets/document-covers/doc-106.webp",
    "nums": [
     106
    ],
@@ -2036,6 +2122,7 @@
   },
   {
    "id": "doc-107",
+   "cover": "assets/document-covers/doc-107.webp",
    "nums": [
     107
    ],
@@ -2052,6 +2139,7 @@
   },
   {
    "id": "doc-108",
+   "cover": "assets/document-covers/doc-108.webp",
    "nums": [
     108
    ],
@@ -2068,6 +2156,7 @@
   },
   {
    "id": "doc-109",
+   "cover": "assets/document-covers/doc-109.webp",
    "nums": [
     109
    ],
@@ -2087,6 +2176,7 @@
   },
   {
    "id": "doc-110",
+   "cover": "assets/document-covers/doc-110.webp",
    "nums": [
     110
    ],
@@ -2107,6 +2197,7 @@
   },
   {
    "id": "doc-111",
+   "cover": "assets/document-covers/doc-111.webp",
    "nums": [
     111
    ],
@@ -2128,6 +2219,7 @@
   },
   {
    "id": "doc-112",
+   "cover": "assets/document-covers/doc-112.webp",
    "nums": [
     112
    ],
@@ -2148,6 +2240,7 @@
   },
   {
    "id": "doc-113",
+   "cover": "assets/document-covers/doc-113.webp",
    "nums": [
     113
    ],
@@ -2169,6 +2262,7 @@
   },
   {
    "id": "doc-114",
+   "cover": "assets/document-covers/doc-114.webp",
    "nums": [
     114
    ],
@@ -2185,6 +2279,7 @@
   },
   {
    "id": "doc-115",
+   "cover": "assets/document-covers/doc-115.webp",
    "nums": [
     115
    ],
@@ -2212,6 +2307,7 @@
   },
   {
    "id": "doc-116",
+   "cover": "assets/document-covers/doc-116.webp",
    "nums": [
     116
    ],
@@ -2231,6 +2327,7 @@
   },
   {
    "id": "doc-117",
+   "cover": "assets/document-covers/doc-117.webp",
    "nums": [
     117
    ],
@@ -2247,6 +2344,7 @@
   },
   {
    "id": "doc-118",
+   "cover": "assets/document-covers/doc-118.webp",
    "nums": [
     118
    ],
@@ -2287,6 +2385,7 @@
   },
   {
    "id": "doc-120",
+   "cover": "assets/document-covers/doc-120.webp",
    "nums": [
     120
    ],
@@ -2303,6 +2402,7 @@
   },
   {
    "id": "doc-121",
+   "cover": "assets/document-covers/doc-121.webp",
    "nums": [
     121
    ],
@@ -2319,6 +2419,7 @@
   },
   {
    "id": "doc-122",
+   "cover": "assets/document-covers/doc-122.webp",
    "nums": [
     122
    ],
@@ -2335,6 +2436,7 @@
   },
   {
    "id": "doc-123",
+   "cover": "assets/document-covers/doc-123.webp",
    "nums": [
     123
    ],
@@ -2352,6 +2454,7 @@
   },
   {
    "id": "doc-124",
+   "cover": "assets/document-covers/doc-124.webp",
    "nums": [
     124
    ],
@@ -2368,6 +2471,7 @@
   },
   {
    "id": "doc-125",
+   "cover": "assets/studies/challenger-report.webp",
    "nums": [
     125
    ],
@@ -2390,6 +2494,7 @@
   },
   {
    "id": "doc-126",
+   "cover": "assets/document-covers/doc-126.webp",
    "nums": [
     126
    ],
@@ -2433,6 +2538,7 @@
   },
   {
    "id": "doc-128",
+   "cover": "assets/document-covers/doc-128.webp",
    "nums": [
     128
    ],
@@ -2449,6 +2555,7 @@
   },
   {
    "id": "doc-129",
+   "cover": "assets/document-covers/doc-129.webp",
    "nums": [
     129
    ],
@@ -2492,6 +2599,7 @@
   },
   {
    "id": "doc-131",
+   "cover": "assets/document-covers/doc-131.webp",
    "nums": [
     131
    ],
@@ -2510,6 +2618,7 @@
   },
   {
    "id": "doc-132",
+   "cover": "assets/document-covers/doc-132.webp",
    "nums": [
     132
    ],
@@ -2528,6 +2637,7 @@
   },
   {
    "id": "doc-133",
+   "cover": "assets/document-covers/doc-133.webp",
    "nums": [
     133
    ],
@@ -2545,6 +2655,7 @@
   },
   {
    "id": "doc-134",
+   "cover": "assets/document-covers/doc-134.webp",
    "nums": [
     134
    ],
@@ -2574,6 +2685,7 @@
   },
   {
    "id": "doc-135",
+   "cover": "assets/document-covers/doc-135.webp",
    "nums": [
     135
    ],
@@ -2598,6 +2710,7 @@
   },
   {
    "id": "doc-136",
+   "cover": "assets/document-covers/doc-136.webp",
    "nums": [
     136
    ],
@@ -2615,6 +2728,7 @@
   },
   {
    "id": "doc-137",
+   "cover": "assets/document-covers/doc-137.webp",
    "nums": [
     137
    ],
@@ -2644,6 +2758,7 @@
   },
   {
    "id": "doc-138",
+   "cover": "assets/document-covers/doc-138.webp",
    "nums": [
     138
    ],
@@ -2806,6 +2921,7 @@
   },
   {
    "id": "doc-145",
+   "cover": "assets/document-covers/doc-145.webp",
    "nums": [
     145
    ],
@@ -2827,6 +2943,7 @@
   },
   {
    "id": "doc-146",
+   "cover": "assets/document-covers/doc-146.webp",
    "nums": [
     146
    ],
@@ -2853,6 +2970,7 @@
   },
   {
    "id": "doc-147",
+   "cover": "assets/document-covers/doc-147.webp",
    "nums": [
     147
    ],
@@ -2874,6 +2992,7 @@
   },
   {
    "id": "doc-148",
+   "cover": "assets/document-covers/doc-148.webp",
    "nums": [
     148
    ],
@@ -2891,6 +3010,7 @@
   },
   {
    "id": "doc-149",
+   "cover": "assets/document-covers/doc-149.webp",
    "nums": [
     149
    ],
@@ -2908,6 +3028,7 @@
   },
   {
    "id": "doc-150",
+   "cover": "assets/document-covers/doc-150.webp",
    "nums": [
     150
    ],
@@ -2933,6 +3054,7 @@
   },
   {
    "id": "doc-151",
+   "cover": "assets/document-covers/doc-151.webp",
    "nums": [
     151
    ],
@@ -2984,6 +3106,7 @@
   },
   {
    "id": "doc-153",
+   "cover": "assets/document-covers/doc-153.webp",
    "nums": [
     153
    ],
@@ -3004,6 +3127,7 @@
   },
   {
    "id": "sept11-commission",
+   "cover": "assets/studies/nine-eleven-commission.webp",
    "title": "The 9/11 Commission Report",
    "year": 2004,
    "shelf": "sept11",
@@ -3025,6 +3149,7 @@
   },
   {
    "id": "sept11-pdb",
+   "cover": "assets/document-covers/sept11-pdb.webp",
    "title": "“Bin Ladin Determined to Strike in US”",
    "year": 2001,
    "shelf": "sept11",
@@ -3068,6 +3193,7 @@
   },
   {
    "id": "sept11-fbi-ig",
+   "cover": "assets/document-covers/sept11-fbi-ig.webp",
    "title": "What the FBI missed",
    "year": 2006,
    "shelf": "sept11",
@@ -3085,6 +3211,7 @@
   },
   {
    "id": "sept11-fbi-files",
+   "cover": "assets/document-covers/sept11-fbi-files.webp",
    "title": "The FBI’s 9/11 files",
    "year": 2021,
    "shelf": "sept11",
@@ -3104,6 +3231,7 @@
   },
   {
    "id": "sept11-money",
+   "cover": "assets/document-covers/sept11-money.webp",
    "title": "Following the 9/11 money",
    "year": 2004,
    "shelf": "sept11",
@@ -3123,6 +3251,7 @@
   },
   {
    "id": "sept11-moussaoui",
+   "cover": "assets/document-covers/sept11-moussaoui.webp",
    "title": "The Moussaoui trial exhibits",
    "year": 2006,
    "shelf": "sept11",
@@ -3226,6 +3355,7 @@
   },
   {
    "id": "sept11-uaf7",
+   "cover": "assets/document-covers/sept11-uaf7.webp",
    "title": "Building 7: the University of Alaska study",
    "year": 2020,
    "shelf": "sept11",
@@ -3246,6 +3376,7 @@
   },
   {
    "id": "sept11-ae911",
+   "cover": "assets/document-covers/sept11-ae911.webp",
    "title": "Architects & Engineers for 9/11 Truth",
    "year": 2006,
    "shelf": "sept11",
@@ -3267,6 +3398,7 @@
   },
   {
    "id": "sept11-pentagon",
+   "cover": "assets/document-covers/sept11-pentagon.webp",
    "title": "The Pentagon building study",
    "year": 2003,
    "shelf": "sept11",
@@ -3285,6 +3417,7 @@
   },
   {
    "id": "sept11-air",
+   "cover": "assets/document-covers/sept11-air.webp",
    "title": "The air at Ground Zero",
    "year": 2003,
    "shelf": "sept11",
@@ -3303,6 +3436,7 @@
   },
   {
    "id": "sept11-families",
+   "cover": "assets/document-covers/sept11-families.webp",
    "title": "The 9/11 families’ questions",
    "year": 2004,
    "shelf": "sept11",
@@ -3322,6 +3456,7 @@
   },
   {
    "id": "sept11-pnac",
+   "cover": "assets/document-covers/sept11-pnac.webp",
    "title": "Rebuilding America’s Defenses",
    "year": 2000,
    "shelf": "sept11",
@@ -3341,6 +3476,7 @@
   },
   {
    "id": "covid-event201",
+   "cover": "assets/document-covers/covid-event201.webp",
    "title": "Event 201",
    "year": 2019,
    "shelf": "covid",
@@ -3386,6 +3522,7 @@
   },
   {
    "id": "covid-cladex",
+   "cover": "assets/document-covers/covid-cladex.webp",
    "title": "Clade X",
    "year": 2018,
    "shelf": "covid",
@@ -3401,6 +3538,7 @@
   },
   {
    "id": "covid-spars",
+   "cover": "assets/document-covers/covid-spars.webp",
    "title": "The SPARS Pandemic",
    "year": 2017,
    "shelf": "covid",
@@ -3420,6 +3558,7 @@
   },
   {
    "id": "covid-lockstep",
+   "cover": "assets/document-covers/covid-lockstep.webp",
    "title": "Rockefeller’s “Lock Step”",
    "year": 2010,
    "shelf": "covid",
@@ -3440,6 +3579,7 @@
   },
   {
    "id": "covid-darkwinter",
+   "cover": "assets/document-covers/covid-darkwinter.webp",
    "title": "Dark Winter",
    "year": 2001,
    "shelf": "covid",
@@ -3454,6 +3594,7 @@
   },
   {
    "id": "covid-gpmb",
+   "cover": "assets/document-covers/covid-gpmb.webp",
    "title": "A World at Risk",
    "year": 2019,
    "shelf": "covid",
@@ -3506,6 +3647,7 @@
   },
   {
    "id": "covid-house",
+   "cover": "assets/document-covers/covid-house.webp",
    "title": "The House COVID report",
    "year": 2024,
    "shelf": "covid",
@@ -3525,6 +3667,7 @@
   },
   {
    "id": "covid-who",
+   "cover": "assets/document-covers/covid-who.webp",
    "title": "The WHO’s experts on COVID’s origin",
    "year": 2025,
    "shelf": "covid",
@@ -3539,6 +3682,7 @@
   },
   {
    "id": "covid-nih",
+   "cover": "assets/document-covers/covid-nih.webp",
    "title": "NIH grants and the Wuhan lab",
    "year": 2023,
    "shelf": "covid",
@@ -3558,6 +3702,7 @@
   },
   {
    "id": "covid-defuse",
+   "cover": "assets/document-covers/covid-defuse.webp",
    "title": "The DEFUSE proposal",
    "year": 2018,
    "shelf": "covid",
@@ -3578,6 +3723,7 @@
   },
   {
    "id": "covid-gbd",
+   "cover": "assets/document-covers/covid-gbd.webp",
    "title": "The Great Barrington Declaration",
    "year": 2020,
    "shelf": "covid",
@@ -3597,6 +3743,7 @@
   },
   {
    "id": "covid-jsm",
+   "cover": "assets/document-covers/covid-jsm.webp",
    "title": "The John Snow Memorandum",
    "year": 2020,
    "shelf": "covid",
@@ -3616,6 +3763,7 @@
   },
   {
    "id": "covid-cochrane",
+   "cover": "assets/document-covers/covid-cochrane.webp",
    "title": "Do masks slow the spread?",
    "year": 2023,
    "shelf": "covid",
@@ -3690,6 +3838,7 @@
   },
   {
    "id": "global-pact",
+   "cover": "assets/document-covers/global-pact.webp",
    "title": "The Pact for the Future",
    "year": 2024,
    "shelf": "global",
@@ -3708,6 +3857,7 @@
   },
   {
    "id": "global-reset",
+   "cover": "assets/document-covers/global-reset.webp",
    "title": "The Great Reset",
    "year": 2020,
    "shelf": "global",
@@ -3733,6 +3883,7 @@
   },
   {
    "id": "global-nothing",
+   "cover": "assets/document-covers/global-nothing.webp",
    "title": "“You’ll own nothing”",
    "year": 2016,
    "shelf": "global",
@@ -3752,6 +3903,7 @@
   },
   {
    "id": "global-redesign",
+   "cover": "assets/document-covers/global-redesign.webp",
    "title": "Everybody’s Business",
    "year": 2010,
    "shelf": "global",
@@ -3772,6 +3924,7 @@
   },
   {
    "id": "global-wefun",
+   "cover": "assets/document-covers/global-wefun.webp",
    "title": "The Forum and the UN sign a deal",
    "year": 2019,
    "shelf": "global",
@@ -3792,6 +3945,7 @@
   },
   {
    "id": "global-tni",
+   "cover": "assets/document-covers/global-tni.webp",
    "title": "Davos and its danger to democracy",
    "year": 2016,
    "shelf": "global",
@@ -3812,6 +3966,7 @@
   },
   {
    "id": "global-nwo",
+   "cover": "assets/document-covers/global-nwo.webp",
    "title": "Bush’s “new world order” speech",
    "year": 1990,
    "shelf": "global",
@@ -3831,6 +3986,7 @@
   },
   {
    "id": "global-wells",
+   "cover": "assets/document-covers/global-wells.webp",
    "title": "The New World Order, by H. G. Wells",
    "year": 1940,
    "shelf": "global",
@@ -3850,6 +4006,7 @@
   },
   {
    "id": "global-trilateral",
+   "cover": "assets/document-covers/global-trilateral.webp",
    "title": "The Crisis of Democracy",
    "year": 1975,
    "shelf": "global",
@@ -3870,6 +4027,7 @@
   },
   {
    "id": "global-bilderberg",
+   "cover": "assets/document-covers/global-bilderberg.webp",
    "title": "The Bilderberg meetings",
    "year": 1954,
    "shelf": "global",
@@ -3914,6 +4072,7 @@
   },
   {
    "id": "global-limits",
+   "cover": "assets/document-covers/global-limits.webp",
    "title": "The Limits to Growth",
    "year": 1972,
    "shelf": "global",
@@ -3934,6 +4093,7 @@
   },
   {
    "id": "global-iron",
+   "cover": "assets/document-covers/global-iron.webp",
    "title": "Report from Iron Mountain (a hoax)",
    "year": 1967,
    "shelf": "global",
@@ -3953,6 +4113,7 @@
   },
   {
    "id": "global-who",
+   "cover": "assets/document-covers/global-who.webp",
    "title": "The WHO pandemic agreement",
    "year": 2025,
    "shelf": "global",
