@@ -1,1 +1,13 @@
-[]
+[
+ {
+  "form": 5,
+  "on": [
+   "book:9478"
+  ],
+  "title": "The Dog",
+  "headline": "Test headline",
+  "by": "",
+  "date": "2026-12-17",
+  "text": "This is a test piece.\n\nSecond paragraph with **bold** words."
+ }
+]
