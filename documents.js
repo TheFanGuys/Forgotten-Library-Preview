@@ -73,7 +73,15 @@ function openDoc(d,note){
   if(note)body.append(part('Why it’s on this list',note));
   if(d.by){const w=el('p','wrote');w.append(el('b',null,'Who wrote it: '),d.by+'.');body.append(w)}
   const box=el('div','sources');
-  for(const r of d.read||[])box.append(source(r.label,'./read.html#read/'+r.id+'/1',true));
+  for(const r of d.read||[]) {
+    box.append(source(r.label,'./read.html#read/'+r.id+'/1',true));
+    const save=el('a','btn btn-more','Save offline: '+r.label.replace(/^Read here:\s*/i,''));
+    save.href='./offline.html?book='+encodeURIComponent(r.id);box.append(save);
+  }
+  const offline=el('a','btn btn-more',d.status?'Save news card offline':'Save document card offline');
+  offline.href='./offline.html?record='+encodeURIComponent(d.id);
+  body.append(offline);
+
   for(const l of d.links)box.append(source(l.label,l.url));
   if(box.children.length)body.append(box);
   if(d.missing)body.append(el('p','missing',d.missing));else if(!box.children.length)body.append(el('p','missing',/do not host/.test(d.mind||'')?'No link here on purpose.':'We are still looking for a good source for this one.'));
