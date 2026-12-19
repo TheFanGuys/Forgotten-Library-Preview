@@ -1,9 +1,9 @@
 const root = new URL(self.registration.scope);
 const prefix = 'fl-offline-shell:' + root.pathname + ':';
-const name = prefix + '5';
+const name = prefix + '7';
 const ABSENT = new URL('offline.html', root).href;
 const assets = [
-  'offline.html','offline-ui.js?v=picks-2','offline-store.js?v=picks-2','offline.css?v=1',
+  'offline.html','offline-ui.js?v=picks-2','offline-store.js?v=picks-2','offline.css?v=1','library-nav.css?v=1',
   'read.html','read.js?v=picks-2','library.js?v=1','book-load.js?v=picks-2',
   'book-text.js?v=1','book-shelves.js?v=picks-2','book-pictures.js?v=picks-2',
   'notes-shared.js?v=1','search.js?v=picks-2',
