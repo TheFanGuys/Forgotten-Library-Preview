@@ -1,13 +1,13 @@
 const root = new URL(self.registration.scope);
 const prefix = 'fl-offline-shell:' + root.pathname + ':';
-const name = prefix + '11';
+const name = prefix + '12';
 const ABSENT = new URL('offline.html', root).href;
 const assets = [
   'offline.html','offline-ui.js?v=picks-2','offline-store.js?v=picks-2','offline.css?v=1','library-nav.css?v=1',
-  'read.html','read.js?v=28-marks','library.js?v=1','book-load.js?v=picks-2',
+  'read.html','read.js?v=29-lamp','library.js?v=1','book-load.js?v=picks-2',
   'book-text.js?v=1','book-shelves.js?v=picks-2','book-pictures.js?v=14',
   'notes-shared.js?v=1','search.js?v=picks-2',
-  'book-covers.css?v=edition-art-1','stream.css?v=7','read.css?v=2','book-view.css?v=2','marks.js?v=1','marks.css?v=1','book-view.js?v=4'
+  'book-covers.css?v=edition-art-1','stream.css?v=7','read.css?v=2','book-view.css?v=3','marks.js?v=2','marks.css?v=2','reader-art/desk.webp','reader-art/lamp.webp','reader-art/cloth.png','book-view.js?v=5'
 ];
 const shell = new Set(assets.map(p => new URL(p,root).href));
 self.addEventListener('install', e => e.waitUntil((async()=>{
