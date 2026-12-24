@@ -1,12 +1,12 @@
 const root = new URL(self.registration.scope);
 const prefix = 'fl-offline-shell:' + root.pathname + ':';
-const name = prefix + '15';
+const name = prefix + '16';
 const ABSENT = new URL('offline.html', root).href;
 const assets = [
-  'offline.html','offline-ui.js?v=trades-25','offline-store.js?v=trades-25','offline.css?v=1','library-nav.css?v=1',
-  'read.html','read.js?v=trades-25','library.js?v=1','book-load.js?v=trades-25',
-  'book-text.js?v=1','book-shelves.js?v=trades-25','book-pictures.js?v=trades-25',
-  'notes-shared.js?v=trades-25','search.js?v=picks-2',
+  'offline.html','offline-ui.js?v=west-25','offline-store.js?v=west-25','offline.css?v=1','library-nav.css?v=1',
+  'read.html','read.js?v=west-25','library.js?v=1','book-load.js?v=west-25',
+  'book-text.js?v=1','book-shelves.js?v=west-25','book-pictures.js?v=west-25',
+  'notes-shared.js?v=west-25','search.js?v=picks-2',
   'book-covers.css?v=edition-art-1','stream.css?v=7','read.css?v=2','book-view.css?v=4','marks.js?v=3','marks.css?v=3','reader-art/desk.webp','reader-art/lamp-2.webp','reader-art/cloth.png','book-view.js?v=6'
 ];
 const shell = new Set(assets.map(p => new URL(p,root).href));
