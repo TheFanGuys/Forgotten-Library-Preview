@@ -1,5 +1,5 @@
 import {getLibrary} from './library.js?v=1';
-import {readingPaths,collections} from './home-collections.js?v=6';
+import {readingPaths,collections} from './home-collections.js?v=picks-25';
 const b=window.LibraryBrowse, $=id=>document.getElementById(id);
 const norm=s=>String(s??'').toLowerCase().normalize('NFD').replace(/\p{M}/gu,'');
 const facet=(page,k,p)=>'./'+page+'.html#'+k+'?'+new URLSearchParams(p);

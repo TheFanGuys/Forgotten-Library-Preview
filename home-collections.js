@@ -853,7 +853,7 @@ export const collections = [
     ""
    ],
    [
-    "34607",
+    "woodcraft-nessmuk-1918",
     ""
    ],
    [
@@ -881,7 +881,7 @@ export const collections = [
     ""
    ],
    [
-    "164",
+    "2488",
     ""
    ],
    [

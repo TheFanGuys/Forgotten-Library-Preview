@@ -43,13 +43,13 @@
 <script type="module">
 import {getLibrary,thumb,thumbImage,fillRail} from './library.js?v=1';
 import {jacket} from './jacket.js?v=1';
-import {readingPaths,collections,scriptureStart} from './home-collections.js?v=6';
+import {readingPaths,collections,scriptureStart} from './home-collections.js?v=picks-25';
 import {pdfButton} from './book-pdf.js?v=picks-2';
-import {bookEditions} from './book-editions.js?v=picks-2';
-import {addedBatches} from './just-added.js?v=picks-2';
-import {picturedBooks,isPictured} from './book-pictures.js?v=14';
-import {insideSearch} from './inside-search.js?v=picks-2';
-import('./offline-store.js?v=picks-2').then(x=>{const clean=()=>x.sweep().catch(()=>{});clean();document.addEventListener('visibilitychange',()=>{if(!document.hidden)clean()})}).catch(()=>{});
+import {bookEditions} from './book-editions.js?v=picks-25';
+import {addedBatches} from './just-added.js?v=picks-25';
+import {picturedBooks,isPictured} from './book-pictures.js?v=picks-25';
+import {insideSearch} from './inside-search.js?v=picks-25';
+import('./offline-store.js?v=picks-25').then(x=>{const clean=()=>x.sweep().catch(()=>{});clean();document.addEventListener('visibilitychange',()=>{if(!document.hidden)clean()})}).catch(()=>{});
 
 const $=id=>document.getElementById(id);
 const el=(t,c,txt)=>{const e=document.createElement(t);if(c)e.className=c;if(txt!=null)e.textContent=txt;return e};
@@ -57,7 +57,7 @@ if(/preview/i.test(location.pathname)||/preview/i.test(location.hostname)){$('pr
 
 const {books:catalog,covers,byId}=await getLibrary();
 // The synopses are a big file that only the hero and an opened book need, so the shelves never wait for them.
-let synopses=null;const getSynopses=()=>synopses||=import('./curated-synopses.js?v=picks-2').then(m=>m.curatedSynopses).catch(()=>{synopses=null;return {}});
+let synopses=null;const getSynopses=()=>synopses||=import('./curated-synopses.js?v=picks-25').then(m=>m.curatedSynopses).catch(()=>{synopses=null;return {}});
 function putSynopsis(p,b){if(b.synopsis){p.textContent=b.synopsis;return}getSynopses().then(s=>{if(s[b.id])p.textContent=s[b.id];else p.remove()})}
 
 // Shelf names: fold spelling variants together for display only (catalog unchanged).
@@ -269,7 +269,7 @@ function openBook(b,note){
   const m=el('div','meta');m.append(el('span',null,yr(b.year)),el('span',null,readTime(b.words)));
   if(isOriginal(b))m.append(el('span','badge gold',coverBadge(b)));else if(c)m.append(el('span','badge','ILLUSTRATED'));
   if(isPictured(b.id))m.append(el('span','badge gold','WITH PICTURES'));
-  m.append(el('span','badge','PUBLIC DOMAIN'));info.append(m);
+  m.append(el('span','badge',(b.badge||'PUBLIC DOMAIN')));info.append(m);
   head.append(cv,info);sheet.append(head);
   const body=el('div','d-body'),a=el('div','actions');
   const play=el('a','btn btn-play');play.href=readHref(b);play.innerHTML=playIcon+(b.external?'Read at Project Gutenberg':'Read now');play.onclick=()=>{remember(b);keepReturn(b.id)};
