@@ -101,7 +101,7 @@ const coversFirst=list=>[...list.filter(b=>b.localId),...list.filter(b=>!b.local
 
 function poster(b,{tag}={}){
   const p=el('div','poster');const c=cover(b);
-  p.append(b.localCover?Object.assign(new Image(),{src:b.localCover,alt:'',loading:'lazy'}):c?thumbImage(c.path,i=>i.replaceWith(jacket(b))):jacket(b));
+  p.append(b.localCover?Object.assign(new Image(),{src:b.localCover,alt:'',loading:'lazy',className:'ok'}):c?thumbImage(c.path,i=>i.replaceWith(jacket(b))):jacket(b));
   if(tag)p.append(el('span','tag',tag));
   return p;
 }
