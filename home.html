@@ -10,6 +10,7 @@
 <link rel="stylesheet" href="./book-covers.css?v=edition-art-1">
 <link rel="stylesheet" href="./stream.css?v=7">
 <link rel="stylesheet" href="./inside-search.css?v=2">
+<link rel="stylesheet" href="./local-import.css?v=1">
 <link rel="preload" as="fetch" href="./library.json" crossorigin>
 <link rel="modulepreload" href="./library.js?v=1">
 <link rel="modulepreload" href="./jacket.js?v=1">
@@ -25,7 +26,7 @@
 </header>
 
 <section class="hero" id="hero" aria-label="Featured book"></section>
-<div class="page-actions" aria-label="On this page"><button id="surpriseNav" type="button">Surprise me</button></div>
+<div class="page-actions" aria-label="On this page"><button id="importNav" type="button">+ Add books</button><button id="surpriseNav" type="button">Surprise me</button></div>
 <main id="rows"></main>
 <section class="foot" aria-label="Public-domain collection"><a class="btn btn-more" href="./public-domain.html">Browse 25,087 public-domain editions</a></section>
 <footer class="foot"><div class="links"><a href="./documents.html">Documents</a><a href="./censored.html">Censored &amp; Controversial</a><a href="./treaties.html">Treaties</a><a href="./studies.html">Studies that changed things</a><a href="./notes.html">Research notes and pictures</a><a href="https://www.gutenberg.org/">Project Gutenberg</a></div>Texts from Project Gutenberg and credited archives. Original covers from the Internet Archive.</footer>
@@ -41,6 +42,7 @@
 
 <script src="./shelf-order.js?v=3"></script>
 <script type="module">
+import {getLocalBooks,importDialog,editDialog,removeLocal,exportLocal} from './local-import-ui.js?v=1';
 import {getLibrary,thumb,thumbImage,fillRail} from './library.js?v=1';
 import {jacket} from './jacket.js?v=1';
 import {readingPaths,collections,scriptureStart} from './home-collections.js?v=twenties-25';
@@ -56,6 +58,7 @@ const el=(t,c,txt)=>{const e=document.createElement(t);if(c)e.className=c;if(txt
 if(/preview/i.test(location.pathname)||/preview/i.test(location.hostname)){$('previewTag').hidden=false;if(!/^PREVIEW/.test(document.title))document.title='PREVIEW · '+document.title;}
 
 const {books:catalog,covers,byId}=await getLibrary();
+const imported=await getLocalBooks().catch(()=>[]);for(const b of imported){catalog.push(b);byId.set(b.id,b)}
 // The synopses are a big file that only the hero and an opened book need, so the shelves never wait for them.
 let synopses=null;const getSynopses=()=>synopses||=import('./curated-synopses.js?v=twenties-25').then(m=>m.curatedSynopses).catch(()=>{synopses=null;return {}});
 function putSynopsis(p,b){if(b.synopsis){p.textContent=b.synopsis;return}getSynopses().then(s=>{if(s[b.id])p.textContent=s[b.id];else p.remove()})}
@@ -63,6 +66,8 @@ function putSynopsis(p,b){if(b.synopsis){p.textContent=b.synopsis;return}getSyno
 // Shelf names: fold spelling variants together for display only (catalog unchanged).
 const fold=window.LibraryBrowse.fold;
 const shelfOf=b=>fold[(b.subject||'').toLowerCase()]||b.subject||'Other';
+const shelfNames=[...new Set([...catalog.map(shelfOf),'Reference'])].sort((a,b)=>a.localeCompare(b));
+$('importNav').onclick=()=>importDialog(shelfNames,()=>{navigator.serviceWorker?.register('./offline-worker.js').catch(()=>{});location.reload()});
 
 const BIBLE={id:'bible',title:'The Holy Bible',author:'King James Version',external:'https://www.gutenberg.org/ebooks/10',synopsis:'The Old Testament traces creation, the history of Israel, and its law, poetry, and prophets. The New Testament recounts the life and teachings of Jesus, follows the early church, and includes letters to Christian communities.'};
 const cover=b=>covers.get(b.id)||null;
@@ -85,24 +90,24 @@ function addTimeline(){
 }
 const yr=y=>Number.isFinite(y)?(y<0?`${-y} BCE`:String(y)):'';
 const readTime=w=>{if(!w)return'';const m=Math.max(1,Math.round(w/250));return m<60?`${m} min`:`${Math.floor(m/60)} h ${m%60?m%60+' m':''}`.trim()};
-const readHref=b=>b.external||`./read.html#read/${b.id}/1`;
+const readHref=b=>b.localId?'./local-read.html?id='+encodeURIComponent(b.localId):b.external||`./read.html#read/${b.id}/1`;
 const firstAuthor=a=>(a||'').split(/;| and /)[0].trim();
 const shortTitle=t=>t.split(/[:;]|, or |; or /i)[0].trim();
 
 const day=Math.floor(Date.now()/864e5);
 function rng(seed){let s=seed>>>0;return()=>{s=(s*1664525+1013904223)>>>0;return s/4294967296}}
 function shuffle(a,seed){const r=rng(seed),x=a.slice();for(let i=x.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[x[i],x[j]]=[x[j],x[i]]}return x}
-const coversFirst=list=>[...list.filter(isOriginal),...list.filter(b=>!isOriginal(b)&&cover(b)),...list.filter(b=>!cover(b))];
+const coversFirst=list=>[...list.filter(b=>b.localId),...list.filter(b=>!b.localId&&isOriginal(b)),...list.filter(b=>!b.localId&&!isOriginal(b)&&cover(b)),...list.filter(b=>!b.localId&&!cover(b))];
 
 function poster(b,{tag}={}){
   const p=el('div','poster');const c=cover(b);
-  p.append(c?thumbImage(c.path,i=>i.replaceWith(jacket(b))):jacket(b));
+  p.append(b.localCover?Object.assign(new Image(),{src:b.localCover,alt:'',loading:'lazy'}):c?thumbImage(c.path,i=>i.replaceWith(jacket(b))):jacket(b));
   if(tag)p.append(el('span','tag',tag));
   return p;
 }
 function card(b,{tag,note,big}={}){
   const c=el('button','card');c.type='button';c.setAttribute('aria-label',`${b.title}, ${b.author||''} ${yr(b.year)}`);
-  c.append(poster(b,{tag}));
+  c.append(poster(b,{tag:tag||(b.localId?'ON THIS DEVICE':undefined)}));
   const cap=el('div','cap');cap.append(document.createTextNode(shortTitle(b.title)+' '),el('span',null,yr(b.year)));c.append(cap);
   if(big&&note){const n=el('div','cap note',note);c.append(n)}
   c.onclick=()=>openBook(b,note);return c;
@@ -245,7 +250,7 @@ function renderRows(){
   ];
   const shelves=new Map();
   for(const b of catalog){const s=shelfOf(b);if(!shelves.has(s))shelves.set(s,[]);shelves.get(s).push(b)}
-  const subjects=shelfOrder.shuffle([...shelves].filter(([,l])=>l.length>=4)).map(([name,list],i)=>()=>addRow(name,coversFirst(shuffle(list,day+10+i)),{seeAll:true,big:i%6===3,kick:i%6===3?'Shelf spotlight':undefined,tagline:i%6===3?`${list.length} books · ${list.filter(isOriginal).length} with original covers`:undefined}));
+  const subjects=shelfOrder.shuffle([...shelves].filter(([,l])=>l.length>=4||l.some(b=>b.localId))).map(([name,list],i)=>()=>addRow(name,coversFirst(shuffle(list,day+10+i)),{seeAll:true,big:i%6===3,kick:i%6===3?'Shelf spotlight':undefined,tagline:i%6===3?`${list.length} books · ${list.filter(isOriginal).length} with original covers`:undefined}));
   shelfOrder.takeTurns(themed,subjects).forEach(row=>row());
 }
 
@@ -267,7 +272,7 @@ function openBook(b,note){
   sheetShell();if(!b.external)history.replaceState(null,'','#book/'+b.id);
   const c=cover(b),head=el('div','d-head');
   const bg=el('div','bgimg');if(c)bg.style.backgroundImage=`url("${thumb(c.path)}")`;head.append(bg);
-  const cv=el('div','d-cover');if(c){const i=new Image();i.alt='';cv.style.background=`center/cover url("${thumb(c.path)}")`;i.src='./'+c.path;cv.append(i)}else cv.append(jacket(b));
+  const cv=el('div','d-cover');if(b.localCover){cv.append(Object.assign(new Image(),{src:b.localCover,alt:''}))}else if(c){const i=new Image();i.alt='';cv.style.background=`center/cover url("${thumb(c.path)}")`;i.src='./'+c.path;cv.append(i)}else cv.append(jacket(b));
   const info=el('div');info.append(el('h2',null,b.title),el('div','by',b.author||'Author unknown'));
   const m=el('div','meta');m.append(el('span',null,yr(b.year)),el('span',null,readTime(b.words)));
   if(isOriginal(b))m.append(el('span','badge gold',coverBadge(b)));else if(c)m.append(el('span','badge','ILLUSTRATED'));
@@ -278,6 +283,7 @@ function openBook(b,note){
   const play=el('a','btn btn-play');play.href=readHref(b);play.innerHTML=playIcon+(b.external?'Read at Project Gutenberg':'Read now');play.onclick=()=>{remember(b);keepReturn(b.id)};
   if(b.external){play.target='_blank';play.rel='noopener'}
   a.append(play);
+  if(b.localId){const edit=el('button','btn btn-more','Change details / shelf');edit.onclick=()=>editDialog(b,shelfNames,()=>location.reload());const exp=el('button','btn btn-more','Export original');exp.onclick=()=>exportLocal(b).catch(e=>alert(e.message));const del=el('button','btn btn-more','Remove local copy');del.onclick=()=>removeLocal(b).then(ok=>{if(ok)location.replace('./home.html')}).catch(e=>alert(e.message));a.append(edit,exp,del);body.append(a,el('p','syn',b.synopsis),el('p','syn',shelfOf(b)+' · '+b.format+' · '+(b.size/1048576).toFixed(1)+' MB'));sheet.append(body);return;}
   const save=el('a','btn btn-more',b.external?'Save card offline':'Save full text offline');
   const extra = new URLSearchParams({entry:'book:'+b.id,title:b.title,author:b.author||'',year:b.year||'',summary:'External edition. The full text is not hosted in this library.'});
   save.href='./offline.html?'+(b.external?extra:'book='+encodeURIComponent(b.id));a.append(save);
@@ -342,7 +348,7 @@ function closeSearch(){inside.stop();$('search').classList.remove('open');if(!sh
 $('openSearch').onclick=openSearch;$('closeSearch').onclick=closeSearch;
 let tmr;$('q').oninput=()=>{clearTimeout(tmr);if(mode==='title')tmr=setTimeout(()=>{sShown=30;runSearch()},140);else if($('q').value.trim()!==asked)insideIntro()};
 $('q').onkeydown=e=>{if(e.key!=='Enter'||e.isComposing)return;e.preventDefault();$('q').blur();if(mode==='text')runInside()};
-const inside=insideSearch({el,eras:ERAS,eraOf,byId,catalog,shelfOf,openBook,out:$('results'),cover:b=>poster(b),onPage:n=>{inPage=n;keepSearch();$('results').scrollTop=0},onFilter:(s,e)=>{inShelf=s;inEra=e;inPage=0;runInside(true)},
+const inside=insideSearch({el,eras:ERAS,eraOf,byId,catalog:catalog.filter(b=>!b.localId),shelfOf,openBook,out:$('results'),cover:b=>poster(b),onPage:n=>{inPage=n;keepSearch();$('results').scrollTop=0},onFilter:(s,e)=>{inShelf=s;inEra=e;inPage=0;runInside(true)},
   saveReturn:(book,query)=>{try{sessionStorage.setItem('fl-return',JSON.stringify({list:searchHash(),book,query}))}catch{}}});
 function setMode(m){
   mode=m;inside.stop();$('tabTitles').setAttribute('aria-pressed',m==='title');$('tabInside').setAttribute('aria-pressed',m==='text');
